@@ -3079,6 +3079,170 @@ export const TYPE_FIXTURES: Record<DiagramType, Fixture> = {
   ],
     },
   },
+  WordCloud: {
+    file: 'wordCloud.json',
+    data: {
+  title: '讨论热词',
+  items: [
+    { id: 'w1', label: '图表', value: 92 },
+    { id: 'w2', label: '可视化', value: 78 },
+    { id: 'w3', label: '设计', value: 66 },
+    { id: 'w4', label: '效率', value: 58 },
+    { id: 'w5', label: '汇报', value: 47 },
+    { id: 'w6', label: '美观', value: 38 },
+    { id: 'w7', label: '生成', value: 31 },
+    { id: 'w8', label: '模板', value: 24 },
+    { id: 'w9', label: '配色', value: 19 },
+    { id: 'w10', label: '导出', value: 12 },
+  ],
+    },
+  },
+  TagCloud: {
+    file: 'tagCloud.json',
+    data: {
+  title: '内容标签',
+  items: [
+    { id: 't1', label: '产品', group: '职能', value: 90 },
+    { id: 't2', label: '研发', group: '职能', value: 82 },
+    { id: 't3', label: '设计', group: '职能', value: 64 },
+    { id: 't4', label: '运营', group: '职能', value: 52 },
+    { id: 't5', label: '增长', group: '职能', value: 44 },
+    { id: 't6', label: '入门', group: '难度', value: 86 },
+    { id: 't7', label: '进阶', group: '难度', value: 61 },
+    { id: 't8', label: '专家', group: '难度', value: 33 },
+  ],
+    },
+  },
+  KeywordMap: {
+    file: 'keywordMap.json',
+    data: {
+  title: '主题关键词分布',
+  items: [
+    { id: 'k1', label: '转化', group: '增长', value: 88 },
+    { id: 'k2', label: '留存', group: '增长', value: 72 },
+    { id: 'k3', label: '拉新', group: '增长', value: 54 },
+    { id: 'k4', label: '品牌', group: '品牌', value: 76 },
+    { id: 'k5', label: '口碑', group: '品牌', value: 58 },
+    { id: 'k6', label: '心智', group: '品牌', value: 41 },
+    { id: 'k7', label: '性能', group: '产品', value: 82 },
+    { id: 'k8', label: '稳定性', group: '产品', value: 69 },
+    { id: 'k9', label: '成本', group: '产品', value: 45 },
+  ],
+    },
+  },
+  SentimentStrip: {
+    file: 'sentimentStrip.json',
+    data: {
+  title: '各版本口碑评分',
+  items: [
+    { id: 's1', label: 'v1.0', value: 42 },
+    { id: 's2', label: 'v1.1', value: 58 },
+    { id: 's3', label: 'v1.2', value: -12 },
+    { id: 's4', label: 'v2.0', value: 76 },
+    { id: 's5', label: 'v2.1', value: 63 },
+  ],
+    },
+  },
+  TermCompare: {
+    file: 'termCompare.json',
+    data: {
+  title: '品牌调性对照',
+  items: [],
+  tableData: {
+    headers: ['维度', '品牌 A', '品牌 B'],
+    rows: [
+      ['专业', '85', '62'],
+      ['亲和', '58', '88'],
+      ['年轻', '72', '81'],
+      ['可信', '90', '55'],
+    ],
+  },
+    },
+  },
+  ConceptMap: {
+    file: 'conceptMap.json',
+    data: {
+  title: '核心概念关系',
+  items: [],
+  graphData: {
+    nodes: [
+      { id: 'core', label: '智能绘图' },
+      { id: 'n1', label: '自然语言' },
+      { id: 'n2', label: '渲染引擎' },
+      { id: 'n3', label: '图表类型' },
+      { id: 'n4', label: '主题风格' },
+      { id: 'n5', label: '导出格式' },
+    ],
+    edges: [
+      { from: 'core', to: 'n1', value: 30 },
+      { from: 'core', to: 'n2', value: 24 },
+      { from: 'core', to: 'n3', value: 20 },
+      { from: 'core', to: 'n4', value: 14 },
+      { from: 'n2', to: 'n5', value: 10 },
+      { from: 'n1', to: 'n3', value: 8 },
+    ],
+  },
+    },
+  },
+  AffinityMap: {
+    file: 'affinityMap.json',
+    data: {
+  title: '概念关联强度',
+  items: [
+    { id: 'a1', label: '设计', group: '设计', value: 100 },
+    { id: 'a2', label: '设计', group: '工程', value: 62 },
+    { id: 'a3', label: '设计', group: '增长', value: 41 },
+    { id: 'a4', label: '工程', group: '设计', value: 58 },
+    { id: 'a5', label: '工程', group: '工程', value: 100 },
+    { id: 'a6', label: '工程', group: '增长', value: 36 },
+    { id: 'a7', label: '增长', group: '设计', value: 44 },
+    { id: 'a8', label: '增长', group: '工程', value: 33 },
+    { id: 'a9', label: '增长', group: '增长', value: 100 },
+  ],
+    },
+  },
+  HighlightCard: {
+    file: 'highlightCard.json',
+    data: {
+  title: '结论摘要',
+  items: [
+    { id: 'h1', label: '把结构化数据变成图表，思考与表达的中间成本可以再降一半。', description: '本季度产品复盘：图表能力上线后，方案评审平均准备时间从 3 天缩短到 0.5 天。' },
+  ],
+    },
+  },
+  NarrativeArc: {
+    file: 'narrativeArc.json',
+    data: {
+  title: '用户旅程张力',
+  items: [
+    { id: 'n1', label: '察觉', value: 22 },
+    { id: 'n2', label: '犹豫', value: 48 },
+    { id: 'n3', label: '尝试', value: 66 },
+    { id: 'n4', label: '挫败', value: 84 },
+    { id: 'n5', label: '掌握', value: 38 },
+  ],
+    },
+  },
+  TopicDrift: {
+    file: 'topicDrift.json',
+    data: {
+  title: '搜索热点更替',
+  items: [
+    { id: 'd1', label: '1月', group: '价格', value: 72 },
+    { id: 'd2', label: '2月', group: '价格', value: 64 },
+    { id: 'd3', label: '3月', group: '价格', value: 41 },
+    { id: 'd4', label: '4月', group: '价格', value: 22 },
+    { id: 'd5', label: '1月', group: '功能', value: 30 },
+    { id: 'd6', label: '2月', group: '功能', value: 48 },
+    { id: 'd7', label: '3月', group: '功能', value: 66 },
+    { id: 'd8', label: '4月', group: '功能', value: 78 },
+    { id: 'd9', label: '1月', group: '服务', value: 18 },
+    { id: 'd10', label: '2月', group: '服务', value: 24 },
+    { id: 'd11', label: '3月', group: '服务', value: 35 },
+    { id: 'd12', label: '4月', group: '服务', value: 44 },
+  ],
+    },
+  },
 
 };
 

@@ -40,3 +40,11 @@ export function tint(hex: string, ratio: number): string {
   const mixed = rgb.map((value) => Math.round(value + (255 - value) * ratio));
   return `#${mixed.map((value) => value.toString(16).padStart(2, '0')).join('')}`;
 }
+
+/** 把颜色按比例压暗，得到可读的文字 / 线条色。 */
+export function shade(hex: string, ratio: number): string {
+  const rgb = parseHex(hex);
+  if (!rgb) return hex;
+  const mixed = rgb.map((value) => Math.round(value * (1 - ratio)));
+  return `#${mixed.map((value) => value.toString(16).padStart(2, '0')).join('')}`;
+}

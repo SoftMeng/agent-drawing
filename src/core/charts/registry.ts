@@ -179,6 +179,16 @@ import { flowRibbonDefinition } from './flow-ribbon.js';
 import { arcFlowDefinition } from './arc-flow.js';
 import { streamGraphDefinition } from './stream-graph.js';
 import { transitFlowDefinition } from './transit-flow.js';
+import { wordCloudDefinition } from './word-cloud.js';
+import { tagCloudDefinition } from './tag-cloud.js';
+import { keywordMapDefinition } from './keyword-map.js';
+import { sentimentStripDefinition } from './sentiment-strip.js';
+import { termCompareDefinition } from './term-compare.js';
+import { conceptMapDefinition } from './concept-map.js';
+import { affinityMapDefinition } from './affinity-map.js';
+import { highlightCardDefinition } from './highlight-card.js';
+import { narrativeArcDefinition } from './narrative-arc.js';
+import { topicDriftDefinition } from './topic-drift.js';
 
 /**
  * 图表类型的事实源。
@@ -365,6 +375,16 @@ export const CHART_DEFINITIONS = [
   arcFlowDefinition,
   streamGraphDefinition,
   transitFlowDefinition,
+  wordCloudDefinition,
+  tagCloudDefinition,
+  keywordMapDefinition,
+  sentimentStripDefinition,
+  termCompareDefinition,
+  conceptMapDefinition,
+  affinityMapDefinition,
+  highlightCardDefinition,
+  narrativeArcDefinition,
+  topicDriftDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
