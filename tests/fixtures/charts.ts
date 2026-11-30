@@ -2144,5 +2144,123 @@ export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
       { id: 'g14', label: 'D2', group: '北区', value: 25 },
     ],
   },
+  StatTiles: {
+    title: '核心指标速览',
+    items: [
+      { id: 's1', label: '月活用户', value: 128400, secondary: 12.5, description: '较上月' },
+      { id: 's2', label: '新增注册', value: 8420, secondary: -3.2, description: '较上月' },
+      { id: 's3', label: '付费转化', value: 6.4, secondary: 0.8, description: '百分比' },
+      { id: 's4', label: '客单价', value: 268, secondary: 5.1, description: '元' },
+      { id: 's5', label: '次日留存', value: 43, secondary: 1.6, description: '百分比' },
+      { id: 's6', label: '退款率', value: 1.8, secondary: -0.4, description: '百分比' },
+    ],
+  },
+  Checklist: {
+    title: '上线验收清单',
+    items: [
+      { id: 'c1', label: '需求评审通过', description: '产品与研发共同确认范围', value: 1 },
+      { id: 'c2', label: '视觉稿定稿', description: '设计走查无遗留问题', value: 1 },
+      { id: 'c3', label: '核心链路联调', description: '主流程跑通且无阻塞缺陷', value: 1 },
+      { id: 'c4', label: '回归测试通过', description: 'P0 / P1 缺陷全部关闭', value: 0 },
+      { id: 'c5', label: '灰度发布', description: '放量 10% 观察两小时', value: 0 },
+    ],
+  },
+  StepCards: {
+    title: '发布流程',
+    items: [
+      { id: 'st1', label: '冻结代码', description: '关闭非紧急合并' },
+      { id: 'st2', label: '跑通流水线', description: '单测与集成测试全绿' },
+      { id: 'st3', label: '构建镜像', description: '打标签并推送仓库' },
+      { id: 'st4', label: '灰度发布', description: '先放 10% 流量' },
+      { id: 'st5', label: '全量发布', description: '确认指标后放量' },
+    ],
+  },
+  TeamRoster: {
+    title: '项目团队名册',
+    items: [
+      { id: 'm1', label: '林知远', group: '产品', description: '需求与验收' },
+      { id: 'm2', label: '沈望舒', group: '产品', description: '数据与增长' },
+      { id: 'm3', label: '陆嘉行', group: '研发', description: '核心引擎' },
+      { id: 'm4', label: '苏若冰', group: '研发', description: '渲染与导出' },
+      { id: 'm5', label: '何清晏', group: '运营', description: '内容与渠道' },
+      { id: 'm6', label: '郑思齐', group: '运营', description: '客户支持' },
+    ],
+  },
+  ContactCard: {
+    title: '对接人名录',
+    items: [
+      { id: 'ct1', label: '林知远', group: '产品负责人', description: 'lin@example.com · 138-0000-1121' },
+      { id: 'ct2', label: '陆嘉行', group: '技术负责人', description: 'lu@example.com · 138-0000-2233' },
+      { id: 'ct3', label: '何清晏', group: '商务对接', description: 'he@example.com · 138-0000-3344' },
+      { id: 'ct4', label: '苏若冰', group: '设计负责人', description: 'su@example.com · 138-0000-4455' },
+    ],
+  },
+  QuoteWall: {
+    title: '用户之声',
+    items: [
+      { id: 'q1', label: '把想法变成图这件事，终于不用再对着表格较劲了。', description: '产品设计师 · 陈' },
+      { id: 'q2', label: '一周的汇报材料，现在半小时就能搞定。', description: '增长负责人 · 李' },
+      { id: 'q3', label: '导出 PNG 这件事做得比我预期的还稳。', description: '前端工程师 · 王' },
+      { id: 'q4', label: '客户第一次主动问我们是怎么做出来的。', description: '市场经理 · 张' },
+    ],
+  },
+  PricingTable: {
+    title: '版本定价与功能对照',
+    items: [],
+    tableData: {
+      headers: ['功能', '基础版', '专业版', '旗舰版'],
+      rows: [
+        ['价格', '¥99', '¥299', '¥599'],
+        ['独立站点', '✓', '✓', '✓'],
+        ['自定义域名', '-', '✓', '✓'],
+        ['数据分析', '✗', '✓', '✓'],
+        ['专属客服', '✗', '-', '✓'],
+        ['协作席位', '1 个', '10 个', '不限'],
+      ],
+    },
+  },
+  FeatureCompare: {
+    title: '三款产品能力打分',
+    items: [
+      { id: 'f1', label: '性能', group: '产品 A', value: 90 },
+      { id: 'f2', label: '易用性', group: '产品 A', value: 75 },
+      { id: 'f3', label: '扩展性', group: '产品 A', value: 60 },
+      { id: 'f4', label: '性能', group: '产品 B', value: 70 },
+      { id: 'f5', label: '易用性', group: '产品 B', value: 95 },
+      { id: 'f6', label: '扩展性', group: '产品 B', value: 80 },
+      { id: 'f7', label: '性能', group: '产品 C', value: 85 },
+      { id: 'f8', label: '易用性', group: '产品 C', value: 80 },
+      { id: 'f9', label: '扩展性', group: '产品 C', value: 90 },
+    ],
+  },
+  SpecSheet: {
+    title: '设备规格',
+    items: [],
+    tableData: {
+      headers: ['规格项', '参数', '说明'],
+      rows: [
+        ['处理器', '八核 3.2GHz', '新一代神经网络引擎'],
+        ['内存', '16GB', '统一内存架构'],
+        ['存储', '512GB SSD', '每秒 3GB 读取'],
+        ['屏幕', '14.2 英寸', '3024×1964 视网膜屏'],
+        ['续航', '18 小时', '视频播放场景'],
+        ['重量', '1.55 kg', '含电源适配器'],
+      ],
+    },
+  },
+  VersionMatrix: {
+    title: '功能演进矩阵',
+    items: [],
+    tableData: {
+      headers: ['功能', 'v1.0', 'v1.2', 'v2.0'],
+      rows: [
+        ['基础绘图', '✓', '-', '✓'],
+        ['主题切换', '-', '✓', '✓'],
+        ['导出 PNG', '✓', '✓', '✓'],
+        ['团队协作', '-', '-', '✓'],
+        ['自定义模板', '-', '-', '✓'],
+      ],
+    },
+  },
 
 };

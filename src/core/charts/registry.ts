@@ -149,6 +149,16 @@ import { pairMatrixDefinition } from './pair-matrix.js';
 import { calendarCompareDefinition } from './calendar-compare.js';
 import { densityMatrixDefinition } from './density-matrix.js';
 import { gridMapDefinition } from './grid-map.js';
+import { statTilesDefinition } from './stat-tiles.js';
+import { checklistDefinition } from './checklist.js';
+import { stepCardsDefinition } from './step-cards.js';
+import { teamRosterDefinition } from './team-roster.js';
+import { contactCardDefinition } from './contact-card.js';
+import { quoteWallDefinition } from './quote-wall.js';
+import { pricingTableDefinition } from './pricing-table.js';
+import { featureCompareDefinition } from './feature-compare.js';
+import { specSheetDefinition } from './spec-sheet.js';
+import { versionMatrixDefinition } from './version-matrix.js';
 
 /**
  * 图表类型的事实源。
@@ -305,6 +315,16 @@ export const CHART_DEFINITIONS = [
   calendarCompareDefinition,
   densityMatrixDefinition,
   gridMapDefinition,
+  statTilesDefinition,
+  checklistDefinition,
+  stepCardsDefinition,
+  teamRosterDefinition,
+  contactCardDefinition,
+  quoteWallDefinition,
+  pricingTableDefinition,
+  featureCompareDefinition,
+  specSheetDefinition,
+  versionMatrixDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
