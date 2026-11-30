@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈分类构成",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "技术栈分类构成",
+    "items": [
+      {
+        "id": "f1",
+        "label": "前端框架",
+        "group": "前端"
+      },
+      {
+        "id": "f2",
+        "label": "UI 组件库",
+        "group": "前端"
+      },
+      {
+        "id": "f3",
+        "label": "构建工具",
+        "group": "前端"
+      },
+      {
+        "id": "b1",
+        "label": "后端语言",
+        "group": "后端"
+      },
+      {
+        "id": "b2",
+        "label": "数据库",
+        "group": "后端"
+      },
+      {
+        "id": "b3",
+        "label": "缓存中间件",
+        "group": "后端"
+      },
+      {
+        "id": "o1",
+        "label": "容器化",
+        "group": "运维"
+      },
+      {
+        "id": "o2",
+        "label": "CI/CD",
+        "group": "运维"
+      },
+      {
+        "id": "o3",
+        "label": "监控告警",
+        "group": "运维"
+      },
+      {
+        "id": "q1",
+        "label": "测试框架",
+        "group": "质量"
+      },
+      {
+        "id": "q2",
+        "label": "代码规范",
+        "group": "质量"
+      },
+      {
+        "id": "q3",
+        "label": "CI 流水线",
+        "group": "质量"
+      }
+    ],
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-honeycomb.png",
+      "format": "png",
+      "bytes": 56492
+    }
+  ]
+}

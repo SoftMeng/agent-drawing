@@ -1,0 +1,88 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/raincloud.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-raincloud.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Raincloud",
+  "title": "各团队交付周期",
+  "data": {
+    "title": "各团队交付周期",
+    "items": [
+      {
+        "id": "a1",
+        "label": "基础架构",
+        "group": "基础架构",
+        "value": 6
+      },
+      {
+        "id": "a2",
+        "label": "基础架构",
+        "group": "基础架构",
+        "value": 8
+      },
+      {
+        "id": "a3",
+        "label": "基础架构",
+        "group": "基础架构",
+        "value": 9
+      },
+      {
+        "id": "a4",
+        "label": "基础架构",
+        "group": "基础架构",
+        "value": 12
+      },
+      {
+        "id": "b1",
+        "label": "业务前端",
+        "group": "业务前端",
+        "value": 3
+      },
+      {
+        "id": "b2",
+        "label": "业务前端",
+        "group": "业务前端",
+        "value": 4
+      },
+      {
+        "id": "b3",
+        "label": "业务前端",
+        "group": "业务前端",
+        "value": 5
+      },
+      {
+        "id": "b4",
+        "label": "业务前端",
+        "group": "业务前端",
+        "value": 7
+      },
+      {
+        "id": "c1",
+        "label": "数据平台",
+        "group": "数据平台",
+        "value": 10
+      },
+      {
+        "id": "c2",
+        "label": "数据平台",
+        "group": "数据平台",
+        "value": 14
+      },
+      {
+        "id": "c3",
+        "label": "数据平台",
+        "group": "数据平台",
+        "value": 18
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-raincloud.png",
+      "format": "png",
+      "bytes": 19818
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,28 @@
+{
+  "type": "BusinessModelCanvas",
+  "data": {
+    "title": "商业模式画布",
+    "items": [
+      {
+        "id": "a",
+        "label": "中小团队",
+        "group": "客户细分"
+      },
+      {
+        "id": "b",
+        "label": "协作平台",
+        "group": "核心资源"
+      },
+      {
+        "id": "c",
+        "label": "按席位订阅",
+        "group": "收入来源"
+      },
+      {
+        "id": "d",
+        "label": "渠道合作",
+        "group": "渠道通路"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/lollipop.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-lollipop.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Lollipop",
+  "title": "满意度评分",
+  "data": {
+    "title": "满意度评分",
+    "items": [
+      {
+        "id": "l1",
+        "label": "交付",
+        "value": 86
+      },
+      {
+        "id": "l2",
+        "label": "支持",
+        "value": 74
+      },
+      {
+        "id": "l3",
+        "label": "价格",
+        "value": 68
+      },
+      {
+        "id": "l4",
+        "label": "易用",
+        "value": 91
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-lollipop.png",
+      "format": "png",
+      "bytes": 25233
+    }
+  ]
+}
+--- stderr ---
+

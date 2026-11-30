@@ -1,0 +1,276 @@
+$ node render 画一张 AI Agent 系统架构图：左边是用户与外部系统，中间是 AI Agent 核心（内含感知与理解、决策与规划、行动执行、记忆系统四个分组），右边是外部工具与服务，底部横跨一整条基础设施层。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-architecture.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Architecture",
+  "title": "AI Agent 系统架构图",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "AI Agent 系统架构图",
+    "items": [],
+    "archData": {
+      "zones": [
+        {
+          "id": "z1",
+          "label": "用户与外部系统",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "z1g1",
+              "label": "用户与外部系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z11",
+                  "label": "终端用户",
+                  "description": "多模态输入接入",
+                  "icon": "user"
+                },
+                {
+                  "id": "z12",
+                  "label": "业务系统",
+                  "description": "对话与指令下发",
+                  "icon": "message-square"
+                },
+                {
+                  "id": "z13",
+                  "label": "外部系统",
+                  "description": "事件流与数据同步",
+                  "icon": "plug"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z2",
+          "label": "AI Agent 核心",
+          "columns": 2,
+          "groups": [
+            {
+              "id": "z2g1",
+              "label": "感知与理解",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z21",
+                  "label": "感知与理解",
+                  "description": "文本语音图像解析",
+                  "icon": "search"
+                },
+                {
+                  "id": "z22",
+                  "label": "语义理解",
+                  "description": "意图识别与实体抽取",
+                  "icon": "brain"
+                }
+              ]
+            },
+            {
+              "id": "z2g2",
+              "label": "决策与规划",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z23",
+                  "label": "决策与规划",
+                  "description": "任务分解与推理链",
+                  "icon": "git-branch"
+                },
+                {
+                  "id": "z24",
+                  "label": "策略优化",
+                  "description": "策略选择与反思修正",
+                  "icon": "target"
+                }
+              ]
+            },
+            {
+              "id": "z2g3",
+              "label": "行动执行",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z25",
+                  "label": "行动执行",
+                  "description": "工具编排与调用",
+                  "icon": "terminal"
+                },
+                {
+                  "id": "z26",
+                  "label": "任务执行器",
+                  "description": "流程自动化处理",
+                  "icon": "workflow"
+                }
+              ]
+            },
+            {
+              "id": "z2g4",
+              "label": "记忆系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z27",
+                  "label": "记忆系统",
+                  "description": "短期上下文与检索",
+                  "icon": "database"
+                },
+                {
+                  "id": "z28",
+                  "label": "长期记忆",
+                  "description": "长期经验与偏好沉淀",
+                  "icon": "layers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z3",
+          "label": "外部工具与服务",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "z3g1",
+              "label": "数据与模型",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z31",
+                  "label": "数据与检索",
+                  "description": "检索与数据查询",
+                  "icon": "database"
+                },
+                {
+                  "id": "z32",
+                  "label": "模型服务",
+                  "description": "模型与算法服务",
+                  "icon": "cpu"
+                }
+              ]
+            },
+            {
+              "id": "z3g2",
+              "label": "工具与环境",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z33",
+                  "label": "工具与 API",
+                  "description": "API、插件与 SDK",
+                  "icon": "wrench"
+                },
+                {
+                  "id": "z34",
+                  "label": "执行环境",
+                  "description": "浏览器与代码沙箱",
+                  "icon": "globe"
+                }
+              ]
+            },
+            {
+              "id": "z3g3",
+              "label": "反馈与治理",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z35",
+                  "label": "人工反馈",
+                  "description": "人工审核与反馈",
+                  "icon": "clipboard-check"
+                },
+                {
+                  "id": "z36",
+                  "label": "审计与合规",
+                  "description": "审批与合规审计",
+                  "icon": "file-check"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "id": "b1",
+          "label": "基础设施层",
+          "items": [
+            {
+              "id": "b11",
+              "label": "大模型推理",
+              "description": "模型推理与算力调度",
+              "icon": "brain"
+            },
+            {
+              "id": "b12",
+              "label": "向量库",
+              "description": "向量存储与检索",
+              "icon": "database"
+            },
+            {
+              "id": "b13",
+              "label": "容器编排",
+              "description": "容器编排与弹性伸缩",
+              "icon": "server"
+            },
+            {
+              "id": "b14",
+              "label": "可观测性",
+              "description": "日志、链路与指标",
+              "icon": "activity"
+            },
+            {
+              "id": "b15",
+              "label": "安全与权限",
+              "description": "密钥与权限管理",
+              "icon": "shield-check"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "z2g1",
+          "to": "z1g1",
+          "label": "调用"
+        },
+        {
+          "from": "z2g2",
+          "to": "z3g1",
+          "label": "查询"
+        },
+        {
+          "from": "z2g3",
+          "to": "z3g2",
+          "label": "执行"
+        },
+        {
+          "from": "z2g4",
+          "to": "z3g3",
+          "label": "读写"
+        },
+        {
+          "from": "z2g1",
+          "to": "b12",
+          "label": "语义检索"
+        },
+        {
+          "from": "z2g4",
+          "to": "b12",
+          "label": "持久化"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-architecture.png",
+      "format": "png",
+      "bytes": 92501
+    }
+  ]
+}
+--- stderr ---
+

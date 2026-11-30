@@ -1,0 +1,68 @@
+{
+  "type": "ECDF",
+  "data": {
+    "title": "接口响应时间累积分布",
+    "items": [
+      {
+        "id": "a1",
+        "label": "订单",
+        "group": "订单接口",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "订单",
+        "group": "订单接口",
+        "value": 180
+      },
+      {
+        "id": "a3",
+        "label": "订单",
+        "group": "订单接口",
+        "value": 240
+      },
+      {
+        "id": "a4",
+        "label": "订单",
+        "group": "订单接口",
+        "value": 320
+      },
+      {
+        "id": "a5",
+        "label": "订单",
+        "group": "订单接口",
+        "value": 480
+      },
+      {
+        "id": "b1",
+        "label": "搜索",
+        "group": "搜索接口",
+        "value": 60
+      },
+      {
+        "id": "b2",
+        "label": "搜索",
+        "group": "搜索接口",
+        "value": 90
+      },
+      {
+        "id": "b3",
+        "label": "搜索",
+        "group": "搜索接口",
+        "value": 140
+      },
+      {
+        "id": "b4",
+        "label": "搜索",
+        "group": "搜索接口",
+        "value": 260
+      },
+      {
+        "id": "b5",
+        "label": "搜索",
+        "group": "搜索接口",
+        "value": 380
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/sunburst.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-sunburst.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Sunburst",
+  "title": "知识体系分布",
+  "data": {
+    "title": "知识体系分布",
+    "items": [
+      {
+        "id": "tech",
+        "label": "技术"
+      },
+      {
+        "id": "lang",
+        "label": "编程语言",
+        "parentId": "tech"
+      },
+      {
+        "id": "ts",
+        "label": "TypeScript",
+        "parentId": "lang"
+      },
+      {
+        "id": "rust",
+        "label": "Rust",
+        "parentId": "lang"
+      },
+      {
+        "id": "arch",
+        "label": "架构",
+        "parentId": "tech"
+      },
+      {
+        "id": "design",
+        "label": "架构设计",
+        "parentId": "arch"
+      },
+      {
+        "id": "biz",
+        "label": "业务"
+      },
+      {
+        "id": "growth",
+        "label": "增长",
+        "parentId": "biz"
+      },
+      {
+        "id": "product",
+        "label": "产品",
+        "parentId": "biz"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-sunburst.png",
+      "format": "png",
+      "bytes": 51300
+    }
+  ]
+}
+--- stderr ---
+

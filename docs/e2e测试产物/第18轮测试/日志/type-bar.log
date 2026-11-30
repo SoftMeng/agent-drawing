@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/bar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-bar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Bar",
+  "title": "季度营收（万元）",
+  "data": {
+    "title": "季度营收（万元）",
+    "items": [
+      {
+        "id": "a",
+        "label": "Q1",
+        "value": 128
+      },
+      {
+        "id": "b",
+        "label": "Q2",
+        "value": 214
+      },
+      {
+        "id": "c",
+        "label": "Q3",
+        "value": 302
+      },
+      {
+        "id": "d",
+        "label": "Q4",
+        "value": 276
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-bar.png",
+      "format": "png",
+      "bytes": 20165
+    }
+  ]
+}
+--- stderr ---
+

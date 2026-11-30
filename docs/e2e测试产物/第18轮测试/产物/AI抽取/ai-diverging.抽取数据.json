@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "type": "DivergingBar",
+  "title": "Untitled",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "Untitled",
+    "items": [
+      {
+        "id": "i1",
+        "label": "问卷各项-满意",
+        "value": 0,
+        "group": "满意"
+      }
+    ],
+    "tableData": {
+      "headers": [
+        "问卷项目",
+        "满意",
+        "一般",
+        "不满意"
+      ],
+      "rows": []
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-diverging.png",
+      "format": "png",
+      "bytes": 12771
+    }
+  ]
+}

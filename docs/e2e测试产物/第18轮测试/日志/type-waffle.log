@@ -1,0 +1,37 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/waffle.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-waffle.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Waffle",
+  "title": "目标达成情况",
+  "data": {
+    "title": "目标达成情况",
+    "items": [
+      {
+        "id": "a",
+        "label": "营收目标",
+        "value": 78
+      },
+      {
+        "id": "b",
+        "label": "用户增长",
+        "value": 92
+      },
+      {
+        "id": "c",
+        "label": "成本控制",
+        "value": 61
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-waffle.png",
+      "format": "png",
+      "bytes": 39905
+    }
+  ]
+}
+--- stderr ---
+

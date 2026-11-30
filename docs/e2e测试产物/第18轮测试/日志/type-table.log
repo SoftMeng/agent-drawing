@@ -1,0 +1,45 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/table.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-table.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Table",
+  "title": "方案对比",
+  "data": {
+    "title": "方案对比",
+    "items": [],
+    "tableData": {
+      "headers": [
+        "维度",
+        "方案 A",
+        "方案 B"
+      ],
+      "rows": [
+        [
+          "性能",
+          "优秀",
+          "一般"
+        ],
+        [
+          "成本",
+          "较高",
+          "较低"
+        ],
+        [
+          "落地周期",
+          "6 周",
+          "3 周"
+        ]
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-table.png",
+      "format": "png",
+      "bytes": 17802
+    }
+  ]
+}
+--- stderr ---
+

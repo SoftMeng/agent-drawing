@@ -1,0 +1,32 @@
+{
+  "type": "DualAxis",
+  "data": {
+    "title": "量价走势",
+    "items": [
+      {
+        "id": "a",
+        "label": "1月",
+        "value": 120,
+        "secondary": 24
+      },
+      {
+        "id": "b",
+        "label": "2月",
+        "value": 168,
+        "secondary": 26
+      },
+      {
+        "id": "c",
+        "label": "3月",
+        "value": 210,
+        "secondary": 22
+      },
+      {
+        "id": "d",
+        "label": "4月",
+        "value": 265,
+        "secondary": 25
+      }
+    ]
+  }
+}

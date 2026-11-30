@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/stacked-bar-percent.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-stackedbarpercent.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "StackedBarPercent",
+  "title": "各渠道结构占比",
+  "data": {
+    "title": "各渠道结构占比",
+    "items": [
+      {
+        "id": "a1",
+        "label": "直营",
+        "group": "新客",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "直营",
+        "group": "老客",
+        "value": 80
+      },
+      {
+        "id": "b1",
+        "label": "渠道",
+        "group": "新客",
+        "value": 60
+      },
+      {
+        "id": "b2",
+        "label": "渠道",
+        "group": "老客",
+        "value": 140
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-stackedbarpercent.png",
+      "format": "png",
+      "bytes": 16027
+    }
+  ]
+}
+--- stderr ---
+

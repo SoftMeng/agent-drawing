@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/cycle.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-cycle.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Cycle",
+  "title": "持续迭代闭环",
+  "data": {
+    "title": "持续迭代闭环",
+    "items": [
+      {
+        "id": "a",
+        "label": "计划"
+      },
+      {
+        "id": "b",
+        "label": "构建"
+      },
+      {
+        "id": "c",
+        "label": "测试"
+      },
+      {
+        "id": "d",
+        "label": "发布"
+      },
+      {
+        "id": "e",
+        "label": "回顾"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-cycle.png",
+      "format": "png",
+      "bytes": 37616
+    }
+  ]
+}
+--- stderr ---
+

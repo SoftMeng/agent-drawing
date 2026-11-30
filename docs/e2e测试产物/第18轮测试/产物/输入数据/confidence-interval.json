@@ -1,0 +1,32 @@
+{
+  "type": "ConfidenceInterval",
+  "data": {
+    "title": "关键指标估计与波动",
+    "items": [
+      {
+        "id": "a",
+        "label": "平均满意度",
+        "value": 82,
+        "secondary": 5
+      },
+      {
+        "id": "b",
+        "label": "次日留存",
+        "value": 46,
+        "secondary": 4
+      },
+      {
+        "id": "c",
+        "label": "客单价",
+        "value": 268,
+        "secondary": 32
+      },
+      {
+        "id": "d",
+        "label": "退款率",
+        "value": 3.4,
+        "secondary": 0.8
+      }
+    ]
+  }
+}

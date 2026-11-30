@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/stacked-bar-horizontal.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-stackedbarhorizontal.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "StackedBarHorizontal",
+  "title": "收入构成",
+  "data": {
+    "title": "收入构成",
+    "items": [
+      {
+        "id": "a1",
+        "label": "华东",
+        "group": "订阅",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "华东",
+        "group": "服务",
+        "value": 40
+      },
+      {
+        "id": "b1",
+        "label": "华北",
+        "group": "订阅",
+        "value": 90
+      },
+      {
+        "id": "b2",
+        "label": "华北",
+        "group": "服务",
+        "value": 65
+      },
+      {
+        "id": "c1",
+        "label": "华南",
+        "group": "订阅",
+        "value": 70
+      },
+      {
+        "id": "c2",
+        "label": "华南",
+        "group": "服务",
+        "value": 30
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-stackedbarhorizontal.png",
+      "format": "png",
+      "bytes": 24826
+    }
+  ]
+}
+--- stderr ---
+

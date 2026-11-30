@@ -1,0 +1,100 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/box-plot-horizontal.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-boxplothorizontal.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BoxPlotHorizontal",
+  "title": "各区域订单金额",
+  "data": {
+    "title": "各区域订单金额",
+    "items": [
+      {
+        "id": "a1",
+        "label": "华东",
+        "group": "华东",
+        "value": 320
+      },
+      {
+        "id": "a2",
+        "label": "华东",
+        "group": "华东",
+        "value": 410
+      },
+      {
+        "id": "a3",
+        "label": "华东",
+        "group": "华东",
+        "value": 520
+      },
+      {
+        "id": "a4",
+        "label": "华东",
+        "group": "华东",
+        "value": 780
+      },
+      {
+        "id": "a5",
+        "label": "华东",
+        "group": "华东",
+        "value": 960
+      },
+      {
+        "id": "b1",
+        "label": "华北",
+        "group": "华北",
+        "value": 210
+      },
+      {
+        "id": "b2",
+        "label": "华北",
+        "group": "华北",
+        "value": 290
+      },
+      {
+        "id": "b3",
+        "label": "华北",
+        "group": "华北",
+        "value": 340
+      },
+      {
+        "id": "b4",
+        "label": "华北",
+        "group": "华北",
+        "value": 480
+      },
+      {
+        "id": "c1",
+        "label": "西南",
+        "group": "西南",
+        "value": 150
+      },
+      {
+        "id": "c2",
+        "label": "西南",
+        "group": "西南",
+        "value": 180
+      },
+      {
+        "id": "c3",
+        "label": "西南",
+        "group": "西南",
+        "value": 240
+      },
+      {
+        "id": "c4",
+        "label": "西南",
+        "group": "西南",
+        "value": 310
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-boxplothorizontal.png",
+      "format": "png",
+      "bytes": 16257
+    }
+  ]
+}
+--- stderr ---
+

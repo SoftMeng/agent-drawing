@@ -1,0 +1,106 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/hex-bin.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-hexbin.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "HexBin",
+  "title": "用户行为聚集分布",
+  "data": {
+    "title": "用户行为聚集分布",
+    "items": [
+      {
+        "id": "a1",
+        "label": "p1",
+        "value": 18,
+        "secondary": 42
+      },
+      {
+        "id": "a2",
+        "label": "p2",
+        "value": 26,
+        "secondary": 55
+      },
+      {
+        "id": "a3",
+        "label": "p3",
+        "value": 34,
+        "secondary": 48
+      },
+      {
+        "id": "a4",
+        "label": "p4",
+        "value": 45,
+        "secondary": 72
+      },
+      {
+        "id": "a5",
+        "label": "p5",
+        "value": 47,
+        "secondary": 68
+      },
+      {
+        "id": "a6",
+        "label": "p6",
+        "value": 61,
+        "secondary": 84
+      },
+      {
+        "id": "a7",
+        "label": "p7",
+        "value": 74,
+        "secondary": 78
+      },
+      {
+        "id": "b1",
+        "label": "p8",
+        "value": 22,
+        "secondary": 36
+      },
+      {
+        "id": "b2",
+        "label": "p9",
+        "value": 23,
+        "secondary": 33
+      },
+      {
+        "id": "b3",
+        "label": "p10",
+        "value": 38,
+        "secondary": 25
+      },
+      {
+        "id": "b4",
+        "label": "p11",
+        "value": 48,
+        "secondary": 32
+      },
+      {
+        "id": "b5",
+        "label": "p12",
+        "value": 58,
+        "secondary": 28
+      },
+      {
+        "id": "b6",
+        "label": "p13",
+        "value": 68,
+        "secondary": 34
+      },
+      {
+        "id": "b7",
+        "label": "p14",
+        "value": 80,
+        "secondary": 30
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-hexbin.png",
+      "format": "png",
+      "bytes": 30837
+    }
+  ]
+}
+--- stderr ---
+

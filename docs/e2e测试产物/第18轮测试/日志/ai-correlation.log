@@ -1,0 +1,87 @@
+$ node render 用相关矩阵展示曝光、点击、转化、价格四个指标之间的相关系数，正相关和负相关要能区分。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-correlation.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "CorrelationMatrix",
+  "title": "曝光点击转化价格相关矩阵",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "曝光点击转化价格相关矩阵",
+    "items": [
+      {
+        "label": "曝光",
+        "value": 1,
+        "group": "曝光",
+        "id": ""
+      },
+      {
+        "label": "曝光",
+        "value": 0.82,
+        "group": "点击",
+        "id": ""
+      },
+      {
+        "label": "曝光",
+        "value": 0.64,
+        "group": "转化",
+        "id": ""
+      },
+      {
+        "label": "曝光",
+        "value": -0.31,
+        "group": "价格",
+        "id": ""
+      },
+      {
+        "label": "点击",
+        "value": 1,
+        "group": "点击",
+        "id": ""
+      },
+      {
+        "label": "点击",
+        "value": 0.71,
+        "group": "转化",
+        "id": ""
+      },
+      {
+        "label": "点击",
+        "value": -0.18,
+        "group": "价格",
+        "id": ""
+      },
+      {
+        "label": "转化",
+        "value": 1,
+        "group": "转化",
+        "id": ""
+      },
+      {
+        "label": "转化",
+        "value": 0.12,
+        "group": "价格",
+        "id": ""
+      },
+      {
+        "label": "价格",
+        "value": 1,
+        "group": "价格",
+        "id": ""
+      }
+    ],
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-correlation.png",
+      "format": "png",
+      "bytes": 37606
+    }
+  ]
+}
+--- stderr ---
+

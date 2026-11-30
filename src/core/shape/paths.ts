@@ -123,6 +123,20 @@ export function roughHexPath(width: number, height: number, seed: number): strin
   ].join(' ');
 }
 
+/** 尖顶六边形的六个顶点（尖顶朝上）：宽 √3r、高 2r。 */
+export function hexPoints(
+  cx: number,
+  cy: number,
+  radius: number,
+): { x: number; y: number }[] {
+  const points: { x: number; y: number }[] = [];
+  for (let i = 0; i < 6; i += 1) {
+    const angle = (Math.PI / 3) * i - Math.PI / 2;
+    points.push({ x: cx + radius * Math.cos(angle), y: cy + radius * Math.sin(angle) });
+  }
+  return points;
+}
+
 /** 统一入口：按形状与风格选路径。 */
 export function shapePath(
   shape: NodeShape,

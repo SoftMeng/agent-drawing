@@ -1,0 +1,28 @@
+{
+  "type": "Bar",
+  "data": {
+    "title": "季度营收（万元）",
+    "items": [
+      {
+        "id": "a",
+        "label": "Q1",
+        "value": 128
+      },
+      {
+        "id": "b",
+        "label": "Q2",
+        "value": 214
+      },
+      {
+        "id": "c",
+        "label": "Q3",
+        "value": 302
+      },
+      {
+        "id": "d",
+        "label": "Q4",
+        "value": 276
+      }
+    ]
+  }
+}

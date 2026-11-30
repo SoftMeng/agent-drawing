@@ -1,0 +1,82 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/edge-twelve.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/边界与错误/edge-twelve.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Process",
+  "title": "十二条目",
+  "data": {
+    "title": "十二条目",
+    "items": [
+      {
+        "id": "i0",
+        "label": "步骤 1",
+        "description": "第 1 步的说明文字"
+      },
+      {
+        "id": "i1",
+        "label": "步骤 2",
+        "description": "第 2 步的说明文字"
+      },
+      {
+        "id": "i2",
+        "label": "步骤 3",
+        "description": "第 3 步的说明文字"
+      },
+      {
+        "id": "i3",
+        "label": "步骤 4",
+        "description": "第 4 步的说明文字"
+      },
+      {
+        "id": "i4",
+        "label": "步骤 5",
+        "description": "第 5 步的说明文字"
+      },
+      {
+        "id": "i5",
+        "label": "步骤 6",
+        "description": "第 6 步的说明文字"
+      },
+      {
+        "id": "i6",
+        "label": "步骤 7",
+        "description": "第 7 步的说明文字"
+      },
+      {
+        "id": "i7",
+        "label": "步骤 8",
+        "description": "第 8 步的说明文字"
+      },
+      {
+        "id": "i8",
+        "label": "步骤 9",
+        "description": "第 9 步的说明文字"
+      },
+      {
+        "id": "i9",
+        "label": "步骤 10",
+        "description": "第 10 步的说明文字"
+      },
+      {
+        "id": "i10",
+        "label": "步骤 11",
+        "description": "第 11 步的说明文字"
+      },
+      {
+        "id": "i11",
+        "label": "步骤 12",
+        "description": "第 12 步的说明文字"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/边界与错误/edge-twelve.png",
+      "format": "png",
+      "bytes": 72765
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,76 @@
+$ node render 请做一张逐项对比表：自研方案和采购方案在性能、成本、落地周期、维护难度四个维度上分别是什么情况？ -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-table.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "CompareCards",
+  "title": "自研方案与采购方案逐项对比",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "自研方案与采购方案逐项对比",
+    "items": [
+      {
+        "id": "s1",
+        "label": "性能",
+        "description": "可深度定制，指标上限高",
+        "group": "自研方案"
+      },
+      {
+        "id": "s2",
+        "label": "成本",
+        "description": "前期研发投入大，长期摊薄",
+        "group": "自研方案"
+      },
+      {
+        "id": "s3",
+        "label": "落地周期",
+        "description": "周期长，需团队与联调",
+        "group": "自研方案"
+      },
+      {
+        "id": "s4",
+        "label": "维护难度",
+        "description": "自担迭代与故障责任",
+        "group": "自研方案"
+      },
+      {
+        "id": "p1",
+        "label": "性能",
+        "description": "标准能力为主，定制受限",
+        "group": "采购方案"
+      },
+      {
+        "id": "p2",
+        "label": "成本",
+        "description": "采购与订阅费用持续支出",
+        "group": "采购方案"
+      },
+      {
+        "id": "p3",
+        "label": "落地周期",
+        "description": "上线快，配置即可见效",
+        "group": "采购方案"
+      },
+      {
+        "id": "p4",
+        "label": "维护难度",
+        "description": "由厂商负责升级支持",
+        "group": "采购方案"
+      }
+    ],
+    "layout": {
+      "density": "balanced",
+      "direction": "horizontal"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/AI抽取/ai-table.png",
+      "format": "png",
+      "bytes": 39709
+    }
+  ]
+}
+--- stderr ---
+

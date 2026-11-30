@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/sparkline.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-sparkline.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Sparkline",
+  "title": "核心指标走势",
+  "data": {
+    "title": "核心指标走势",
+    "items": [
+      {
+        "id": "a1",
+        "label": "1月",
+        "group": "活跃用户",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "2月",
+        "group": "活跃用户",
+        "value": 145
+      },
+      {
+        "id": "a3",
+        "label": "3月",
+        "group": "活跃用户",
+        "value": 168
+      },
+      {
+        "id": "b1",
+        "label": "1月",
+        "group": "付费用户",
+        "value": 30
+      },
+      {
+        "id": "b2",
+        "label": "2月",
+        "group": "付费用户",
+        "value": 42
+      },
+      {
+        "id": "b3",
+        "label": "3月",
+        "group": "付费用户",
+        "value": 55
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-sparkline.png",
+      "format": "png",
+      "bytes": 18171
+    }
+  ]
+}
+--- stderr ---
+

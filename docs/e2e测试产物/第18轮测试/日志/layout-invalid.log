@@ -1,0 +1,6 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/process.json --density huge
+exit: 1
+--- stdout ---
+
+--- stderr ---
+✗ 无效的 --density：huge（可选：compact / balanced / spacious）

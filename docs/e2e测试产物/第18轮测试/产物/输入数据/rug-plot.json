@@ -1,0 +1,68 @@
+{
+  "type": "RugPlot",
+  "data": {
+    "title": "各渠道订单金额分布",
+    "items": [
+      {
+        "id": "a1",
+        "label": "线上",
+        "group": "线上",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "线上",
+        "group": "线上",
+        "value": 180
+      },
+      {
+        "id": "a3",
+        "label": "线上",
+        "group": "线上",
+        "value": 260
+      },
+      {
+        "id": "a4",
+        "label": "线上",
+        "group": "线上",
+        "value": 340
+      },
+      {
+        "id": "a5",
+        "label": "线上",
+        "group": "线上",
+        "value": 420
+      },
+      {
+        "id": "b1",
+        "label": "门店",
+        "group": "门店",
+        "value": 90
+      },
+      {
+        "id": "b2",
+        "label": "门店",
+        "group": "门店",
+        "value": 150
+      },
+      {
+        "id": "b3",
+        "label": "门店",
+        "group": "门店",
+        "value": 210
+      },
+      {
+        "id": "b4",
+        "label": "门店",
+        "group": "门店",
+        "value": 290
+      },
+      {
+        "id": "b5",
+        "label": "门店",
+        "group": "门店",
+        "value": 380
+      }
+    ]
+  }
+}

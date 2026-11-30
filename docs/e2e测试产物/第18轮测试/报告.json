@@ -1,0 +1,9610 @@
+{
+  "round": "第18轮测试",
+  "startedAt": "2026-11-30T15:21:00.101Z",
+  "finishedAt": "2026-11-30T15:23:52.815Z",
+  "durationMs": 172714,
+  "cliEntry": "dist/cli/main.js",
+  "summary": {
+    "total": 169,
+    "passed": 168,
+    "failed": 1,
+    "skipped": 0,
+    "byCategory": {
+      "图表类型": {
+        "total": 111,
+        "passed": 111,
+        "failed": 0,
+        "skipped": 0
+      },
+      "主题": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      },
+      "配色": {
+        "total": 6,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0
+      },
+      "布局意图": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0
+      },
+      "AI 抽取": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "skipped": 0
+      },
+      "接口": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0,
+        "skipped": 0
+      },
+      "边界与错误": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0
+      },
+      "质量断言": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0
+      },
+      "可复现性": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "type-process",
+      "category": "图表类型",
+      "name": "Process 渲染",
+      "status": "pass",
+      "durationMs": 1074,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-process.png",
+        "产物/图表类型/type-process.svg"
+      ],
+      "logs": [
+        "日志/type-process.log"
+      ]
+    },
+    {
+      "id": "type-cycle",
+      "category": "图表类型",
+      "name": "Cycle 渲染",
+      "status": "pass",
+      "durationMs": 833,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Cycle",
+          "ok": true,
+          "detail": "实际 Cycle"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-cycle.png",
+        "产物/图表类型/type-cycle.svg"
+      ],
+      "logs": [
+        "日志/type-cycle.log"
+      ]
+    },
+    {
+      "id": "type-pyramid",
+      "category": "图表类型",
+      "name": "Pyramid 渲染",
+      "status": "pass",
+      "durationMs": 892,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Pyramid",
+          "ok": true,
+          "detail": "实际 Pyramid"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-pyramid.png",
+        "产物/图表类型/type-pyramid.svg"
+      ],
+      "logs": [
+        "日志/type-pyramid.log"
+      ]
+    },
+    {
+      "id": "type-timeline",
+      "category": "图表类型",
+      "name": "Timeline 渲染",
+      "status": "pass",
+      "durationMs": 810,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Timeline",
+          "ok": true,
+          "detail": "实际 Timeline"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-timeline.png",
+        "产物/图表类型/type-timeline.svg"
+      ],
+      "logs": [
+        "日志/type-timeline.log"
+      ]
+    },
+    {
+      "id": "type-table",
+      "category": "图表类型",
+      "name": "Table 渲染",
+      "status": "pass",
+      "durationMs": 905,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Table",
+          "ok": true,
+          "detail": "实际 Table"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-table.png",
+        "产物/图表类型/type-table.svg"
+      ],
+      "logs": [
+        "日志/type-table.log"
+      ]
+    },
+    {
+      "id": "type-bar",
+      "category": "图表类型",
+      "name": "Bar 渲染",
+      "status": "pass",
+      "durationMs": 770,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Bar",
+          "ok": true,
+          "detail": "实际 Bar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-bar.png",
+        "产物/图表类型/type-bar.svg"
+      ],
+      "logs": [
+        "日志/type-bar.log"
+      ]
+    },
+    {
+      "id": "type-line",
+      "category": "图表类型",
+      "name": "Line 渲染",
+      "status": "pass",
+      "durationMs": 943,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Line",
+          "ok": true,
+          "detail": "实际 Line"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-line.png",
+        "产物/图表类型/type-line.svg"
+      ],
+      "logs": [
+        "日志/type-line.log"
+      ]
+    },
+    {
+      "id": "type-area",
+      "category": "图表类型",
+      "name": "Area 渲染",
+      "status": "pass",
+      "durationMs": 915,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Area",
+          "ok": true,
+          "detail": "实际 Area"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-area.png",
+        "产物/图表类型/type-area.svg"
+      ],
+      "logs": [
+        "日志/type-area.log"
+      ]
+    },
+    {
+      "id": "type-scatter",
+      "category": "图表类型",
+      "name": "Scatter 渲染",
+      "status": "pass",
+      "durationMs": 747,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Scatter",
+          "ok": true,
+          "detail": "实际 Scatter"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-scatter.png",
+        "产物/图表类型/type-scatter.svg"
+      ],
+      "logs": [
+        "日志/type-scatter.log"
+      ]
+    },
+    {
+      "id": "type-bubble",
+      "category": "图表类型",
+      "name": "Bubble 渲染",
+      "status": "pass",
+      "durationMs": 757,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Bubble",
+          "ok": true,
+          "detail": "实际 Bubble"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-bubble.png",
+        "产物/图表类型/type-bubble.svg"
+      ],
+      "logs": [
+        "日志/type-bubble.log"
+      ]
+    },
+    {
+      "id": "type-lollipop",
+      "category": "图表类型",
+      "name": "Lollipop 渲染",
+      "status": "pass",
+      "durationMs": 768,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Lollipop",
+          "ok": true,
+          "detail": "实际 Lollipop"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-lollipop.png",
+        "产物/图表类型/type-lollipop.svg"
+      ],
+      "logs": [
+        "日志/type-lollipop.log"
+      ]
+    },
+    {
+      "id": "type-groupedbar",
+      "category": "图表类型",
+      "name": "GroupedBar 渲染",
+      "status": "pass",
+      "durationMs": 817,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 GroupedBar",
+          "ok": true,
+          "detail": "实际 GroupedBar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-groupedbar.png",
+        "产物/图表类型/type-groupedbar.svg"
+      ],
+      "logs": [
+        "日志/type-groupedbar.log"
+      ]
+    },
+    {
+      "id": "type-waterfall",
+      "category": "图表类型",
+      "name": "Waterfall 渲染",
+      "status": "pass",
+      "durationMs": 800,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Waterfall",
+          "ok": true,
+          "detail": "实际 Waterfall"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-waterfall.png",
+        "产物/图表类型/type-waterfall.svg"
+      ],
+      "logs": [
+        "日志/type-waterfall.log"
+      ]
+    },
+    {
+      "id": "type-histogram",
+      "category": "图表类型",
+      "name": "Histogram 渲染",
+      "status": "pass",
+      "durationMs": 752,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Histogram",
+          "ok": true,
+          "detail": "实际 Histogram"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-histogram.png",
+        "产物/图表类型/type-histogram.svg"
+      ],
+      "logs": [
+        "日志/type-histogram.log"
+      ]
+    },
+    {
+      "id": "type-boxplot",
+      "category": "图表类型",
+      "name": "BoxPlot 渲染",
+      "status": "pass",
+      "durationMs": 721,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 BoxPlot",
+          "ok": true,
+          "detail": "实际 BoxPlot"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-boxplot.png",
+        "产物/图表类型/type-boxplot.svg"
+      ],
+      "logs": [
+        "日志/type-boxplot.log"
+      ]
+    },
+    {
+      "id": "type-radar",
+      "category": "图表类型",
+      "name": "Radar 渲染",
+      "status": "pass",
+      "durationMs": 807,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Radar",
+          "ok": true,
+          "detail": "实际 Radar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-radar.png",
+        "产物/图表类型/type-radar.svg"
+      ],
+      "logs": [
+        "日志/type-radar.log"
+      ]
+    },
+    {
+      "id": "type-funnel",
+      "category": "图表类型",
+      "name": "Funnel 渲染",
+      "status": "pass",
+      "durationMs": 794,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Funnel",
+          "ok": true,
+          "detail": "实际 Funnel"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-funnel.png",
+        "产物/图表类型/type-funnel.svg"
+      ],
+      "logs": [
+        "日志/type-funnel.log"
+      ]
+    },
+    {
+      "id": "type-heatmap",
+      "category": "图表类型",
+      "name": "Heatmap 渲染",
+      "status": "pass",
+      "durationMs": 939,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Heatmap",
+          "ok": true,
+          "detail": "实际 Heatmap"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-heatmap.png",
+        "产物/图表类型/type-heatmap.svg"
+      ],
+      "logs": [
+        "日志/type-heatmap.log"
+      ]
+    },
+    {
+      "id": "type-pareto",
+      "category": "图表类型",
+      "name": "Pareto 渲染",
+      "status": "pass",
+      "durationMs": 983,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Pareto",
+          "ok": true,
+          "detail": "实际 Pareto"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-pareto.png",
+        "产物/图表类型/type-pareto.svg"
+      ],
+      "logs": [
+        "日志/type-pareto.log"
+      ]
+    },
+    {
+      "id": "type-stepline",
+      "category": "图表类型",
+      "name": "StepLine 渲染",
+      "status": "pass",
+      "durationMs": 939,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 StepLine",
+          "ok": true,
+          "detail": "实际 StepLine"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-stepline.png",
+        "产物/图表类型/type-stepline.svg"
+      ],
+      "logs": [
+        "日志/type-stepline.log"
+      ]
+    },
+    {
+      "id": "type-gauge",
+      "category": "图表类型",
+      "name": "Gauge 渲染",
+      "status": "pass",
+      "durationMs": 873,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Gauge",
+          "ok": true,
+          "detail": "实际 Gauge"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-gauge.png",
+        "产物/图表类型/type-gauge.svg"
+      ],
+      "logs": [
+        "日志/type-gauge.log"
+      ]
+    },
+    {
+      "id": "type-slopechart",
+      "category": "图表类型",
+      "name": "SlopeChart 渲染",
+      "status": "pass",
+      "durationMs": 1010,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 SlopeChart",
+          "ok": true,
+          "detail": "实际 SlopeChart"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-slopechart.png",
+        "产物/图表类型/type-slopechart.svg"
+      ],
+      "logs": [
+        "日志/type-slopechart.log"
+      ]
+    },
+    {
+      "id": "type-pie",
+      "category": "图表类型",
+      "name": "Pie 渲染",
+      "status": "pass",
+      "durationMs": 954,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Pie",
+          "ok": true,
+          "detail": "实际 Pie"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-pie.png",
+        "产物/图表类型/type-pie.svg"
+      ],
+      "logs": [
+        "日志/type-pie.log"
+      ]
+    },
+    {
+      "id": "type-donut",
+      "category": "图表类型",
+      "name": "Donut 渲染",
+      "status": "pass",
+      "durationMs": 683,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Donut",
+          "ok": true,
+          "detail": "实际 Donut"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-donut.png",
+        "产物/图表类型/type-donut.svg"
+      ],
+      "logs": [
+        "日志/type-donut.log"
+      ]
+    },
+    {
+      "id": "type-rose",
+      "category": "图表类型",
+      "name": "Rose 渲染",
+      "status": "pass",
+      "durationMs": 721,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Rose",
+          "ok": true,
+          "detail": "实际 Rose"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-rose.png",
+        "产物/图表类型/type-rose.svg"
+      ],
+      "logs": [
+        "日志/type-rose.log"
+      ]
+    },
+    {
+      "id": "type-wheel",
+      "category": "图表类型",
+      "name": "Wheel 渲染",
+      "status": "pass",
+      "durationMs": 745,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Wheel",
+          "ok": true,
+          "detail": "实际 Wheel"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-wheel.png",
+        "产物/图表类型/type-wheel.svg"
+      ],
+      "logs": [
+        "日志/type-wheel.log"
+      ]
+    },
+    {
+      "id": "type-flower",
+      "category": "图表类型",
+      "name": "Flower 渲染",
+      "status": "pass",
+      "durationMs": 749,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Flower",
+          "ok": true,
+          "detail": "实际 Flower"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-flower.png",
+        "产物/图表类型/type-flower.svg"
+      ],
+      "logs": [
+        "日志/type-flower.log"
+      ]
+    },
+    {
+      "id": "type-fan",
+      "category": "图表类型",
+      "name": "Fan 渲染",
+      "status": "pass",
+      "durationMs": 923,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Fan",
+          "ok": true,
+          "detail": "实际 Fan"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-fan.png",
+        "产物/图表类型/type-fan.svg"
+      ],
+      "logs": [
+        "日志/type-fan.log"
+      ]
+    },
+    {
+      "id": "type-universal",
+      "category": "图表类型",
+      "name": "Universal 渲染",
+      "status": "pass",
+      "durationMs": 1044,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Universal",
+          "ok": true,
+          "detail": "实际 Universal"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-universal.png",
+        "产物/图表类型/type-universal.svg"
+      ],
+      "logs": [
+        "日志/type-universal.log"
+      ]
+    },
+    {
+      "id": "type-architecture",
+      "category": "图表类型",
+      "name": "Architecture 渲染",
+      "status": "pass",
+      "durationMs": 1745,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Architecture",
+          "ok": true,
+          "detail": "实际 Architecture"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-architecture.png",
+        "产物/图表类型/type-architecture.svg"
+      ],
+      "logs": [
+        "日志/type-architecture.log"
+      ]
+    },
+    {
+      "id": "type-orgchart",
+      "category": "图表类型",
+      "name": "OrgChart 渲染",
+      "status": "pass",
+      "durationMs": 921,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 OrgChart",
+          "ok": true,
+          "detail": "实际 OrgChart"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-orgchart.png",
+        "产物/图表类型/type-orgchart.svg"
+      ],
+      "logs": [
+        "日志/type-orgchart.log"
+      ]
+    },
+    {
+      "id": "type-treemap",
+      "category": "图表类型",
+      "name": "Treemap 渲染",
+      "status": "pass",
+      "durationMs": 841,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Treemap",
+          "ok": true,
+          "detail": "实际 Treemap"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-treemap.png",
+        "产物/图表类型/type-treemap.svg"
+      ],
+      "logs": [
+        "日志/type-treemap.log"
+      ]
+    },
+    {
+      "id": "type-sunburst",
+      "category": "图表类型",
+      "name": "Sunburst 渲染",
+      "status": "pass",
+      "durationMs": 886,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Sunburst",
+          "ok": true,
+          "detail": "实际 Sunburst"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-sunburst.png",
+        "产物/图表类型/type-sunburst.svg"
+      ],
+      "logs": [
+        "日志/type-sunburst.log"
+      ]
+    },
+    {
+      "id": "type-treehorizontal",
+      "category": "图表类型",
+      "name": "TreeHorizontal 渲染",
+      "status": "pass",
+      "durationMs": 1009,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 TreeHorizontal",
+          "ok": true,
+          "detail": "实际 TreeHorizontal"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-treehorizontal.png",
+        "产物/图表类型/type-treehorizontal.svg"
+      ],
+      "logs": [
+        "日志/type-treehorizontal.log"
+      ]
+    },
+    {
+      "id": "type-mindmap",
+      "category": "图表类型",
+      "name": "MindMap 渲染",
+      "status": "pass",
+      "durationMs": 960,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 MindMap",
+          "ok": true,
+          "detail": "实际 MindMap"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-mindmap.png",
+        "产物/图表类型/type-mindmap.svg"
+      ],
+      "logs": [
+        "日志/type-mindmap.log"
+      ]
+    },
+    {
+      "id": "type-dendrogram",
+      "category": "图表类型",
+      "name": "Dendrogram 渲染",
+      "status": "pass",
+      "durationMs": 953,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Dendrogram",
+          "ok": true,
+          "detail": "实际 Dendrogram"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-dendrogram.png",
+        "产物/图表类型/type-dendrogram.svg"
+      ],
+      "logs": [
+        "日志/type-dendrogram.log"
+      ]
+    },
+    {
+      "id": "type-icicle",
+      "category": "图表类型",
+      "name": "Icicle 渲染",
+      "status": "pass",
+      "durationMs": 843,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Icicle",
+          "ok": true,
+          "detail": "实际 Icicle"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-icicle.png",
+        "产物/图表类型/type-icicle.svg"
+      ],
+      "logs": [
+        "日志/type-icicle.log"
+      ]
+    },
+    {
+      "id": "type-bubblehierarchy",
+      "category": "图表类型",
+      "name": "BubbleHierarchy 渲染",
+      "status": "pass",
+      "durationMs": 817,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 BubbleHierarchy",
+          "ok": true,
+          "detail": "实际 BubbleHierarchy"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-bubblehierarchy.png",
+        "产物/图表类型/type-bubblehierarchy.svg"
+      ],
+      "logs": [
+        "日志/type-bubblehierarchy.log"
+      ]
+    },
+    {
+      "id": "type-kanban",
+      "category": "图表类型",
+      "name": "Kanban 渲染",
+      "status": "pass",
+      "durationMs": 878,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Kanban",
+          "ok": true,
+          "detail": "实际 Kanban"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-kanban.png",
+        "产物/图表类型/type-kanban.svg"
+      ],
+      "logs": [
+        "日志/type-kanban.log"
+      ]
+    },
+    {
+      "id": "type-swimlane",
+      "category": "图表类型",
+      "name": "Swimlane 渲染",
+      "status": "pass",
+      "durationMs": 911,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Swimlane",
+          "ok": true,
+          "detail": "实际 Swimlane"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-swimlane.png",
+        "产物/图表类型/type-swimlane.svg"
+      ],
+      "logs": [
+        "日志/type-swimlane.log"
+      ]
+    },
+    {
+      "id": "type-swot",
+      "category": "图表类型",
+      "name": "Swot 渲染",
+      "status": "pass",
+      "durationMs": 927,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Swot",
+          "ok": true,
+          "detail": "实际 Swot"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-swot.png",
+        "产物/图表类型/type-swot.svg"
+      ],
+      "logs": [
+        "日志/type-swot.log"
+      ]
+    },
+    {
+      "id": "type-arcdiagram",
+      "category": "图表类型",
+      "name": "ArcDiagram 渲染",
+      "status": "pass",
+      "durationMs": 860,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ArcDiagram",
+          "ok": true,
+          "detail": "实际 ArcDiagram"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-arcdiagram.png",
+        "产物/图表类型/type-arcdiagram.svg"
+      ],
+      "logs": [
+        "日志/type-arcdiagram.log"
+      ]
+    },
+    {
+      "id": "type-sequencediagram",
+      "category": "图表类型",
+      "name": "SequenceDiagram 渲染",
+      "status": "pass",
+      "durationMs": 889,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 SequenceDiagram",
+          "ok": true,
+          "detail": "实际 SequenceDiagram"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-sequencediagram.png",
+        "产物/图表类型/type-sequencediagram.svg"
+      ],
+      "logs": [
+        "日志/type-sequencediagram.log"
+      ]
+    },
+    {
+      "id": "type-sankey",
+      "category": "图表类型",
+      "name": "Sankey 渲染",
+      "status": "pass",
+      "durationMs": 814,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Sankey",
+          "ok": true,
+          "detail": "实际 Sankey"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-sankey.png",
+        "产物/图表类型/type-sankey.svg"
+      ],
+      "logs": [
+        "日志/type-sankey.log"
+      ]
+    },
+    {
+      "id": "type-violin",
+      "category": "图表类型",
+      "name": "Violin 渲染",
+      "status": "pass",
+      "durationMs": 707,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Violin",
+          "ok": true,
+          "detail": "实际 Violin"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-violin.png",
+        "产物/图表类型/type-violin.svg"
+      ],
+      "logs": [
+        "日志/type-violin.log"
+      ]
+    },
+    {
+      "id": "type-dumbbell",
+      "category": "图表类型",
+      "name": "Dumbbell 渲染",
+      "status": "pass",
+      "durationMs": 816,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Dumbbell",
+          "ok": true,
+          "detail": "实际 Dumbbell"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-dumbbell.png",
+        "产物/图表类型/type-dumbbell.svg"
+      ],
+      "logs": [
+        "日志/type-dumbbell.log"
+      ]
+    },
+    {
+      "id": "type-tornado",
+      "category": "图表类型",
+      "name": "Tornado 渲染",
+      "status": "pass",
+      "durationMs": 875,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Tornado",
+          "ok": true,
+          "detail": "实际 Tornado"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-tornado.png",
+        "产物/图表类型/type-tornado.svg"
+      ],
+      "logs": [
+        "日志/type-tornado.log"
+      ]
+    },
+    {
+      "id": "type-waffle",
+      "category": "图表类型",
+      "name": "Waffle 渲染",
+      "status": "pass",
+      "durationMs": 830,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Waffle",
+          "ok": true,
+          "detail": "实际 Waffle"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-waffle.png",
+        "产物/图表类型/type-waffle.svg"
+      ],
+      "logs": [
+        "日志/type-waffle.log"
+      ]
+    },
+    {
+      "id": "type-kpicard",
+      "category": "图表类型",
+      "name": "KpiCard 渲染",
+      "status": "pass",
+      "durationMs": 967,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 KpiCard",
+          "ok": true,
+          "detail": "实际 KpiCard"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-kpicard.png",
+        "产物/图表类型/type-kpicard.svg"
+      ],
+      "logs": [
+        "日志/type-kpicard.log"
+      ]
+    },
+    {
+      "id": "type-progressring",
+      "category": "图表类型",
+      "name": "ProgressRing 渲染",
+      "status": "pass",
+      "durationMs": 800,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ProgressRing",
+          "ok": true,
+          "detail": "实际 ProgressRing"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-progressring.png",
+        "产物/图表类型/type-progressring.svg"
+      ],
+      "logs": [
+        "日志/type-progressring.log"
+      ]
+    },
+    {
+      "id": "type-proscons",
+      "category": "图表类型",
+      "name": "ProsCons 渲染",
+      "status": "pass",
+      "durationMs": 860,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ProsCons",
+          "ok": true,
+          "detail": "实际 ProsCons"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-proscons.png",
+        "产物/图表类型/type-proscons.svg"
+      ],
+      "logs": [
+        "日志/type-proscons.log"
+      ]
+    },
+    {
+      "id": "type-pest",
+      "category": "图表类型",
+      "name": "Pest 渲染",
+      "status": "pass",
+      "durationMs": 927,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Pest",
+          "ok": true,
+          "detail": "实际 Pest"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-pest.png",
+        "产物/图表类型/type-pest.svg"
+      ],
+      "logs": [
+        "日志/type-pest.log"
+      ]
+    },
+    {
+      "id": "type-statemachine",
+      "category": "图表类型",
+      "name": "StateMachine 渲染",
+      "status": "pass",
+      "durationMs": 1007,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 StateMachine",
+          "ok": true,
+          "detail": "实际 StateMachine"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-statemachine.png",
+        "产物/图表类型/type-statemachine.svg"
+      ],
+      "logs": [
+        "日志/type-statemachine.log"
+      ]
+    },
+    {
+      "id": "type-erdiagram",
+      "category": "图表类型",
+      "name": "ErDiagram 渲染",
+      "status": "pass",
+      "durationMs": 822,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ErDiagram",
+          "ok": true,
+          "detail": "实际 ErDiagram"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-erdiagram.png",
+        "产物/图表类型/type-erdiagram.svg"
+      ],
+      "logs": [
+        "日志/type-erdiagram.log"
+      ]
+    },
+    {
+      "id": "type-networktopology",
+      "category": "图表类型",
+      "name": "NetworkTopology 渲染",
+      "status": "pass",
+      "durationMs": 839,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 NetworkTopology",
+          "ok": true,
+          "detail": "实际 NetworkTopology"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-networktopology.png",
+        "产物/图表类型/type-networktopology.svg"
+      ],
+      "logs": [
+        "日志/type-networktopology.log"
+      ]
+    },
+    {
+      "id": "type-quotecard",
+      "category": "图表类型",
+      "name": "QuoteCard 渲染",
+      "status": "pass",
+      "durationMs": 1112,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 QuoteCard",
+          "ok": true,
+          "detail": "实际 QuoteCard"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-quotecard.png",
+        "产物/图表类型/type-quotecard.svg"
+      ],
+      "logs": [
+        "日志/type-quotecard.log"
+      ]
+    },
+    {
+      "id": "type-decisiontree",
+      "category": "图表类型",
+      "name": "DecisionTree 渲染",
+      "status": "pass",
+      "durationMs": 964,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 DecisionTree",
+          "ok": true,
+          "detail": "实际 DecisionTree"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-decisiontree.png",
+        "产物/图表类型/type-decisiontree.svg"
+      ],
+      "logs": [
+        "日志/type-decisiontree.log"
+      ]
+    },
+    {
+      "id": "type-featuregrid",
+      "category": "图表类型",
+      "name": "FeatureGrid 渲染",
+      "status": "pass",
+      "durationMs": 848,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 FeatureGrid",
+          "ok": true,
+          "detail": "实际 FeatureGrid"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-featuregrid.png",
+        "产物/图表类型/type-featuregrid.svg"
+      ],
+      "logs": [
+        "日志/type-featuregrid.log"
+      ]
+    },
+    {
+      "id": "type-businessmodelcanvas",
+      "category": "图表类型",
+      "name": "BusinessModelCanvas 渲染",
+      "status": "pass",
+      "durationMs": 973,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 BusinessModelCanvas",
+          "ok": true,
+          "detail": "实际 BusinessModelCanvas"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-businessmodelcanvas.png",
+        "产物/图表类型/type-businessmodelcanvas.svg"
+      ],
+      "logs": [
+        "日志/type-businessmodelcanvas.log"
+      ]
+    },
+    {
+      "id": "type-radialbar",
+      "category": "图表类型",
+      "name": "RadialBar 渲染",
+      "status": "pass",
+      "durationMs": 764,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 RadialBar",
+          "ok": true,
+          "detail": "实际 RadialBar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-radialbar.png",
+        "产物/图表类型/type-radialbar.svg"
+      ],
+      "logs": [
+        "日志/type-radialbar.log"
+      ]
+    },
+    {
+      "id": "type-chord",
+      "category": "图表类型",
+      "name": "Chord 渲染",
+      "status": "pass",
+      "durationMs": 829,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Chord",
+          "ok": true,
+          "detail": "实际 Chord"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-chord.png",
+        "产物/图表类型/type-chord.svg"
+      ],
+      "logs": [
+        "日志/type-chord.log"
+      ]
+    },
+    {
+      "id": "type-stripplot",
+      "category": "图表类型",
+      "name": "StripPlot 渲染",
+      "status": "pass",
+      "durationMs": 746,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 StripPlot",
+          "ok": true,
+          "detail": "实际 StripPlot"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-stripplot.png",
+        "产物/图表类型/type-stripplot.svg"
+      ],
+      "logs": [
+        "日志/type-stripplot.log"
+      ]
+    },
+    {
+      "id": "type-populationpyramid",
+      "category": "图表类型",
+      "name": "PopulationPyramid 渲染",
+      "status": "pass",
+      "durationMs": 1023,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 PopulationPyramid",
+          "ok": true,
+          "detail": "实际 PopulationPyramid"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-populationpyramid.png",
+        "产物/图表类型/type-populationpyramid.svg"
+      ],
+      "logs": [
+        "日志/type-populationpyramid.log"
+      ]
+    },
+    {
+      "id": "type-gantt",
+      "category": "图表类型",
+      "name": "Gantt 渲染",
+      "status": "pass",
+      "durationMs": 1065,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Gantt",
+          "ok": true,
+          "detail": "实际 Gantt"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-gantt.png",
+        "产物/图表类型/type-gantt.svg"
+      ],
+      "logs": [
+        "日志/type-gantt.log"
+      ]
+    },
+    {
+      "id": "type-roadmap",
+      "category": "图表类型",
+      "name": "Roadmap 渲染",
+      "status": "pass",
+      "durationMs": 1281,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Roadmap",
+          "ok": true,
+          "detail": "实际 Roadmap"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-roadmap.png",
+        "产物/图表类型/type-roadmap.svg"
+      ],
+      "logs": [
+        "日志/type-roadmap.log"
+      ]
+    },
+    {
+      "id": "type-networkmatrix",
+      "category": "图表类型",
+      "name": "NetworkMatrix 渲染",
+      "status": "pass",
+      "durationMs": 868,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 NetworkMatrix",
+          "ok": true,
+          "detail": "实际 NetworkMatrix"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-networkmatrix.png",
+        "产物/图表类型/type-networkmatrix.svg"
+      ],
+      "logs": [
+        "日志/type-networkmatrix.log"
+      ]
+    },
+    {
+      "id": "type-stackarea",
+      "category": "图表类型",
+      "name": "StackArea 渲染",
+      "status": "pass",
+      "durationMs": 826,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 StackArea",
+          "ok": true,
+          "detail": "实际 StackArea"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-stackarea.png",
+        "产物/图表类型/type-stackarea.svg"
+      ],
+      "logs": [
+        "日志/type-stackarea.log"
+      ]
+    },
+    {
+      "id": "type-timelinevertical",
+      "category": "图表类型",
+      "name": "TimelineVertical 渲染",
+      "status": "pass",
+      "durationMs": 1122,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 TimelineVertical",
+          "ok": true,
+          "detail": "实际 TimelineVertical"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-timelinevertical.png",
+        "产物/图表类型/type-timelinevertical.svg"
+      ],
+      "logs": [
+        "日志/type-timelinevertical.log"
+      ]
+    },
+    {
+      "id": "type-multiline",
+      "category": "图表类型",
+      "name": "MultiLine 渲染",
+      "status": "pass",
+      "durationMs": 863,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 MultiLine",
+          "ok": true,
+          "detail": "实际 MultiLine"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-multiline.png",
+        "产物/图表类型/type-multiline.svg"
+      ],
+      "logs": [
+        "日志/type-multiline.log"
+      ]
+    },
+    {
+      "id": "type-multiradar",
+      "category": "图表类型",
+      "name": "MultiRadar 渲染",
+      "status": "pass",
+      "durationMs": 872,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 MultiRadar",
+          "ok": true,
+          "detail": "实际 MultiRadar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-multiradar.png",
+        "产物/图表类型/type-multiradar.svg"
+      ],
+      "logs": [
+        "日志/type-multiradar.log"
+      ]
+    },
+    {
+      "id": "type-progresslist",
+      "category": "图表类型",
+      "name": "ProgressList 渲染",
+      "status": "pass",
+      "durationMs": 807,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ProgressList",
+          "ok": true,
+          "detail": "实际 ProgressList"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-progresslist.png",
+        "产物/图表类型/type-progresslist.svg"
+      ],
+      "logs": [
+        "日志/type-progresslist.log"
+      ]
+    },
+    {
+      "id": "type-sparkline",
+      "category": "图表类型",
+      "name": "Sparkline 渲染",
+      "status": "pass",
+      "durationMs": 762,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Sparkline",
+          "ok": true,
+          "detail": "实际 Sparkline"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-sparkline.png",
+        "产物/图表类型/type-sparkline.svg"
+      ],
+      "logs": [
+        "日志/type-sparkline.log"
+      ]
+    },
+    {
+      "id": "type-quadrant",
+      "category": "图表类型",
+      "name": "Quadrant 渲染",
+      "status": "pass",
+      "durationMs": 843,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Quadrant",
+          "ok": true,
+          "detail": "实际 Quadrant"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-quadrant.png",
+        "产物/图表类型/type-quadrant.svg"
+      ],
+      "logs": [
+        "日志/type-quadrant.log"
+      ]
+    },
+    {
+      "id": "type-bubblescatter",
+      "category": "图表类型",
+      "name": "BubbleScatter 渲染",
+      "status": "pass",
+      "durationMs": 884,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 BubbleScatter",
+          "ok": true,
+          "detail": "实际 BubbleScatter"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-bubblescatter.png",
+        "产物/图表类型/type-bubblescatter.svg"
+      ],
+      "logs": [
+        "日志/type-bubblescatter.log"
+      ]
+    },
+    {
+      "id": "type-stackedbar",
+      "category": "图表类型",
+      "name": "StackedBar 渲染",
+      "status": "pass",
+      "durationMs": 772,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 StackedBar",
+          "ok": true,
+          "detail": "实际 StackedBar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-stackedbar.png",
+        "产物/图表类型/type-stackedbar.svg"
+      ],
+      "logs": [
+        "日志/type-stackedbar.log"
+      ]
+    },
+    {
+      "id": "type-stackedbarhorizontal",
+      "category": "图表类型",
+      "name": "StackedBarHorizontal 渲染",
+      "status": "pass",
+      "durationMs": 850,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 StackedBarHorizontal",
+          "ok": true,
+          "detail": "实际 StackedBarHorizontal"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-stackedbarhorizontal.png",
+        "产物/图表类型/type-stackedbarhorizontal.svg"
+      ],
+      "logs": [
+        "日志/type-stackedbarhorizontal.log"
+      ]
+    },
+    {
+      "id": "type-calendarheatmap",
+      "category": "图表类型",
+      "name": "CalendarHeatmap 渲染",
+      "status": "pass",
+      "durationMs": 999,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 CalendarHeatmap",
+          "ok": true,
+          "detail": "实际 CalendarHeatmap"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-calendarheatmap.png",
+        "产物/图表类型/type-calendarheatmap.svg"
+      ],
+      "logs": [
+        "日志/type-calendarheatmap.log"
+      ]
+    },
+    {
+      "id": "type-dualaxis",
+      "category": "图表类型",
+      "name": "DualAxis 渲染",
+      "status": "pass",
+      "durationMs": 1038,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 DualAxis",
+          "ok": true,
+          "detail": "实际 DualAxis"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-dualaxis.png",
+        "产物/图表类型/type-dualaxis.svg"
+      ],
+      "logs": [
+        "日志/type-dualaxis.log"
+      ]
+    },
+    {
+      "id": "type-benchmark",
+      "category": "图表类型",
+      "name": "Benchmark 渲染",
+      "status": "pass",
+      "durationMs": 851,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Benchmark",
+          "ok": true,
+          "detail": "实际 Benchmark"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-benchmark.png",
+        "产物/图表类型/type-benchmark.svg"
+      ],
+      "logs": [
+        "日志/type-benchmark.log"
+      ]
+    },
+    {
+      "id": "type-fishbone",
+      "category": "图表类型",
+      "name": "Fishbone 渲染",
+      "status": "pass",
+      "durationMs": 925,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Fishbone",
+          "ok": true,
+          "detail": "实际 Fishbone"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-fishbone.png",
+        "产物/图表类型/type-fishbone.svg"
+      ],
+      "logs": [
+        "日志/type-fishbone.log"
+      ]
+    },
+    {
+      "id": "type-venn",
+      "category": "图表类型",
+      "name": "Venn 渲染",
+      "status": "pass",
+      "durationMs": 822,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Venn",
+          "ok": true,
+          "detail": "实际 Venn"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-venn.png",
+        "产物/图表类型/type-venn.svg"
+      ],
+      "logs": [
+        "日志/type-venn.log"
+      ]
+    },
+    {
+      "id": "type-bumpchart",
+      "category": "图表类型",
+      "name": "BumpChart 渲染",
+      "status": "pass",
+      "durationMs": 784,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 BumpChart",
+          "ok": true,
+          "detail": "实际 BumpChart"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-bumpchart.png",
+        "产物/图表类型/type-bumpchart.svg"
+      ],
+      "logs": [
+        "日志/type-bumpchart.log"
+      ]
+    },
+    {
+      "id": "type-stackedbarpercent",
+      "category": "图表类型",
+      "name": "StackedBarPercent 渲染",
+      "status": "pass",
+      "durationMs": 845,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 StackedBarPercent",
+          "ok": true,
+          "detail": "实际 StackedBarPercent"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-stackedbarpercent.png",
+        "产物/图表类型/type-stackedbarpercent.svg"
+      ],
+      "logs": [
+        "日志/type-stackedbarpercent.log"
+      ]
+    },
+    {
+      "id": "type-alluvial",
+      "category": "图表类型",
+      "name": "Alluvial 渲染",
+      "status": "pass",
+      "durationMs": 890,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Alluvial",
+          "ok": true,
+          "detail": "实际 Alluvial"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-alluvial.png",
+        "产物/图表类型/type-alluvial.svg"
+      ],
+      "logs": [
+        "日志/type-alluvial.log"
+      ]
+    },
+    {
+      "id": "type-cumulativearea",
+      "category": "图表类型",
+      "name": "CumulativeArea 渲染",
+      "status": "pass",
+      "durationMs": 806,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 CumulativeArea",
+          "ok": true,
+          "detail": "实际 CumulativeArea"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-cumulativearea.png",
+        "产物/图表类型/type-cumulativearea.svg"
+      ],
+      "logs": [
+        "日志/type-cumulativearea.log"
+      ]
+    },
+    {
+      "id": "type-confusionmatrix",
+      "category": "图表类型",
+      "name": "ConfusionMatrix 渲染",
+      "status": "pass",
+      "durationMs": 828,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ConfusionMatrix",
+          "ok": true,
+          "detail": "实际 ConfusionMatrix"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-confusionmatrix.png",
+        "产物/图表类型/type-confusionmatrix.svg"
+      ],
+      "logs": [
+        "日志/type-confusionmatrix.log"
+      ]
+    },
+    {
+      "id": "type-burndown",
+      "category": "图表类型",
+      "name": "Burndown 渲染",
+      "status": "pass",
+      "durationMs": 706,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Burndown",
+          "ok": true,
+          "detail": "实际 Burndown"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-burndown.png",
+        "产物/图表类型/type-burndown.svg"
+      ],
+      "logs": [
+        "日志/type-burndown.log"
+      ]
+    },
+    {
+      "id": "type-kline",
+      "category": "图表类型",
+      "name": "Kline 渲染",
+      "status": "pass",
+      "durationMs": 748,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Kline",
+          "ok": true,
+          "detail": "实际 Kline"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-kline.png",
+        "产物/图表类型/type-kline.svg"
+      ],
+      "logs": [
+        "日志/type-kline.log"
+      ]
+    },
+    {
+      "id": "type-rangebar",
+      "category": "图表类型",
+      "name": "RangeBar 渲染",
+      "status": "pass",
+      "durationMs": 828,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 RangeBar",
+          "ok": true,
+          "detail": "实际 RangeBar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-rangebar.png",
+        "产物/图表类型/type-rangebar.svg"
+      ],
+      "logs": [
+        "日志/type-rangebar.log"
+      ]
+    },
+    {
+      "id": "type-comparecards",
+      "category": "图表类型",
+      "name": "CompareCards 渲染",
+      "status": "pass",
+      "durationMs": 935,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 CompareCards",
+          "ok": true,
+          "detail": "实际 CompareCards"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-comparecards.png",
+        "产物/图表类型/type-comparecards.svg"
+      ],
+      "logs": [
+        "日志/type-comparecards.log"
+      ]
+    },
+    {
+      "id": "type-prioritymatrix",
+      "category": "图表类型",
+      "name": "PriorityMatrix 渲染",
+      "status": "pass",
+      "durationMs": 994,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 PriorityMatrix",
+          "ok": true,
+          "detail": "实际 PriorityMatrix"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-prioritymatrix.png",
+        "产物/图表类型/type-prioritymatrix.svg"
+      ],
+      "logs": [
+        "日志/type-prioritymatrix.log"
+      ]
+    },
+    {
+      "id": "type-dependencygraph",
+      "category": "图表类型",
+      "name": "DependencyGraph 渲染",
+      "status": "pass",
+      "durationMs": 888,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 DependencyGraph",
+          "ok": true,
+          "detail": "实际 DependencyGraph"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-dependencygraph.png",
+        "产物/图表类型/type-dependencygraph.svg"
+      ],
+      "logs": [
+        "日志/type-dependencygraph.log"
+      ]
+    },
+    {
+      "id": "type-milestone",
+      "category": "图表类型",
+      "name": "Milestone 渲染",
+      "status": "pass",
+      "durationMs": 812,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Milestone",
+          "ok": true,
+          "detail": "实际 Milestone"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-milestone.png",
+        "产物/图表类型/type-milestone.svg"
+      ],
+      "logs": [
+        "日志/type-milestone.log"
+      ]
+    },
+    {
+      "id": "type-honeycomb",
+      "category": "图表类型",
+      "name": "Honeycomb 渲染",
+      "status": "pass",
+      "durationMs": 812,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Honeycomb",
+          "ok": true,
+          "detail": "实际 Honeycomb"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-honeycomb.png",
+        "产物/图表类型/type-honeycomb.svg"
+      ],
+      "logs": [
+        "日志/type-honeycomb.log"
+      ]
+    },
+    {
+      "id": "type-correlationmatrix",
+      "category": "图表类型",
+      "name": "CorrelationMatrix 渲染",
+      "status": "pass",
+      "durationMs": 826,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 CorrelationMatrix",
+          "ok": true,
+          "detail": "实际 CorrelationMatrix"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-correlationmatrix.png",
+        "产物/图表类型/type-correlationmatrix.svg"
+      ],
+      "logs": [
+        "日志/type-correlationmatrix.log"
+      ]
+    },
+    {
+      "id": "type-divergingbar",
+      "category": "图表类型",
+      "name": "DivergingBar 渲染",
+      "status": "pass",
+      "durationMs": 892,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 DivergingBar",
+          "ok": true,
+          "detail": "实际 DivergingBar"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-divergingbar.png",
+        "产物/图表类型/type-divergingbar.svg"
+      ],
+      "logs": [
+        "日志/type-divergingbar.log"
+      ]
+    },
+    {
+      "id": "type-goalboard",
+      "category": "图表类型",
+      "name": "GoalBoard 渲染",
+      "status": "pass",
+      "durationMs": 1161,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 GoalBoard",
+          "ok": true,
+          "detail": "实际 GoalBoard"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-goalboard.png",
+        "产物/图表类型/type-goalboard.svg"
+      ],
+      "logs": [
+        "日志/type-goalboard.log"
+      ]
+    },
+    {
+      "id": "type-bulletchart",
+      "category": "图表类型",
+      "name": "BulletChart 渲染",
+      "status": "pass",
+      "durationMs": 967,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 BulletChart",
+          "ok": true,
+          "detail": "实际 BulletChart"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-bulletchart.png",
+        "产物/图表类型/type-bulletchart.svg"
+      ],
+      "logs": [
+        "日志/type-bulletchart.log"
+      ]
+    },
+    {
+      "id": "type-dotplot",
+      "category": "图表类型",
+      "name": "DotPlot 渲染",
+      "status": "pass",
+      "durationMs": 867,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 DotPlot",
+          "ok": true,
+          "detail": "实际 DotPlot"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-dotplot.png",
+        "产物/图表类型/type-dotplot.svg"
+      ],
+      "logs": [
+        "日志/type-dotplot.log"
+      ]
+    },
+    {
+      "id": "type-marimekko",
+      "category": "图表类型",
+      "name": "Marimekko 渲染",
+      "status": "pass",
+      "durationMs": 907,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Marimekko",
+          "ok": true,
+          "detail": "实际 Marimekko"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-marimekko.png",
+        "产物/图表类型/type-marimekko.svg"
+      ],
+      "logs": [
+        "日志/type-marimekko.log"
+      ]
+    },
+    {
+      "id": "type-beeswarm",
+      "category": "图表类型",
+      "name": "Beeswarm 渲染",
+      "status": "pass",
+      "durationMs": 800,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Beeswarm",
+          "ok": true,
+          "detail": "实际 Beeswarm"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-beeswarm.png",
+        "产物/图表类型/type-beeswarm.svg"
+      ],
+      "logs": [
+        "日志/type-beeswarm.log"
+      ]
+    },
+    {
+      "id": "type-ecdf",
+      "category": "图表类型",
+      "name": "ECDF 渲染",
+      "status": "pass",
+      "durationMs": 851,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ECDF",
+          "ok": true,
+          "detail": "实际 ECDF"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-ecdf.png",
+        "产物/图表类型/type-ecdf.svg"
+      ],
+      "logs": [
+        "日志/type-ecdf.log"
+      ]
+    },
+    {
+      "id": "type-ridgeline",
+      "category": "图表类型",
+      "name": "Ridgeline 渲染",
+      "status": "pass",
+      "durationMs": 758,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Ridgeline",
+          "ok": true,
+          "detail": "实际 Ridgeline"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-ridgeline.png",
+        "产物/图表类型/type-ridgeline.svg"
+      ],
+      "logs": [
+        "日志/type-ridgeline.log"
+      ]
+    },
+    {
+      "id": "type-raincloud",
+      "category": "图表类型",
+      "name": "Raincloud 渲染",
+      "status": "pass",
+      "durationMs": 798,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Raincloud",
+          "ok": true,
+          "detail": "实际 Raincloud"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-raincloud.png",
+        "产物/图表类型/type-raincloud.svg"
+      ],
+      "logs": [
+        "日志/type-raincloud.log"
+      ]
+    },
+    {
+      "id": "type-boxplothorizontal",
+      "category": "图表类型",
+      "name": "BoxPlotHorizontal 渲染",
+      "status": "pass",
+      "durationMs": 765,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 BoxPlotHorizontal",
+          "ok": true,
+          "detail": "实际 BoxPlotHorizontal"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-boxplothorizontal.png",
+        "产物/图表类型/type-boxplothorizontal.svg"
+      ],
+      "logs": [
+        "日志/type-boxplothorizontal.log"
+      ]
+    },
+    {
+      "id": "type-violinhorizontal",
+      "category": "图表类型",
+      "name": "ViolinHorizontal 渲染",
+      "status": "pass",
+      "durationMs": 758,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ViolinHorizontal",
+          "ok": true,
+          "detail": "实际 ViolinHorizontal"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-violinhorizontal.png",
+        "产物/图表类型/type-violinhorizontal.svg"
+      ],
+      "logs": [
+        "日志/type-violinhorizontal.log"
+      ]
+    },
+    {
+      "id": "type-hexbin",
+      "category": "图表类型",
+      "name": "HexBin 渲染",
+      "status": "pass",
+      "durationMs": 834,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 HexBin",
+          "ok": true,
+          "detail": "实际 HexBin"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-hexbin.png",
+        "产物/图表类型/type-hexbin.svg"
+      ],
+      "logs": [
+        "日志/type-hexbin.log"
+      ]
+    },
+    {
+      "id": "type-rugplot",
+      "category": "图表类型",
+      "name": "RugPlot 渲染",
+      "status": "pass",
+      "durationMs": 1057,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 RugPlot",
+          "ok": true,
+          "detail": "实际 RugPlot"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-rugplot.png",
+        "产物/图表类型/type-rugplot.svg"
+      ],
+      "logs": [
+        "日志/type-rugplot.log"
+      ]
+    },
+    {
+      "id": "type-confidenceinterval",
+      "category": "图表类型",
+      "name": "ConfidenceInterval 渲染",
+      "status": "pass",
+      "durationMs": 797,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 ConfidenceInterval",
+          "ok": true,
+          "detail": "实际 ConfidenceInterval"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-confidenceinterval.png",
+        "产物/图表类型/type-confidenceinterval.svg"
+      ],
+      "logs": [
+        "日志/type-confidenceinterval.log"
+      ]
+    },
+    {
+      "id": "type-arearange",
+      "category": "图表类型",
+      "name": "AreaRange 渲染",
+      "status": "pass",
+      "durationMs": 728,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 AreaRange",
+          "ok": true,
+          "detail": "实际 AreaRange"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-arearange.png",
+        "产物/图表类型/type-arearange.svg"
+      ],
+      "logs": [
+        "日志/type-arearange.log"
+      ]
+    },
+    {
+      "id": "type-architecture-reference",
+      "category": "图表类型",
+      "name": "Architecture 参考结构：分区 2×2 分组 + 纵向清单 + 通栏",
+      "status": "pass",
+      "durationMs": 1796,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Architecture",
+          "ok": true,
+          "detail": "实际 Architecture"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-architecture-reference.png",
+        "产物/图表类型/type-architecture-reference.svg"
+      ],
+      "logs": [
+        "日志/type-architecture-reference.log"
+      ]
+    },
+    {
+      "id": "theme-clean",
+      "category": "主题",
+      "name": "clean 主题",
+      "status": "pass",
+      "durationMs": 1005,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/主题/theme-clean.png",
+        "产物/主题/theme-clean.svg"
+      ],
+      "logs": [
+        "日志/theme-clean.log"
+      ]
+    },
+    {
+      "id": "theme-napkin",
+      "category": "主题",
+      "name": "napkin 主题",
+      "status": "pass",
+      "durationMs": 948,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/主题/theme-napkin.png",
+        "产物/主题/theme-napkin.svg"
+      ],
+      "logs": [
+        "日志/theme-napkin.log"
+      ]
+    },
+    {
+      "id": "theme-marker",
+      "category": "主题",
+      "name": "marker 主题",
+      "status": "pass",
+      "durationMs": 943,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/主题/theme-marker.png",
+        "产物/主题/theme-marker.svg"
+      ],
+      "logs": [
+        "日志/theme-marker.log"
+      ]
+    },
+    {
+      "id": "theme-editorial",
+      "category": "主题",
+      "name": "editorial 主题",
+      "status": "pass",
+      "durationMs": 1310,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/主题/theme-editorial.png",
+        "产物/主题/theme-editorial.svg"
+      ],
+      "logs": [
+        "日志/theme-editorial.log"
+      ]
+    },
+    {
+      "id": "theme-distinct",
+      "category": "主题",
+      "name": "四套主题产出互不相同",
+      "status": "pass",
+      "durationMs": 1,
+      "checks": [
+        {
+          "name": "四套主题均已产出",
+          "ok": true
+        },
+        {
+          "name": "四套主题产出互不相同",
+          "ok": true,
+          "detail": "4/4 种不同"
+        }
+      ],
+      "artifacts": [],
+      "logs": []
+    },
+    {
+      "id": "palette-0",
+      "category": "配色",
+      "name": "配色 0",
+      "status": "pass",
+      "durationMs": 997,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/配色/palette-0.png",
+        "产物/配色/palette-0.svg"
+      ],
+      "logs": [
+        "日志/palette-0.log"
+      ]
+    },
+    {
+      "id": "palette-1",
+      "category": "配色",
+      "name": "配色 1",
+      "status": "pass",
+      "durationMs": 929,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/配色/palette-1.png",
+        "产物/配色/palette-1.svg"
+      ],
+      "logs": [
+        "日志/palette-1.log"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "category": "配色",
+      "name": "配色 2",
+      "status": "pass",
+      "durationMs": 971,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/配色/palette-2.png",
+        "产物/配色/palette-2.svg"
+      ],
+      "logs": [
+        "日志/palette-2.log"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "category": "配色",
+      "name": "配色 3",
+      "status": "pass",
+      "durationMs": 957,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/配色/palette-3.png",
+        "产物/配色/palette-3.svg"
+      ],
+      "logs": [
+        "日志/palette-3.log"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "category": "配色",
+      "name": "配色 4",
+      "status": "pass",
+      "durationMs": 913,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/配色/palette-4.png",
+        "产物/配色/palette-4.svg"
+      ],
+      "logs": [
+        "日志/palette-4.log"
+      ]
+    },
+    {
+      "id": "palette-distinct",
+      "category": "配色",
+      "name": "五组配色产出互不相同",
+      "status": "pass",
+      "durationMs": 1,
+      "checks": [
+        {
+          "name": "五组配色均已产出",
+          "ok": true
+        },
+        {
+          "name": "五组配色产出互不相同",
+          "ok": true,
+          "detail": "5/5 种不同"
+        }
+      ],
+      "artifacts": [],
+      "logs": []
+    },
+    {
+      "id": "layout-density",
+      "category": "布局意图",
+      "name": "density 改变排版疏密",
+      "status": "pass",
+      "durationMs": 2948,
+      "checks": [
+        {
+          "name": "三档密度均渲染成功",
+          "ok": true
+        },
+        {
+          "name": "compact 与默认排布不同",
+          "ok": true
+        },
+        {
+          "name": "spacious 与默认排布不同",
+          "ok": true
+        },
+        {
+          "name": "compact 与 spacious 互不相同",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/布局意图/layout-density-base.png",
+        "产物/布局意图/layout-density-compact.png",
+        "产物/布局意图/layout-density-spacious.png"
+      ],
+      "logs": [
+        "日志/layout-density-base.log",
+        "日志/layout-density-compact.log",
+        "日志/layout-density-spacious.log"
+      ]
+    },
+    {
+      "id": "layout-direction",
+      "category": "布局意图",
+      "name": "direction 改变主流向",
+      "status": "pass",
+      "durationMs": 1919,
+      "checks": [
+        {
+          "name": "纵向时间轴渲染成功",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "纵向与默认走向不同",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/布局意图/layout-direction-base.png",
+        "产物/布局意图/layout-direction-vertical.png"
+      ],
+      "logs": [
+        "日志/layout-direction-base.log",
+        "日志/layout-direction-vertical.log"
+      ]
+    },
+    {
+      "id": "layout-emphasis",
+      "category": "布局意图",
+      "name": "emphasis 突出指定条目",
+      "status": "pass",
+      "durationMs": 1958,
+      "checks": [
+        {
+          "name": "带 emphasis 渲染成功",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "产出与默认排布不同",
+          "ok": true
+        },
+        {
+          "name": "强调节点描边被强化",
+          "ok": true
+        },
+        {
+          "name": "强调节点带焦点框",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/布局意图/layout-emphasis-base.png",
+        "产物/布局意图/layout-emphasis-on.png"
+      ],
+      "logs": [
+        "日志/layout-emphasis-base.log",
+        "日志/layout-emphasis-on.log"
+      ]
+    },
+    {
+      "id": "layout-emphasis-bar",
+      "category": "布局意图",
+      "name": "emphasis 在条形图中压低其余条目",
+      "status": "pass",
+      "durationMs": 1428,
+      "checks": [
+        {
+          "name": "带 emphasis 渲染成功",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "产出与默认排布不同",
+          "ok": true
+        },
+        {
+          "name": "其余条目被压低",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/布局意图/layout-emphasis-bar-base.png",
+        "产物/布局意图/layout-emphasis-bar-on.png"
+      ],
+      "logs": [
+        "日志/layout-emphasis-bar-base.log",
+        "日志/layout-emphasis-bar-on.log"
+      ]
+    },
+    {
+      "id": "layout-node-size",
+      "category": "布局意图",
+      "name": "node-size 改变节点尺寸",
+      "status": "pass",
+      "durationMs": 1915,
+      "checks": [
+        {
+          "name": "带 node-size 渲染成功",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "产出与默认排布不同",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/布局意图/layout-node-size-base.png",
+        "产物/布局意图/layout-node-size-wide.png"
+      ],
+      "logs": [
+        "日志/layout-node-size-base.log",
+        "日志/layout-node-size-wide.log"
+      ]
+    },
+    {
+      "id": "layout-neutral",
+      "category": "布局意图",
+      "name": "未给布局意图时产出不变",
+      "status": "pass",
+      "durationMs": 1837,
+      "checks": [
+        {
+          "name": "默认档位渲染成功",
+          "ok": true
+        },
+        {
+          "name": "balanced 与不传布局逐字节一致",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/布局意图/layout-neutral-base.png",
+        "产物/布局意图/layout-neutral-balanced.png"
+      ],
+      "logs": [
+        "日志/layout-neutral-base.log",
+        "日志/layout-neutral-balanced.log"
+      ]
+    },
+    {
+      "id": "layout-invalid",
+      "category": "布局意图",
+      "name": "非法档位被拒绝",
+      "status": "pass",
+      "durationMs": 271,
+      "checks": [
+        {
+          "name": "退出码非 0",
+          "ok": true,
+          "detail": "实际 1"
+        },
+        {
+          "name": "错误信息给出可选档位",
+          "ok": true,
+          "detail": "✗ 无效的 --density：huge（可选：compact / balanced / spacious）"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/layout-invalid.log"
+      ]
+    },
+    {
+      "id": "layout-vocabulary",
+      "category": "布局意图",
+      "name": "layout 命令列出布局词表",
+      "status": "pass",
+      "durationMs": 252,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "词表包含四个字段",
+          "ok": true,
+          "detail": "density,direction,emphasis,nodeSizes"
+        },
+        {
+          "name": "词表列出密度档位",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/layout-vocabulary.log"
+      ]
+    },
+    {
+      "id": "ai-process",
+      "category": "AI 抽取",
+      "name": "线性流程 → Process",
+      "status": "pass",
+      "durationMs": 3470,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "团队交付五步流程"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "5 项"
+        },
+        {
+          "name": "类型选为 Process",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-process.png",
+        "产物/AI抽取/ai-process.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-process.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-timeline",
+      "category": "AI 抽取",
+      "name": "时间推进 → Timeline",
+      "status": "pass",
+      "durationMs": 2363,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "今年产品推进时间线"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "4 项"
+        },
+        {
+          "name": "类型选为 Timeline",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-timeline.png",
+        "产物/AI抽取/ai-timeline.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-timeline.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-milestone",
+      "category": "AI 抽取",
+      "name": "关键节点 → Milestone",
+      "status": "pass",
+      "durationMs": 3152,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "项目关键交付里程碑"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "4 项"
+        },
+        {
+          "name": "类型选为 Milestone",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-milestone.png",
+        "产物/AI抽取/ai-milestone.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-milestone.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-roadmap",
+      "category": "AI 抽取",
+      "name": "版本规划 → Roadmap",
+      "status": "pass",
+      "durationMs": 3756,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "2026 产品路线图"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "4 项"
+        },
+        {
+          "name": "类型选为 Roadmap",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-roadmap.png",
+        "产物/AI抽取/ai-roadmap.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-roadmap.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-table",
+      "category": "AI 抽取",
+      "name": "逐项对比 → Table",
+      "status": "fail",
+      "kind": "model",
+      "durationMs": 3472,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "自研方案与采购方案逐项对比"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "8 项"
+        },
+        {
+          "name": "类型选为 Table",
+          "ok": false,
+          "detail": "实际为 CompareCards",
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-table.png",
+        "产物/AI抽取/ai-table.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-table.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-cycle",
+      "category": "AI 抽取",
+      "name": "循环闭环 → Cycle",
+      "status": "pass",
+      "durationMs": 3337,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "数据团队工作循环"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "5 项"
+        },
+        {
+          "name": "类型选为 Cycle",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-cycle.png",
+        "产物/AI抽取/ai-cycle.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-cycle.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-architecture",
+      "category": "AI 抽取",
+      "name": "分层架构 → Architecture",
+      "status": "pass",
+      "durationMs": 8984,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "AI Agent 系统架构图"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "17 项"
+        },
+        {
+          "name": "类型选为 Architecture",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-architecture.png",
+        "产物/AI抽取/ai-architecture.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-architecture.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-bullet",
+      "category": "AI 抽取",
+      "name": "实际对目标 → BulletChart",
+      "status": "pass",
+      "durationMs": 2642,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "本季度指标实际与目标对比"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "3 项"
+        },
+        {
+          "name": "类型选为 BulletChart",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-bullet.png",
+        "产物/AI抽取/ai-bullet.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-bullet.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-diverging",
+      "category": "AI 抽取",
+      "name": "正负倾向 → DivergingBar",
+      "status": "pass",
+      "durationMs": 2449,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "Untitled"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "2 项"
+        },
+        {
+          "name": "类型选为 DivergingBar",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-diverging.png",
+        "产物/AI抽取/ai-diverging.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-diverging.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-honeycomb",
+      "category": "AI 抽取",
+      "name": "分类拼图 → Honeycomb",
+      "status": "pass",
+      "durationMs": 3456,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "技术栈分类构成"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "12 项"
+        },
+        {
+          "name": "类型选为 Honeycomb",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-honeycomb.png",
+        "产物/AI抽取/ai-honeycomb.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-honeycomb.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "ai-correlation",
+      "category": "AI 抽取",
+      "name": "指标相关性 → CorrelationMatrix",
+      "status": "pass",
+      "durationMs": 2139,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "抽取结果含标题",
+          "ok": true,
+          "detail": "曝光点击转化价格相关矩阵"
+        },
+        {
+          "name": "抽取结果含内容",
+          "ok": true,
+          "detail": "10 项"
+        },
+        {
+          "name": "类型选为 CorrelationMatrix",
+          "ok": true,
+          "kind": "model"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/AI抽取/ai-correlation.png",
+        "产物/AI抽取/ai-correlation.抽取数据.json"
+      ],
+      "logs": [
+        "日志/ai-correlation.log"
+      ],
+      "note": "调用端点 http://127.0.0.1:5000/v1"
+    },
+    {
+      "id": "cli-types",
+      "category": "接口",
+      "name": "CLI types 列出全部图表类型",
+      "status": "pass",
+      "durationMs": 253,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-types.log"
+      ]
+    },
+    {
+      "id": "cli-themes",
+      "category": "接口",
+      "name": "CLI themes 列出主题与配色",
+      "status": "pass",
+      "durationMs": 244,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-themes.log"
+      ]
+    },
+    {
+      "id": "cli-providers",
+      "category": "接口",
+      "name": "CLI providers 列出 provider",
+      "status": "pass",
+      "durationMs": 271,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-providers.log"
+      ]
+    },
+    {
+      "id": "cli-doctor",
+      "category": "接口",
+      "name": "CLI doctor 输出环境自检项",
+      "status": "pass",
+      "durationMs": 326,
+      "checks": [
+        {
+          "name": "退出码为 0 或 1",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-doctor.log"
+      ]
+    },
+    {
+      "id": "cli-version",
+      "category": "接口",
+      "name": "CLI --version 输出语义化版本",
+      "status": "pass",
+      "durationMs": 284,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-version.log"
+      ]
+    },
+    {
+      "id": "cli-help",
+      "category": "接口",
+      "name": "CLI --help 列出全部子命令",
+      "status": "pass",
+      "durationMs": 311,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-help.log"
+      ]
+    },
+    {
+      "id": "cli-render-help",
+      "category": "接口",
+      "name": "CLI render --help 列出关键参数",
+      "status": "pass",
+      "durationMs": 312,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-render-help.log"
+      ]
+    },
+    {
+      "id": "mcp-tools",
+      "category": "接口",
+      "name": "MCP 暴露三个工具",
+      "status": "pass",
+      "durationMs": 341,
+      "checks": [
+        {
+          "name": "工具齐全",
+          "ok": true,
+          "detail": "render_diagram, list_diagram_types, list_themes"
+        }
+      ],
+      "artifacts": [],
+      "logs": []
+    },
+    {
+      "id": "mcp-list-types",
+      "category": "接口",
+      "name": "MCP list_diagram_types 返回全部类型",
+      "status": "pass",
+      "durationMs": 342,
+      "checks": [
+        {
+          "name": "返回全部图表类型",
+          "ok": true,
+          "detail": "实际 110"
+        },
+        {
+          "name": "每种类型含适用场景",
+          "ok": true
+        },
+        {
+          "name": "同时返回布局词表",
+          "ok": true,
+          "detail": "实际 4"
+        }
+      ],
+      "artifacts": [],
+      "logs": []
+    },
+    {
+      "id": "mcp-list-themes",
+      "category": "接口",
+      "name": "MCP list_themes 返回主题与配色",
+      "status": "pass",
+      "durationMs": 331,
+      "checks": [
+        {
+          "name": "含主题",
+          "ok": true
+        },
+        {
+          "name": "含配色",
+          "ok": true
+        },
+        {
+          "name": "含字体",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": []
+    },
+    {
+      "id": "mcp-render",
+      "category": "接口",
+      "name": "MCP render_diagram 产出图片",
+      "status": "pass",
+      "durationMs": 526,
+      "checks": [
+        {
+          "name": "返回文件路径",
+          "ok": true
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/接口/mcp-render.png"
+      ],
+      "logs": []
+    },
+    {
+      "id": "edge-single",
+      "category": "边界与错误",
+      "name": "单条目流程图",
+      "status": "pass",
+      "durationMs": 738,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/边界与错误/edge-single.png",
+        "产物/边界与错误/edge-single.svg"
+      ],
+      "logs": [
+        "日志/edge-single.log"
+      ]
+    },
+    {
+      "id": "edge-twelve",
+      "category": "边界与错误",
+      "name": "12 条目流程图",
+      "status": "pass",
+      "durationMs": 1851,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/边界与错误/edge-twelve.png",
+        "产物/边界与错误/edge-twelve.svg"
+      ],
+      "logs": [
+        "日志/edge-twelve.log"
+      ]
+    },
+    {
+      "id": "edge-long-text",
+      "category": "边界与错误",
+      "name": "超长标签与描述",
+      "status": "pass",
+      "durationMs": 840,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/边界与错误/edge-long-text.png",
+        "产物/边界与错误/edge-long-text.svg"
+      ],
+      "logs": [
+        "日志/edge-long-text.log"
+      ]
+    },
+    {
+      "id": "edge-mixed-script",
+      "category": "边界与错误",
+      "name": "中英混排",
+      "status": "pass",
+      "durationMs": 862,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/边界与错误/edge-mixed-script.png",
+        "产物/边界与错误/edge-mixed-script.svg"
+      ],
+      "logs": [
+        "日志/edge-mixed-script.log"
+      ]
+    },
+    {
+      "id": "err-invalid-type",
+      "category": "边界与错误",
+      "name": "非法 --type 必须报错",
+      "status": "pass",
+      "durationMs": 302,
+      "checks": [
+        {
+          "name": "退出码非 0",
+          "ok": true
+        },
+        {
+          "name": "报错信息指明非法类型",
+          "ok": true,
+          "detail": "✗ 无效的 --type：Nope（可选：Process / Cycle / Pyramid / Timeline / Table / Bar / Line / Area / Scatter / Bubble / Lollipop / GroupedBar / Waterfall / Histogram / BoxPl"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/err-invalid-type.log"
+      ]
+    },
+    {
+      "id": "err-no-provider",
+      "category": "边界与错误",
+      "name": "缺少 AI 凭据必须报错",
+      "status": "pass",
+      "durationMs": 279,
+      "checks": [
+        {
+          "name": "退出码非 0",
+          "ok": true
+        },
+        {
+          "name": "报错信息指明缺少凭据",
+          "ok": true,
+          "detail": "✗ 未找到可用的 AI provider。请设置以下任一环境变量：\n  MY_OPENAI_API_KEY 或 OPENAI_API_KEY  →  OpenAI 兼容（OpenAI / GLM / DeepSeek / Qwen / Kimi）\n  MY_ANTHROPIC_API_KEY 或 ANTHROPIC_A"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/err-no-provider.log"
+      ]
+    },
+    {
+      "id": "err-empty-data",
+      "category": "边界与错误",
+      "name": "空数据必须报错而非出空白图",
+      "status": "pass",
+      "durationMs": 271,
+      "checks": [
+        {
+          "name": "退出码非 0",
+          "ok": true
+        },
+        {
+          "name": "报错信息指明无内容",
+          "ok": true,
+          "detail": "✗ 没有可绘制的内容：AI 返回的条目为空。\n  → 换一种描述，或用 --type 指定图表类型后重试。"
+        },
+        {
+          "name": "未产出空白图片",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/err-empty-data.log"
+      ]
+    },
+    {
+      "id": "err-missing-file",
+      "category": "边界与错误",
+      "name": "输入文件不存在必须报错",
+      "status": "pass",
+      "durationMs": 259,
+      "checks": [
+        {
+          "name": "退出码非 0",
+          "ok": true
+        },
+        {
+          "name": "报错信息指明文件问题",
+          "ok": true,
+          "detail": "✗ ENOENT: no such file or directory, open '/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/不存在的文件.json'"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/err-missing-file.log"
+      ]
+    },
+    {
+      "id": "quality-process-balance",
+      "category": "质量断言",
+      "name": "Process 行均衡：各性行数差 ≤ 1",
+      "status": "pass",
+      "durationMs": 250,
+      "checks": [
+        {
+          "name": "节点全部渲染",
+          "ok": true,
+          "detail": "5 个"
+        },
+        {
+          "name": "各性行数差 ≤ 1",
+          "ok": true,
+          "detail": "分布 3/2"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/quality-process-balance.log"
+      ]
+    },
+    {
+      "id": "quality-contrast",
+      "category": "质量断言",
+      "name": "深色填充节点的文字为浅色",
+      "status": "pass",
+      "durationMs": 251,
+      "checks": [
+        {
+          "name": "深填充节点使用白色文字",
+          "ok": true,
+          "detail": "11 处"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/quality-contrast.log"
+      ]
+    },
+    {
+      "id": "quality-cycle-arcs",
+      "category": "质量断言",
+      "name": "Cycle 每条弧都有可见长度",
+      "status": "pass",
+      "durationMs": 264,
+      "checks": [
+        {
+          "name": "弧数量与节点数一致",
+          "ok": true,
+          "detail": "5 条"
+        },
+        {
+          "name": "最短弧 > 30px",
+          "ok": true,
+          "detail": "最短 169.7px"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/quality-cycle-arcs.log"
+      ]
+    },
+    {
+      "id": "quality-fan-hub",
+      "category": "质量断言",
+      "name": "Fan 有中心枢纽且标题入画",
+      "status": "pass",
+      "durationMs": 250,
+      "checks": [
+        {
+          "name": "存在中心枢纽（r ≥ 60）",
+          "ok": true,
+          "detail": "r=78"
+        },
+        {
+          "name": "标题绘制在枢纽内",
+          "ok": true
+        },
+        {
+          "name": "不含箭头（与 Cycle 区分）",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/quality-fan-hub.log"
+      ]
+    },
+    {
+      "id": "quality-architecture-structure",
+      "category": "质量断言",
+      "name": "Architecture 分区 / 分组 / 条目层级齐全",
+      "status": "pass",
+      "durationMs": 281,
+      "checks": [
+        {
+          "name": "分区 / 分组 / 通栏 / 条目标题全部入画",
+          "ok": true,
+          "detail": "无缺失"
+        },
+        {
+          "name": "坐标无 NaN / undefined",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/quality-architecture-structure.log"
+      ]
+    },
+    {
+      "id": "quality-orgchart-depth",
+      "category": "质量断言",
+      "name": "OrgChart 根在上、层级向下展开",
+      "status": "pass",
+      "durationMs": 253,
+      "checks": [
+        {
+          "name": "条目标题全部入画",
+          "ok": true
+        },
+        {
+          "name": "连线数与父子关系数一致",
+          "ok": true,
+          "detail": "6 条"
+        },
+        {
+          "name": "根在所有子节点之上",
+          "ok": true,
+          "detail": "根 y=22"
+        },
+        {
+          "name": "坐标无 NaN / undefined",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/quality-orgchart-depth.log"
+      ]
+    },
+    {
+      "id": "quality-sunburst-arcs",
+      "category": "质量断言",
+      "name": "Sunburst 每个条目一段扇形",
+      "status": "pass",
+      "durationMs": 245,
+      "checks": [
+        {
+          "name": "扇形数量与条目数一致",
+          "ok": true,
+          "detail": "9 段"
+        },
+        {
+          "name": "坐标无 NaN / undefined",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/quality-sunburst-arcs.log"
+      ]
+    },
+    {
+      "id": "repro-same-seed",
+      "category": "可复现性",
+      "name": "同 seed 两次渲染字节一致",
+      "status": "pass",
+      "durationMs": 1362,
+      "checks": [
+        {
+          "name": "两次渲染均成功",
+          "ok": true
+        },
+        {
+          "name": "两次产出字节完全一致",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/repro-same-seed.log"
+      ]
+    },
+    {
+      "id": "repro-different-seed",
+      "category": "可复现性",
+      "name": "不同 seed 产出不同",
+      "status": "pass",
+      "durationMs": 1368,
+      "checks": [
+        {
+          "name": "两次渲染均成功",
+          "ok": true
+        },
+        {
+          "name": "不同 seed 产出不同",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/repro-different-seed.log"
+      ]
+    }
+  ]
+}

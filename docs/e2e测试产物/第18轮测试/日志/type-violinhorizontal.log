@@ -1,0 +1,82 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/violin-horizontal.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-violinhorizontal.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "ViolinHorizontal",
+  "title": "各城市商品均价",
+  "data": {
+    "title": "各城市商品均价",
+    "items": [
+      {
+        "id": "a1",
+        "label": "北京",
+        "group": "北京",
+        "value": 268
+      },
+      {
+        "id": "a2",
+        "label": "北京",
+        "group": "北京",
+        "value": 312
+      },
+      {
+        "id": "a3",
+        "label": "北京",
+        "group": "北京",
+        "value": 356
+      },
+      {
+        "id": "b1",
+        "label": "成都",
+        "group": "成都",
+        "value": 188
+      },
+      {
+        "id": "b2",
+        "label": "成都",
+        "group": "成都",
+        "value": 214
+      },
+      {
+        "id": "b3",
+        "label": "成都",
+        "group": "成都",
+        "value": 246
+      },
+      {
+        "id": "b4",
+        "label": "成都",
+        "group": "成都",
+        "value": 298
+      },
+      {
+        "id": "c1",
+        "label": "深圳",
+        "group": "深圳",
+        "value": 302
+      },
+      {
+        "id": "c2",
+        "label": "深圳",
+        "group": "深圳",
+        "value": 368
+      },
+      {
+        "id": "c3",
+        "label": "深圳",
+        "group": "深圳",
+        "value": 430
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-violinhorizontal.png",
+      "format": "png",
+      "bytes": 22357
+    }
+  ]
+}
+--- stderr ---
+

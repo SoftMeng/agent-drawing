@@ -1,0 +1,62 @@
+{
+  "type": "Ridgeline",
+  "data": {
+    "title": "各版本评分分布",
+    "items": [
+      {
+        "id": "a1",
+        "label": "v1",
+        "group": "v1",
+        "value": 52
+      },
+      {
+        "id": "a2",
+        "label": "v1",
+        "group": "v1",
+        "value": 61
+      },
+      {
+        "id": "a3",
+        "label": "v1",
+        "group": "v1",
+        "value": 68
+      },
+      {
+        "id": "b1",
+        "label": "v2",
+        "group": "v2",
+        "value": 64
+      },
+      {
+        "id": "b2",
+        "label": "v2",
+        "group": "v2",
+        "value": 72
+      },
+      {
+        "id": "b3",
+        "label": "v2",
+        "group": "v2",
+        "value": 81
+      },
+      {
+        "id": "c1",
+        "label": "v3",
+        "group": "v3",
+        "value": 74
+      },
+      {
+        "id": "c2",
+        "label": "v3",
+        "group": "v3",
+        "value": 86
+      },
+      {
+        "id": "c3",
+        "label": "v3",
+        "group": "v3",
+        "value": 92
+      }
+    ]
+  }
+}

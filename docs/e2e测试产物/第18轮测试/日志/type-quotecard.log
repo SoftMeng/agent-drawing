@@ -1,0 +1,32 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/输入数据/quote-card.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-quotecard.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "QuoteCard",
+  "title": "产品信条",
+  "data": {
+    "title": "产品信条",
+    "items": [
+      {
+        "id": "a",
+        "label": "把复杂留给自己，把简单交给用户。",
+        "description": "产品原则"
+      },
+      {
+        "id": "b",
+        "label": "每一次点击都该有回应，每一个等待都该有交代。",
+        "description": "交互原则"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第18轮测试/产物/图表类型/type-quotecard.png",
+      "format": "png",
+      "bytes": 24957
+    }
+  ]
+}
+--- stderr ---
+
