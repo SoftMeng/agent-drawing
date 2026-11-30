@@ -22,7 +22,7 @@
 - 【铁律6】**图表类型 = 一个文件**。`charts/<type>.ts` 自描述（`type`/`name`/`use`/`fields`/`dataShape`/`render`），registry 从中派生类型清单、目录、AI 提示词、MCP/CLI 枚举；normalize 按 `dataShape` 派发兜底。除该文件外不允许为支持新类型改任何其他文件。
 - 【铁律7】**框、线、点、带、文字是最小设计粒度**。图表类型只是原语的组合：`charts/` 内禁止手写 `el('circle'|'rect'|'path')` 等底层 SVG 元素，一律用 `core/primitives/`。原语准入门槛是形状语义跨图表复用，不为单一消费者造原语。
 - 【铁律8】**AI 驱动布局：Agent 决定排版，代码保证成立**。布局意图走 `LayoutSpec` 语义词表（density / direction / emphasis / nodeSizes），布局解析器把它翻译成合法几何（夹取、不重叠、画布内）。禁止把布局尺寸写死为不可配置的模版；禁止让 AI 直接输出像素坐标。
-- 【铁律9】优先用成熟生态，不造轮子。图布局用 Graphviz（`@hpcc-js/wasm-graphviz`）、树布局用 d3-hierarchy、光栅化用 resvg、结构化输出用 AI SDK；字宽度量用脚本感知经验表，不引入字体解析库。
+- 【铁律9】优先用成熟生态，不造轮子。图布局用 Graphviz（`@hpcc-js/wasm-graphviz`）、树布局用 d3-hierarchy、光栅化用 resvg、结构化输出用 AI SDK；字宽度量用真实字体表（开发期由 `scripts/generate-font-metrics.ts` 解析随包字体生成，运行期零依赖），禁止用经验宽度表排版。
 - 【铁律14】布局外包：引擎只产出几何（节点盒、边折线、分组矩形、扇形），绘制仍归 primitives。不自研排序 / 布线 / 碰撞消解算法。矩阵类布局（分区 × 分组 × 条目）用比例量一次解出卡片尺寸，与画布联立求解，不用事后缩放。
 - 【铁律15】图表有两套视觉语言，不混用：流程图用主题色填充 + 主题色描边 + 主题色文字；架构图用信息图语言（中性极浅底 + 近乎不可见的描边 + 深灰文字 + 浅灰连线），彩色只留给图标与分区标题。语言写在 `core/theme/diagram.ts`，不在图表里散落颜色常量。
 - 【铁律16】交付物是程序与预期，不是测试用例。发现问题先改程序、同步预期规格（`docs/规格/`），不许改测试去迁就现状。验收看图，不看测试计数。
@@ -53,10 +53,12 @@
 - 新增图表类型：确认数据契约 → 复用现有节点/箭头/文本原语 → 建 `charts/<type>.ts` → registry 自动派生 → fixture 与单测 → `preview:charts` 视觉核对 → 门禁
 - 改渲染效果：改 `shape/` `text/` 原语 → 评估影响面 → 单测 → 视觉核对
 - 改排版：先想清楚是「语义档位」（布局词表）还是「几何实现」（图表文件）；语义档位改动要同步词表、提示词与 CLI/MCP 暴露
+- 改字体或度量：改随包字体 → 重跑度量表生成 → 刷新像素基线 → 看图；度量必须来自真实字体（见 `docs/规格/排版预期.md`）
 - 接新 provider：实现 `ProviderSpec` → registry 注册 → 复用 `ai/extract.ts` → `providers` 命令自检
 - 修 Bug：先看 E2E 产物定位 → 复现 → 最小根因 → 修 → 回归 → 门禁
 - 改架构图这类复杂类型：先读 `docs/规格/架构图预期.md`，改程序与预期同步走，验收看图
 - 新增图表类型前先查 `docs/规格/图表类型路线图.md`：按家族推进，同家族共享引擎与原语，一次迭代交付一个家族
+- 动排版前先读 `docs/规格/排版预期.md`：文字度量、折行截断、留白的可判定行为在那里
 
 ### Commands
 
@@ -70,6 +72,7 @@ npm run test:e2e -- --round "第10轮测试" --compare "第9轮测试"   # 黑�
 npm run dev -- render --from tests/fixtures/process.json -o out.png   # 本地跑 CLI
 npm run preview:charts     # 渲染全部类型到 /tmp 供视觉核对
 npm run pack:check         # 检查 npm 打包内容
+npx tsx scripts/generate-font-metrics.ts   # 换随包字体后重生成字宽度量表
 ```
 
 提交前门禁：`npm run typecheck && npm test && npm run build`。
@@ -86,6 +89,7 @@ npm run pack:check         # 检查 npm 打包内容
 ### Gotchas
 
 - resvg 不支持 foreignObject（见铁律1）
+- 字宽度量必须来自真实字体：`ctx.metrics.width(text, size)`；经验表只作未知字体的兜底。改了随包字体要重跑 `npx tsx scripts/generate-font-metrics.ts`（生成物 `src/core/theme/font-metrics.ts` 随代码提交，测试会校验它与源字体一致）
 - Graphviz WASM 需 `await Graphviz.load()`，之后 `layout()` 是同步的；单位是点（1 点 = 1px），y 轴向上需翻转
 - 图标来自 lucide，但只在开发期跑 `npx tsx scripts/generate-icons.ts` 生成 `src/core/theme/icons.ts`；运行期不依赖 lucide、不读文件（渲染层保持纯函数）
 - d3-hierarchy 的 `stratify` 是流式 API：`stratify().id(...).parentId(...)(data)`；`partition` 必须先 `.sum()` 否则角度为 NaN
@@ -93,7 +97,8 @@ npm run pack:check         # 检查 npm 打包内容
 - AI SDK v7 用 `generateText` + `Output.object({ schema })`；`generateObject` 已弃用
 - `@resvg/resvg-js` 是 optionalDependency：PNG 不可用时降级为 SVG 并明确报错，不崩溃
 - 环形图箭头终点不能按半径估算，要用节点包围盒二分求交点
-- 本机无中文手写字体，`napkin` 主题的中文会回退到无衬线体；需要手写效果时用 `--font-dir`
+- 拉丁文字由随包字体渲染（`assets/fonts/`，见其 `SOURCES.md`），度量与渲染同源；中文走系统字体（全角 1em，度量天然精确）
+- 本机无中文手写字体，`napkin` 主题的中文会回退到无衬线体；需要手写效果时用 `--font-dir` 指向中文手写字体目录
 
 ### Directory structure
 
