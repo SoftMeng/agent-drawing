@@ -1,0 +1,136 @@
+$ node render 用蜂巢图展示技术栈的分类构成，每类下面放若干个技术条目。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/AI抽取/ai-honeycomb.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈分类构成",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "技术栈分类构成",
+    "items": [
+      {
+        "label": "React",
+        "value": 1,
+        "group": "前端",
+        "id": ""
+      },
+      {
+        "label": "TypeScript",
+        "value": 1,
+        "group": "前端",
+        "id": ""
+      },
+      {
+        "label": "Vite",
+        "value": 1,
+        "group": "前端",
+        "id": ""
+      },
+      {
+        "label": "Tailwind CSS",
+        "value": 1,
+        "group": "前端",
+        "id": ""
+      },
+      {
+        "label": "Node.js",
+        "value": 1,
+        "group": "后端",
+        "id": ""
+      },
+      {
+        "label": "Java",
+        "value": 1,
+        "group": "后端",
+        "id": ""
+      },
+      {
+        "label": "Go",
+        "value": 1,
+        "group": "后端",
+        "id": ""
+      },
+      {
+        "label": "Spring Boot",
+        "value": 1,
+        "group": "后端",
+        "id": ""
+      },
+      {
+        "label": "MySQL",
+        "value": 1,
+        "group": "数据",
+        "id": ""
+      },
+      {
+        "label": "Redis",
+        "value": 1,
+        "group": "数据",
+        "id": ""
+      },
+      {
+        "label": "MongoDB",
+        "value": 1,
+        "group": "数据",
+        "id": ""
+      },
+      {
+        "label": "Docker",
+        "value": 1,
+        "group": "基础设施",
+        "id": ""
+      },
+      {
+        "label": "Kubernetes",
+        "value": 1,
+        "group": "基础设施",
+        "id": ""
+      },
+      {
+        "label": "Nginx",
+        "value": 1,
+        "group": "基础设施",
+        "id": ""
+      },
+      {
+        "label": "PyTorch",
+        "value": 1,
+        "group": "AI",
+        "id": ""
+      },
+      {
+        "label": "LangChain",
+        "value": 1,
+        "group": "AI",
+        "id": ""
+      }
+    ],
+    "tableData": {
+      "headers": [],
+      "rows": []
+    },
+    "graphData": {
+      "nodes": [],
+      "edges": []
+    },
+    "archData": {
+      "zones": [],
+      "bands": [],
+      "edges": []
+    },
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/AI抽取/ai-honeycomb.png",
+      "format": "png",
+      "bytes": 62327
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,7 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/err-empty-data.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/边界与错误/err-empty-data.png
+exit: 1
+--- stdout ---
+
+--- stderr ---
+✗ 没有可绘制的内容：AI 返回的条目为空。
+  → 换一种描述，或用 --type 指定图表类型后重试。

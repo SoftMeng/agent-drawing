@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "type": "DivergingBar",
+  "title": "问卷满意度发散条形图",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "问卷满意度发散条形图",
+    "items": [
+      {
+        "id": "q1-sat",
+        "label": "服务态度",
+        "group": "满意"
+      },
+      {
+        "id": "q1-mid",
+        "label": "服务态度",
+        "group": "一般"
+      },
+      {
+        "id": "q1-dis",
+        "label": "服务态度",
+        "group": "不满意"
+      },
+      {
+        "id": "q2-sat",
+        "label": "响应速度",
+        "group": "满意"
+      },
+      {
+        "id": "q2-mid",
+        "label": "响应速度",
+        "group": "一般"
+      },
+      {
+        "id": "q2-dis",
+        "label": "响应速度",
+        "group": "不满意"
+      },
+      {
+        "id": "q3-sat",
+        "label": "专业能力",
+        "group": "满意"
+      },
+      {
+        "id": "q3-mid",
+        "label": "专业能力",
+        "group": "一般"
+      },
+      {
+        "id": "q3-dis",
+        "label": "专业能力",
+        "group": "不满意"
+      },
+      {
+        "id": "q4-sat",
+        "label": "性价比",
+        "group": "满意"
+      },
+      {
+        "id": "q4-mid",
+        "label": "性价比",
+        "group": "一般"
+      },
+      {
+        "id": "q4-dis",
+        "label": "性价比",
+        "group": "不满意"
+      }
+    ],
+    "layout": {
+      "density": "compact"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/AI抽取/ai-diverging.png",
+      "format": "png",
+      "bytes": 5212
+    }
+  ]
+}
