@@ -2871,6 +2871,214 @@ export const TYPE_FIXTURES: Record<DiagramType, Fixture> = {
   ],
     },
   },
+  SankeyCircular: {
+    file: 'sankeyCircular.json',
+    data: {
+  title: '用户流转闭环',
+  items: [],
+  graphData: {
+    nodes: [
+      { id: 'visit', label: '访问', value: 100 },
+      { id: 'trial', label: '试用', value: 60 },
+      { id: 'pay', label: '付费', value: 25 },
+      { id: 'churn', label: '流失', value: 40 },
+      { id: 'invite', label: '邀请', value: 12 },
+    ],
+    edges: [
+      { from: 'visit', to: 'trial', value: 60 },
+      { from: 'visit', to: 'churn', value: 40 },
+      { from: 'trial', to: 'pay', value: 25 },
+      { from: 'trial', to: 'churn', value: 15 },
+      { from: 'pay', to: 'invite', value: 12 },
+      { from: 'invite', to: 'visit', value: 8 },
+    ],
+  },
+    },
+  },
+  FlowStream: {
+    file: 'flowStream.json',
+    data: {
+  title: '季度收入构成',
+  items: [
+    { id: 'fs1', label: 'Q1', group: '订阅', value: 42 },
+    { id: 'fs2', label: 'Q2', group: '订阅', value: 51 },
+    { id: 'fs3', label: 'Q3', group: '订阅', value: 58 },
+    { id: 'fs4', label: 'Q4', group: '订阅', value: 66 },
+    { id: 'fs5', label: 'Q1', group: '服务', value: 28 },
+    { id: 'fs6', label: 'Q2', group: '服务', value: 31 },
+    { id: 'fs7', label: 'Q3', group: '服务', value: 27 },
+    { id: 'fs8', label: 'Q4', group: '服务', value: 25 },
+    { id: 'fs9', label: 'Q1', group: '广告', value: 18 },
+    { id: 'fs10', label: 'Q2', group: '广告', value: 14 },
+    { id: 'fs11', label: 'Q3', group: '广告', value: 11 },
+    { id: 'fs12', label: 'Q4', group: '广告', value: 9 },
+  ],
+    },
+  },
+  StageFlow: {
+    file: 'stageFlow.json',
+    data: {
+  title: '付费转化阶段',
+  items: [],
+  graphData: {
+    nodes: [
+      { id: 'visit', label: '访问', value: 100 },
+      { id: 'trial', label: '试用', value: 60 },
+      { id: 'pay', label: '付费', value: 25 },
+      { id: 'churn', label: '流失', value: 40 },
+      { id: 'invite', label: '邀请', value: 12 },
+    ],
+    edges: [
+      { from: 'visit', to: 'trial', value: 60 },
+      { from: 'visit', to: 'churn', value: 40 },
+      { from: 'trial', to: 'pay', value: 25 },
+      { from: 'trial', to: 'churn', value: 15 },
+      { from: 'trial', to: 'invite', value: 12 },
+      { from: 'pay', to: 'invite', value: 8 },
+    ],
+  },
+    },
+  },
+  RiverFlow: {
+    file: 'riverFlow.json',
+    data: {
+  title: '流量来源随时间流动',
+  items: [
+    { id: 'rf1', label: '第1周', group: '自然', value: 30 },
+    { id: 'rf2', label: '第2周', group: '自然', value: 36 },
+    { id: 'rf3', label: '第3周', group: '自然', value: 42 },
+    { id: 'rf4', label: '第4周', group: '自然', value: 38 },
+    { id: 'rf5', label: '第1周', group: '投放', value: 40 },
+    { id: 'rf6', label: '第2周', group: '投放', value: 34 },
+    { id: 'rf7', label: '第3周', group: '投放', value: 28 },
+    { id: 'rf8', label: '第4周', group: '投放', value: 22 },
+    { id: 'rf9', label: '第1周', group: '私域', value: 12 },
+    { id: 'rf10', label: '第2周', group: '私域', value: 18 },
+    { id: 'rf11', label: '第3周', group: '私域', value: 26 },
+    { id: 'rf12', label: '第4周', group: '私域', value: 33 },
+  ],
+    },
+  },
+  GradientFlow: {
+    file: 'gradientFlow.json',
+    data: {
+  title: '能量传递路径',
+  items: [],
+  graphData: {
+    nodes: [
+      { id: 'raw', label: '原始流量', value: 100 },
+      { id: 'sign', label: '识别', value: 62 },
+      { id: 'tag', label: '打标', value: 48 },
+      { id: 'act', label: '行动', value: 30 },
+    ],
+    edges: [
+      { from: 'raw', to: 'sign', value: 62 },
+      { from: 'raw', to: 'tag', value: 38 },
+      { from: 'sign', to: 'tag', value: 48 },
+      { from: 'sign', to: 'act', value: 14 },
+      { from: 'tag', to: 'act', value: 30 },
+    ],
+  },
+    },
+  },
+  SankeyCompare: {
+    file: 'sankeyCompare.json',
+    data: {
+  title: '两条业务线流量对照',
+  items: [],
+  graphData: {
+    nodes: [
+      { id: 'a1', label: '线索', value: 100 },
+      { id: 'a2', label: '商机', value: 60 },
+      { id: 'a3', label: '成交', value: 25 },
+      { id: 'b1', label: '访客', value: 80 },
+      { id: 'b2', label: '试用', value: 45 },
+      { id: 'b3', label: '续费', value: 20 },
+    ],
+    edges: [
+      { from: 'a1', to: 'a2', value: 60 },
+      { from: 'a2', to: 'a3', value: 25 },
+      { from: 'b1', to: 'b2', value: 45 },
+      { from: 'b2', to: 'b3', value: 20 },
+    ],
+  },
+    },
+  },
+  FlowRibbon: {
+    file: 'flowRibbon.json',
+    data: {
+  title: '城市人口迁移',
+  items: [
+    { id: 'fr1', label: '北京', group: '上海', value: 32 },
+    { id: 'fr2', label: '北京', group: '深圳', value: 26 },
+    { id: 'fr3', label: '北京', group: '成都', value: 18 },
+    { id: 'fr4', label: '广州', group: '上海', value: 21 },
+    { id: 'fr5', label: '广州', group: '深圳', value: 24 },
+    { id: 'fr6', label: '成都', group: '深圳', value: 12 },
+    { id: 'fr7', label: '成都', group: '上海', value: 9 },
+  ],
+    },
+  },
+  ArcFlow: {
+    file: 'arcFlow.json',
+    data: {
+  title: '服务依赖关系',
+  items: [],
+  graphData: {
+    nodes: [
+      { id: 'web', label: '网关' },
+      { id: 'auth', label: '鉴权' },
+      { id: 'order', label: '订单' },
+      { id: 'pay', label: '支付' },
+      { id: 'stock', label: '库存' },
+      { id: 'msg', label: '消息' },
+    ],
+    edges: [
+      { from: 'web', to: 'auth', value: 30 },
+      { from: 'web', to: 'order', value: 24 },
+      { from: 'order', to: 'pay', value: 18 },
+      { from: 'order', to: 'stock', value: 16 },
+      { from: 'pay', to: 'msg', value: 12 },
+      { from: 'stock', to: 'msg', value: 9 },
+      { from: 'auth', to: 'order', value: 20 },
+    ],
+  },
+    },
+  },
+  StreamGraph: {
+    file: 'streamGraph.json',
+    data: {
+  title: '内容形态随时间变化',
+  items: [
+    { id: 'sg1', label: '1月', group: '长文', value: 40 },
+    { id: 'sg2', label: '2月', group: '长文', value: 36 },
+    { id: 'sg3', label: '3月', group: '长文', value: 31 },
+    { id: 'sg4', label: '4月', group: '长文', value: 26 },
+    { id: 'sg5', label: '1月', group: '短视频', value: 22 },
+    { id: 'sg6', label: '2月', group: '短视频', value: 34 },
+    { id: 'sg7', label: '3月', group: '短视频', value: 46 },
+    { id: 'sg8', label: '4月', group: '短视频', value: 58 },
+    { id: 'sg9', label: '1月', group: '直播', value: 8 },
+    { id: 'sg10', label: '2月', group: '直播', value: 14 },
+    { id: 'sg11', label: '3月', group: '直播', value: 21 },
+    { id: 'sg12', label: '4月', group: '直播', value: 29 },
+  ],
+    },
+  },
+  TransitFlow: {
+    file: 'transitFlow.json',
+    data: {
+  title: '地铁线路换乘',
+  items: [
+    { id: 'tf1', label: '1号线', group: '2号线', value: 34 },
+    { id: 'tf2', label: '1号线', group: '4号线', value: 18 },
+    { id: 'tf3', label: '2号线', group: '3号线', value: 26 },
+    { id: 'tf4', label: '3号线', group: '4号线', value: 15 },
+    { id: 'tf5', label: '4号线', group: '2号线', value: 12 },
+    { id: 'tf6', label: '3号线', group: '1号线', value: 9 },
+  ],
+    },
+  },
 
 };
 

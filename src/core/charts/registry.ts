@@ -169,6 +169,16 @@ import { clockChartDefinition } from './clock-chart.js';
 import { radialProgressDefinition } from './radial-progress.js';
 import { gaugeMultiDefinition } from './gauge-multi.js';
 import { semiGaugeDefinition } from './semi-gauge.js';
+import { sankeyCircularDefinition } from './sankey-circular.js';
+import { flowStreamDefinition } from './flow-stream.js';
+import { stageFlowDefinition } from './stage-flow.js';
+import { riverFlowDefinition } from './river-flow.js';
+import { gradientFlowDefinition } from './gradient-flow.js';
+import { sankeyCompareDefinition } from './sankey-compare.js';
+import { flowRibbonDefinition } from './flow-ribbon.js';
+import { arcFlowDefinition } from './arc-flow.js';
+import { streamGraphDefinition } from './stream-graph.js';
+import { transitFlowDefinition } from './transit-flow.js';
 
 /**
  * 图表类型的事实源。
@@ -345,6 +355,16 @@ export const CHART_DEFINITIONS = [
   radialProgressDefinition,
   gaugeMultiDefinition,
   semiGaugeDefinition,
+  sankeyCircularDefinition,
+  flowStreamDefinition,
+  stageFlowDefinition,
+  riverFlowDefinition,
+  gradientFlowDefinition,
+  sankeyCompareDefinition,
+  flowRibbonDefinition,
+  arcFlowDefinition,
+  streamGraphDefinition,
+  transitFlowDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
