@@ -59,7 +59,7 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | 📊 **100 种图表类型** | 流程、层次、矩阵、统计、环形、关系、卡片、时间线九大家族 |
 | 🎨 **4 套主题 × 5 组配色** | `clean` 极简 / `napkin` 手绘 / `marker` 马克笔 / `editorial` 衬线 |
 | 🔌 **三种接入形态** | CLI · MCP Server · Claude Code Skill，共用同一份核心 |
-| 📐 **文字感知排版** | 随包字体真实度量 + 原生 SVG 文本，中英混排不溢出、不截断 |
+| 📐 **文字感知排版** | 随包 OFL 字体真实字宽度量 + 原生 SVG 文本，中英混排不溢出、不截断 |
 | 🎯 **可复现输出** | 同输入同输出，手绘抖动由 `--seed` 决定，渲染层是纯函数 |
 | 🧠 **AI 驱动布局** | Agent 只给语义意图（疏密 / 方向 / 重点），像素级排版由代码保证成立 |
 | 🏗️ **成熟生态底座** | Graphviz · d3-hierarchy · resvg · Vercel AI SDK，不造轮子 |
@@ -86,13 +86,14 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 
 ## 🖼️ 效果展示 Demo Gallery
 
-以下图片均由本仓库真实渲染产出（一句话输入 → AI 抽取 → 渲染）。
+以下图片均由本仓库真实渲染产出（一句话输入 → AI 抽取 → 渲染），源数据同存于 [`docs/assets/`](docs/assets/)。
 
 | | |
 | --- | --- |
 | ![](docs/assets/gallery-architecture.png)<br>*分层架构 · Architecture* | ![](docs/assets/gallery-roadmap.png)<br>*产品路线图 · Roadmap* |
 | ![](docs/assets/gallery-table.png)<br>*方案对比 · Table* | ![](docs/assets/gallery-cycle.png)<br>*工作循环 · Cycle* |
 | ![](docs/assets/gallery-mindmap.png)<br>*新品上市思路 · MindMap* | ![](docs/assets/gallery-sankey.png)<br>*用户流量去向 · Sankey* |
+| ![](docs/assets/gallery-timeline.png)<br>*事件时间轴 · Timeline* | ![](docs/assets/gallery-radar.png)<br>*平台能力画像 · Radar* |
 
 ---
 
@@ -189,11 +190,12 @@ await drawToFile(result, 'growth.png');
 | --- | --- |
 | `MY_OPENAI_PROXY_URL` / `MY_OPENAI_API_KEY` / `MY_OPENAI_MODEL_NAME` | **默认 provider**：OpenAI 兼容端点（OpenAI / GLM / DeepSeek / Qwen / Kimi / MiniMax…） |
 | `OPENAI_API_KEY` / `OPENAI_BASE_URL` | 标准变量名兜底，裸主机端点自动补 `/v1` |
-| `ANTHROPIC_API_KEY` | Anthropic Claude |
+| `MY_ANTHROPIC_API_KEY` / `MY_ANTHROPIC_PROXY_URL` | Anthropic Claude（同样支持 `MY_*` 约定） |
+| `ANTHROPIC_API_KEY` / `ANTHROPIC_BASE_URL` | Anthropic 标准变量名兜底 |
 | `GOOGLE_GENERATIVE_AI_API_KEY` | Google Gemini |
 | `AGENT_DRAW_PROVIDER` / `AGENT_DRAW_MODEL` | 显式指定默认 provider 与模型 |
 
-优先级：命令行 `--provider` / `--model` > `AGENT_DRAW_*` > 首个凭据就绪的 provider。
+优先级：命令行 `--provider` / `--model` > `AGENT_DRAW_*` > 首个凭据就绪的 provider（默认顺序：OpenAI 兼容 → Anthropic → Google）。
 
 > [!WARNING]
 > 密钥只通过环境变量注入。不要把 Key 写进仓库、配置文件或让任何代填工具写入明文。
@@ -210,6 +212,8 @@ await drawToFile(result, 'growth.png');
 | `--palette <0-4>` | 配色方案索引 |
 | `--width / --height <px>` | 画布尺寸，默认 1280×720 |
 | `--png-width <px>` | PNG 输出宽度，按比例缩放 |
+| `--font-family <stack>` / `--font-cjk-family <stack>` | 覆盖拉丁 / 中文字体栈 |
+| `--font-dir <dir>` | 额外字体目录（手写体、特殊字形），可重复 |
 | `--text-behavior <mode>` | `truncate`（默认）/ `shrink` / `wrap` |
 | `--seed <n>` | 手绘抖动的随机种子，同种子同结果 |
 | `--no-title` | 不画标题 |
