@@ -5,12 +5,15 @@ import { fail } from '../../errors.js';
 const VIRTUAL_ROOT = '__root__';
 
 /**
- * 层级求和：内部节点的面积等于子级之和，叶子缺省按 1 计。
+ * 层级求和：面积只由叶子承担，叶子缺省按 1 计。
+ * 内部节点的显式数值不参与面积（否则会和子级求和重复计入，面积缩水）。
  * 虚拟根只做容器，不占面积。
  */
 export function sumValues(root: HierarchyNode<TreeNodeSpec>): HierarchyNode<TreeNodeSpec> {
   root.each((node) => {
-    node.data.value = node.data.value ?? (node.children && node.children.length > 0 ? 0 : 1);
+    const internal = Boolean(node.children && node.children.length > 0);
+    // 内部节点的显式数值不参与面积（否则和子级求和重复计入，面积缩水）
+    node.data.value = internal ? 0 : (node.data.value ?? 1);
   });
   return root.sum((node) => node.value ?? 0);
 }

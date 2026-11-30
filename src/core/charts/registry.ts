@@ -129,6 +129,16 @@ import { seasonalityHeatmapDefinition } from './seasonality-heatmap.js';
 import { releaseTimelineDefinition } from './release-timeline.js';
 import { timeBudgetDefinition } from './time-budget.js';
 import { waitTimeChartDefinition } from './wait-time-chart.js';
+import { circlePackingDefinition } from './circle-packing.js';
+import { indentedTreeDefinition } from './indented-tree.js';
+import { treeTableDefinition } from './tree-table.js';
+import { treeCompareDefinition } from './tree-compare.js';
+import { treemapCompareDefinition } from './treemap-compare.js';
+import { nestedOutlineDefinition } from './nested-outline.js';
+import { depthHistogramDefinition } from './depth-histogram.js';
+import { branchBalanceDefinition } from './branch-balance.js';
+import { hierarchicalFlowDefinition } from './hierarchical-flow.js';
+import { ancestorPathDefinition } from './ancestor-path.js';
 
 /**
  * 图表类型的事实源。
@@ -265,6 +275,16 @@ export const CHART_DEFINITIONS = [
   releaseTimelineDefinition,
   timeBudgetDefinition,
   waitTimeChartDefinition,
+  circlePackingDefinition,
+  indentedTreeDefinition,
+  treeTableDefinition,
+  treeCompareDefinition,
+  treemapCompareDefinition,
+  nestedOutlineDefinition,
+  depthHistogramDefinition,
+  branchBalanceDefinition,
+  hierarchicalFlowDefinition,
+  ancestorPathDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
