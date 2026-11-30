@@ -1,0 +1,67 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/treemap.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-treemap.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Treemap",
+  "title": "研发投入构成",
+  "data": {
+    "title": "研发投入构成",
+    "items": [
+      {
+        "id": "eng",
+        "label": "研发",
+        "value": 60
+      },
+      {
+        "id": "platform",
+        "label": "平台",
+        "parentId": "eng",
+        "value": 30
+      },
+      {
+        "id": "ai",
+        "label": "算法",
+        "parentId": "eng",
+        "value": 30
+      },
+      {
+        "id": "ops",
+        "label": "运维",
+        "parentId": "eng",
+        "value": 40
+      },
+      {
+        "id": "product",
+        "label": "产品",
+        "value": 25
+      },
+      {
+        "id": "design",
+        "label": "设计",
+        "parentId": "product",
+        "value": 15
+      },
+      {
+        "id": "pm",
+        "label": "产品经理",
+        "parentId": "product",
+        "value": 10
+      },
+      {
+        "id": "market",
+        "label": "市场",
+        "value": 15
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-treemap.png",
+      "format": "png",
+      "bytes": 27554
+    }
+  ]
+}
+--- stderr ---
+

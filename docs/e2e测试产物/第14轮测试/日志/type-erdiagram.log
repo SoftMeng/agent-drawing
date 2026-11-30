@@ -1,0 +1,50 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/er-diagram.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-erdiagram.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "ErDiagram",
+  "title": "订单数据模型",
+  "data": {
+    "title": "订单数据模型",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "user",
+          "label": "用户",
+          "description": "id: uuid\nname: string\nemail: string"
+        },
+        {
+          "id": "order",
+          "label": "订单",
+          "description": "id: uuid\nuser_id: uuid\namount: decimal"
+        },
+        {
+          "id": "item",
+          "label": "订单项",
+          "description": "id: uuid\nsku_id: uuid\nqty: int"
+        }
+      ],
+      "edges": [
+        {
+          "from": "user",
+          "to": "order"
+        },
+        {
+          "from": "order",
+          "to": "item"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-erdiagram.png",
+      "format": "png",
+      "bytes": 23551
+    }
+  ]
+}
+--- stderr ---
+

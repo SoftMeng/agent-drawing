@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/cumulative-area.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-cumulativearea.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "CumulativeArea",
+  "title": "累计交付量",
+  "data": {
+    "title": "累计交付量",
+    "items": [
+      {
+        "id": "a",
+        "label": "第1周",
+        "value": 18
+      },
+      {
+        "id": "b",
+        "label": "第2周",
+        "value": 26
+      },
+      {
+        "id": "c",
+        "label": "第3周",
+        "value": 34
+      },
+      {
+        "id": "d",
+        "label": "第4周",
+        "value": 42
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-cumulativearea.png",
+      "format": "png",
+      "bytes": 17988
+    }
+  ]
+}
+--- stderr ---
+

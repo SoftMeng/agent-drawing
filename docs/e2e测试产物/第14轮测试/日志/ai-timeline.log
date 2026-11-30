@@ -1,0 +1,60 @@
+$ node render 把今年的产品推进按季度排成一条时间线：Q1 完成基础平台，Q2 交付核心功能，Q3 接入生态伙伴，Q4 实现规模化增长。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/AI抽取/ai-timeline.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Timeline",
+  "title": "年度产品推进时间线",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "年度产品推进时间线",
+    "items": [
+      {
+        "id": "q1",
+        "label": "Q1",
+        "description": "完成基础平台"
+      },
+      {
+        "id": "q2",
+        "label": "Q2",
+        "description": "交付核心功能"
+      },
+      {
+        "id": "q3",
+        "label": "Q3",
+        "description": "接入生态伙伴"
+      },
+      {
+        "id": "q4",
+        "label": "Q4",
+        "description": "实现规模化增长"
+      }
+    ],
+    "tableData": {
+      "headers": [],
+      "rows": []
+    },
+    "graphData": {
+      "nodes": [],
+      "edges": []
+    },
+    "archData": {
+      "zones": [],
+      "bands": [],
+      "edges": []
+    },
+    "layout": {
+      "direction": "horizontal"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/AI抽取/ai-timeline.png",
+      "format": "png",
+      "bytes": 27858
+    }
+  ]
+}
+--- stderr ---
+

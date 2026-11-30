@@ -9,7 +9,8 @@ import {
   renderValueAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { FONT, SPACE } from '../design/tokens.js';
+import { FONT } from '../design/tokens.js';
+import { valueGutter } from './plot-kit.js';
 
 /** 五数概括：最小值、四分位、中位数、最大值。 */
 function quantile(sorted: number[], q: number): number {
@@ -51,8 +52,7 @@ function render(ctx: ChartContext): string {
     ink: theme.mutedColor,
     labelSize: FONT.axisLabel,
   };
-  const labelWidth =
-    Math.max(...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+  const labelWidth = valueGutter(scale.ticks.map(formatTick), ctx.metrics);
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const slot = plot.width / groups.length;
   const span = scale.max - scale.min || 1;

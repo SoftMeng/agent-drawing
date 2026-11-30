@@ -1,0 +1,63 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/bubble-hierarchy.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-bubblehierarchy.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BubbleHierarchy",
+  "title": "业务盘子构成",
+  "data": {
+    "title": "业务盘子构成",
+    "items": [
+      {
+        "id": "biz",
+        "label": "业务盘子",
+        "value": 100
+      },
+      {
+        "id": "core",
+        "label": "核心业务",
+        "parentId": "biz",
+        "value": 60
+      },
+      {
+        "id": "growth",
+        "label": "增长业务",
+        "parentId": "biz",
+        "value": 40
+      },
+      {
+        "id": "cloud",
+        "label": "云服务",
+        "parentId": "core",
+        "value": 34
+      },
+      {
+        "id": "data",
+        "label": "数据服务",
+        "parentId": "core",
+        "value": 26
+      },
+      {
+        "id": "saas",
+        "label": "SaaS 订阅",
+        "parentId": "growth",
+        "value": 22
+      },
+      {
+        "id": "market",
+        "label": "市场服务",
+        "parentId": "growth",
+        "value": 18
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-bubblehierarchy.png",
+      "format": "png",
+      "bytes": 56684
+    }
+  ]
+}
+--- stderr ---
+

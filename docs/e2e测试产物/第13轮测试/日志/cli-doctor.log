@@ -1,0 +1,10 @@
+$ node doctor
+exit: 1
+--- stdout ---
+环境自检：
+  ✓ Node             v22.23.5
+  ✗ AI Provider      未配置，缺少 ANTHROPIC_API_KEY, GOOGLE_GENERATIVE_AI_API_KEY, OPENAI_API_KEY
+  ✓ PNG 光栅化       @resvg/resvg-js 可用
+  ✓ 系统字体         2 个字体目录，4 套字体栈
+--- stderr ---
+

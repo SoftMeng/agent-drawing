@@ -1,0 +1,33 @@
+{
+  "type": "Radar",
+  "data": {
+    "title": "平台能力画像",
+    "items": [
+      {
+        "id": "r1",
+        "label": "性能",
+        "value": 82
+      },
+      {
+        "id": "r2",
+        "label": "稳定性",
+        "value": 91
+      },
+      {
+        "id": "r3",
+        "label": "易用性",
+        "value": 74
+      },
+      {
+        "id": "r4",
+        "label": "扩展性",
+        "value": 66
+      },
+      {
+        "id": "r5",
+        "label": "生态",
+        "value": 78
+      }
+    ]
+  }
+}

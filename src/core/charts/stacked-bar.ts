@@ -8,7 +8,8 @@ import {
   renderValueAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { FONT, SPACE } from '../design/tokens.js';
+import { FONT } from '../design/tokens.js';
+import { valueGutter } from './plot-kit.js';
 
 /** 堆叠柱状图：每个分类内部各系列相加。 */
 function render(ctx: ChartContext): string {
@@ -35,8 +36,7 @@ function render(ctx: ChartContext): string {
     ink: theme.mutedColor,
     labelSize: FONT.axisLabel,
   };
-  const labelWidth =
-    Math.max(...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+  const labelWidth = valueGutter(scale.ticks.map(formatTick), ctx.metrics);
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const categoryWidth = plot.width / categories.length;
   const barWidth = Math.max(8, categoryWidth * 0.52);

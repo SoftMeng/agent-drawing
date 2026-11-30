@@ -1,0 +1,123 @@
+$ node render 用相关矩阵展示曝光、点击、转化、价格四个指标之间的相关系数，正相关和负相关要能区分。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/AI抽取/ai-correlation.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "CorrelationMatrix",
+  "title": "四指标相关系数矩阵",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "四指标相关系数矩阵",
+    "items": [
+      {
+        "id": "c11",
+        "label": "曝光",
+        "value": 1,
+        "group": "曝光"
+      },
+      {
+        "id": "c12",
+        "label": "点击",
+        "value": 0.86,
+        "group": "点击"
+      },
+      {
+        "id": "c13",
+        "label": "转化",
+        "value": 0.72,
+        "group": "转化"
+      },
+      {
+        "id": "c14",
+        "label": "价格",
+        "value": -0.45,
+        "group": "价格"
+      },
+      {
+        "id": "c21",
+        "label": "曝光",
+        "value": 0.86,
+        "group": "曝光"
+      },
+      {
+        "id": "c22",
+        "label": "点击",
+        "value": 1,
+        "group": "点击"
+      },
+      {
+        "id": "c23",
+        "label": "转化",
+        "value": 0.64,
+        "group": "转化"
+      },
+      {
+        "id": "c24",
+        "label": "价格",
+        "value": -0.38,
+        "group": "价格"
+      },
+      {
+        "id": "c31",
+        "label": "曝光",
+        "value": 0.72,
+        "group": "曝光"
+      },
+      {
+        "id": "c32",
+        "label": "点击",
+        "value": 0.64,
+        "group": "点击"
+      },
+      {
+        "id": "c33",
+        "label": "转化",
+        "value": 1,
+        "group": "转化"
+      },
+      {
+        "id": "c34",
+        "label": "价格",
+        "value": -0.52,
+        "group": "价格"
+      },
+      {
+        "id": "c41",
+        "label": "曝光",
+        "value": -0.45,
+        "group": "曝光"
+      },
+      {
+        "id": "c42",
+        "label": "点击",
+        "value": -0.38,
+        "group": "点击"
+      },
+      {
+        "id": "c43",
+        "label": "转化",
+        "value": -0.52,
+        "group": "转化"
+      },
+      {
+        "id": "c44",
+        "label": "价格",
+        "value": 1,
+        "group": "价格"
+      }
+    ],
+    "layout": {
+      "density": "spacious"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/AI抽取/ai-correlation.png",
+      "format": "png",
+      "bytes": 32882
+    }
+  ]
+}
+--- stderr ---
+

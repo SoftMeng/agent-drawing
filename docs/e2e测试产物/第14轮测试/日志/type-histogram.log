@@ -1,0 +1,52 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/histogram.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-histogram.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Histogram",
+  "title": "订单金额分布",
+  "data": {
+    "title": "订单金额分布",
+    "items": [
+      {
+        "id": "h1",
+        "label": "订单",
+        "value": 23
+      },
+      {
+        "id": "h2",
+        "label": "订单",
+        "value": 41
+      },
+      {
+        "id": "h3",
+        "label": "订单",
+        "value": 58
+      },
+      {
+        "id": "h4",
+        "label": "订单",
+        "value": 72
+      },
+      {
+        "id": "h5",
+        "label": "订单",
+        "value": 96
+      },
+      {
+        "id": "h6",
+        "label": "订单",
+        "value": 118
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-histogram.png",
+      "format": "png",
+      "bytes": 29860
+    }
+  ]
+}
+--- stderr ---
+

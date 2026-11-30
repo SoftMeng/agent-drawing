@@ -1,0 +1,28 @@
+{
+  "type": "ProgressRing",
+  "data": {
+    "title": "交付进度",
+    "items": [
+      {
+        "id": "a",
+        "label": "需求评审",
+        "value": 100
+      },
+      {
+        "id": "b",
+        "label": "设计交付",
+        "value": 72
+      },
+      {
+        "id": "c",
+        "label": "开发联调",
+        "value": 45
+      },
+      {
+        "id": "d",
+        "label": "验收上线",
+        "value": 20
+      }
+    ]
+  }
+}

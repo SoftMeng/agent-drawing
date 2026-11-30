@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/priority-matrix.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-prioritymatrix.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "PriorityMatrix",
+  "title": "需求优先级",
+  "data": {
+    "title": "需求优先级",
+    "items": [
+      {
+        "id": "a",
+        "label": "登录改造",
+        "value": 20,
+        "secondary": 80
+      },
+      {
+        "id": "b",
+        "label": "报表导出",
+        "value": 70,
+        "secondary": 75
+      },
+      {
+        "id": "c",
+        "label": "换肤",
+        "value": 25,
+        "secondary": 20
+      },
+      {
+        "id": "d",
+        "label": "老系统重构",
+        "value": 90,
+        "secondary": 30
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-prioritymatrix.png",
+      "format": "png",
+      "bytes": 37181
+    }
+  ]
+}
+--- stderr ---
+

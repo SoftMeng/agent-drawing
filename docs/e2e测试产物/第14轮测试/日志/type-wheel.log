@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/wheel.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-wheel.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Wheel",
+  "title": "核心能力",
+  "data": {
+    "title": "核心能力",
+    "items": [
+      {
+        "id": "w1",
+        "label": "接入",
+        "value": 30
+      },
+      {
+        "id": "w2",
+        "label": "推理",
+        "value": 26
+      },
+      {
+        "id": "w3",
+        "label": "工具",
+        "value": 22
+      },
+      {
+        "id": "w4",
+        "label": "记忆",
+        "value": 12
+      },
+      {
+        "id": "w5",
+        "label": "评估",
+        "value": 10
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-wheel.png",
+      "format": "png",
+      "bytes": 34767
+    }
+  ]
+}
+--- stderr ---
+

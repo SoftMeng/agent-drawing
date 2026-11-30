@@ -11,7 +11,8 @@ import {
   type AxisStyle,
 } from './axis-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { FONT, SPACE } from '../design/tokens.js';
+import { FONT } from '../design/tokens.js';
+import { valueGutter } from './plot-kit.js';
 
 /** 气泡散点图：位置两维，气泡大小第三维。 */
 function render(ctx: ChartContext): string {
@@ -35,8 +36,7 @@ function render(ctx: ChartContext): string {
     ink: theme.mutedColor,
     labelSize: FONT.axisLabel,
   };
-  const labelWidth =
-    Math.max(...yScale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+  const labelWidth = valueGutter(yScale.ticks.map(formatTick), ctx.metrics);
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const xSpan = xScale.max - xScale.min || 1;
   const ySpan = yScale.max - yScale.min || 1;

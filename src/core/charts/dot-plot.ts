@@ -7,6 +7,7 @@ import { formatTick, niceScale } from './axis-kit.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { rowSlots } from './plot-kit.js';
 
 /**
  * 点图：一行一个分类，行内是各系列的点。
@@ -45,9 +46,7 @@ function render(ctx: ChartContext): string {
   const plotX = ctx.area.x + labelWidth;
   const plotWidth = ctx.area.width - labelWidth;
   // 行高封顶并整体居中
-  const rowHeight = Math.min(84, ctx.area.height / categories.length);
-  const rowsHeight = rowHeight * categories.length;
-  const listTop = ctx.area.y + (ctx.area.height - rowsHeight) / 2;
+  const { top: listTop, height: rowsHeight, slot: rowHeight } = rowSlots(ctx.area, categories.length, 84);
   const span = scale.max - scale.min || 1;
   const xOf = (value: number) => plotX + (plotWidth * (value - scale.min)) / span;
 

@@ -1,0 +1,45 @@
+$ node render 用子弹图对比本季度几个指标的实际值和目标值：新增用户 820 对 900，付费转化 64% 对 80%，客诉工单 18 对 20。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/AI抽取/ai-bullet.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BulletChart",
+  "title": "本季度指标实际与目标对比",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "本季度指标实际与目标对比",
+    "items": [
+      {
+        "label": "新增用户",
+        "description": "目标 900 人",
+        "value": 820,
+        "secondary": 900,
+        "id": ""
+      },
+      {
+        "label": "付费转化",
+        "description": "目标 80%",
+        "value": 64,
+        "secondary": 80,
+        "id": ""
+      },
+      {
+        "label": "客诉工单",
+        "description": "目标 20 单，越低越好",
+        "value": 18,
+        "secondary": 20,
+        "id": ""
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/AI抽取/ai-bullet.png",
+      "format": "png",
+      "bytes": 20916
+    }
+  ]
+}
+--- stderr ---
+

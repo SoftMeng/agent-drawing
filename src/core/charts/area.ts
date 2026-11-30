@@ -10,7 +10,8 @@ import {
   renderValueAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { FONT, SPACE } from '../design/tokens.js';
+import { FONT } from '../design/tokens.js';
+import { valueGutter } from './plot-kit.js';
 
 /** 面积图：折线与基线围成的色块，强调量级随顺序的变化。 */
 function render(ctx: ChartContext): string {
@@ -29,8 +30,7 @@ function render(ctx: ChartContext): string {
     ink: theme.mutedColor,
     labelSize: FONT.axisLabel,
   };
-  const labelWidth =
-    Math.max(...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+  const labelWidth = valueGutter(scale.ticks.map(formatTick), ctx.metrics);
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const step = plot.width / items.length;
   const span = scale.max - scale.min || 1;

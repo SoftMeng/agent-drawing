@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/timeline.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/布局意图/layout-direction-vertical.png --json --direction vertical
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Timeline",
+  "title": "2026 路线图",
+  "data": {
+    "title": "2026 路线图",
+    "items": [
+      {
+        "id": "a",
+        "label": "Q1",
+        "description": "基础平台上线"
+      },
+      {
+        "id": "b",
+        "label": "Q2",
+        "description": "核心功能交付"
+      },
+      {
+        "id": "c",
+        "label": "Q3",
+        "description": "生态伙伴接入"
+      },
+      {
+        "id": "d",
+        "label": "Q4",
+        "description": "规模化增长"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/布局意图/layout-direction-vertical.png",
+      "format": "png",
+      "bytes": 27088
+    }
+  ]
+}
+--- stderr ---
+

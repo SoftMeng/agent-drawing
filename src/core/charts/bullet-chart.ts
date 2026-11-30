@@ -7,6 +7,7 @@ import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { rowSlots } from './plot-kit.js';
 
 /**
  * 子弹图：一行一个指标。
@@ -29,9 +30,7 @@ function render(ctx: ChartContext): string {
   const plotX = ctx.area.x + labelWidth;
   const plotWidth = ctx.area.width - labelWidth - valueWidth;
   // 行高封顶并整体居中
-  const rowHeight = Math.min(96, ctx.area.height / items.length);
-  const rowsHeight = rowHeight * items.length;
-  const listTop = ctx.area.y + (ctx.area.height - rowsHeight) / 2;
+  const { top: listTop, height: rowsHeight, slot: rowHeight } = rowSlots(ctx.area, items.length, 96);
   const bandHeight = Math.max(18, Math.min(30, rowHeight * 0.46));
   const barHeight = Math.max(8, bandHeight * 0.4);
 

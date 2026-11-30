@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "type": "Cycle",
+  "title": "数据团队工作闭环",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "数据团队工作闭环",
+    "items": [
+      {
+        "id": "c1",
+        "label": "采集数据",
+        "description": "汇聚业务与埋点数据"
+      },
+      {
+        "id": "c2",
+        "label": "清洗建模",
+        "description": "治理数据、构建特征"
+      },
+      {
+        "id": "c3",
+        "label": "训练评估",
+        "description": "迭代模型、验证效果"
+      },
+      {
+        "id": "c4",
+        "label": "上线监控",
+        "description": "部署服务、跟踪表现，回流采集"
+      }
+    ],
+    "tableData": {
+      "headers": [],
+      "rows": []
+    },
+    "graphData": {
+      "nodes": [],
+      "edges": []
+    },
+    "archData": {
+      "zones": [],
+      "bands": [],
+      "edges": []
+    },
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/AI抽取/ai-cycle.png",
+      "format": "png",
+      "bytes": 49013
+    }
+  ]
+}

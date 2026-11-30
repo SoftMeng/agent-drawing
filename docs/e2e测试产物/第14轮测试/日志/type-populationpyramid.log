@@ -1,0 +1,70 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/population-pyramid.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-populationpyramid.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "PopulationPyramid",
+  "title": "用户年龄结构",
+  "data": {
+    "title": "用户年龄结构",
+    "items": [
+      {
+        "id": "m1",
+        "label": "0-18",
+        "group": "男",
+        "value": 120
+      },
+      {
+        "id": "m2",
+        "label": "19-30",
+        "group": "男",
+        "value": 260
+      },
+      {
+        "id": "m3",
+        "label": "31-45",
+        "group": "男",
+        "value": 310
+      },
+      {
+        "id": "m4",
+        "label": "46+",
+        "group": "男",
+        "value": 180
+      },
+      {
+        "id": "f1",
+        "label": "0-18",
+        "group": "女",
+        "value": 110
+      },
+      {
+        "id": "f2",
+        "label": "19-30",
+        "group": "女",
+        "value": 240
+      },
+      {
+        "id": "f3",
+        "label": "31-45",
+        "group": "女",
+        "value": 285
+      },
+      {
+        "id": "f4",
+        "label": "46+",
+        "group": "女",
+        "value": 210
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-populationpyramid.png",
+      "format": "png",
+      "bytes": 27064
+    }
+  ]
+}
+--- stderr ---
+

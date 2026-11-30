@@ -1,0 +1,49 @@
+import type { TextMetrics } from '../text/metrics.js';
+import type { Rect } from '../util/geometry.js';
+import { FONT, SPACE } from '../design/tokens.js';
+
+/**
+ * 绘图区留白的共用解法。
+ * 间距规则只此一处：图表类型描述「要什么」，不各自算留白。
+ */
+
+/** 纵轴刻度值列的留白宽度。 */
+export function valueGutter(labels: string[], metrics: TextMetrics, fontSize = FONT.axisLabel): number {
+  const width = Math.max(...labels.map((label) => metrics.width(label, fontSize)));
+  return width + SPACE.md;
+}
+
+/** 行标签列的宽度；封顶，避免长标签吃掉绘图区。 */
+export function labelGutter(
+  labels: string[],
+  metrics: TextMetrics,
+  options: { fontSize?: number; cap?: number } = {},
+): number {
+  const fontSize = options.fontSize ?? FONT.axisLabel;
+  const width = Math.max(...labels.map((label) => metrics.width(label, fontSize))) + SPACE.lg;
+  return Math.min(options.cap ?? 220, width);
+}
+
+export interface RowSlots {
+  /** 第一行的顶边 */
+  top: number;
+  /** 整块高度 */
+  height: number;
+  /** 单行高度 */
+  slot: number;
+}
+
+/** 行槽：行高封顶，整块在绘图区里居中（条形不该摊满整幅画布）。 */
+export function rowSlots(area: Rect, count: number, maxRowHeight: number): RowSlots {
+  const slot = Math.min(maxRowHeight, area.height / Math.max(1, count));
+  const height = slot * count;
+  return { top: area.y + (area.height - height) / 2, height, slot };
+}
+
+/** 内容块在区域里居中。 */
+export function centerBlock(area: Rect, width: number, height: number): { x: number; y: number } {
+  return {
+    x: area.x + (area.width - width) / 2,
+    y: area.y + (area.height - height) / 2,
+  };
+}

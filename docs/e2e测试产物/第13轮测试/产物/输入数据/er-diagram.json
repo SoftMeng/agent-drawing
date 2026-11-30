@@ -1,0 +1,36 @@
+{
+  "type": "ErDiagram",
+  "data": {
+    "title": "订单数据模型",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "user",
+          "label": "用户",
+          "description": "id: uuid\nname: string\nemail: string"
+        },
+        {
+          "id": "order",
+          "label": "订单",
+          "description": "id: uuid\nuser_id: uuid\namount: decimal"
+        },
+        {
+          "id": "item",
+          "label": "订单项",
+          "description": "id: uuid\nsku_id: uuid\nqty: int"
+        }
+      ],
+      "edges": [
+        {
+          "from": "user",
+          "to": "order"
+        },
+        {
+          "from": "order",
+          "to": "item"
+        }
+      ]
+    }
+  }
+}

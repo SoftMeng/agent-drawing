@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/confusion-matrix.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-confusionmatrix.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "ConfusionMatrix",
+  "title": "模型判别质量",
+  "data": {
+    "title": "模型判别质量",
+    "items": [
+      {
+        "id": "a",
+        "label": "猫",
+        "group": "猫",
+        "value": 92
+      },
+      {
+        "id": "b",
+        "label": "猫",
+        "group": "狗",
+        "value": 8
+      },
+      {
+        "id": "c",
+        "label": "狗",
+        "group": "猫",
+        "value": 11
+      },
+      {
+        "id": "d",
+        "label": "狗",
+        "group": "狗",
+        "value": 89
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-confusionmatrix.png",
+      "format": "png",
+      "bytes": 18437
+    }
+  ]
+}
+--- stderr ---
+

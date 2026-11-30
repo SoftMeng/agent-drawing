@@ -1,0 +1,27 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/edge-long-text.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/边界与错误/edge-long-text.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Process",
+  "title": "超长文本测试",
+  "data": {
+    "title": "超长文本测试",
+    "items": [
+      {
+        "id": "a",
+        "label": "这是一个非常非常长的条目标题用来测试截断行为是否正常工作",
+        "description": "这也是一段很长的描述文字用于验证换行与截断逻辑是否正确处理各种边界情况下的渲染表现"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/边界与错误/edge-long-text.png",
+      "format": "png",
+      "bytes": 20104
+    }
+  ]
+}
+--- stderr ---
+

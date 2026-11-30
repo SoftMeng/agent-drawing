@@ -1,0 +1,48 @@
+{
+  "type": "Honeycomb",
+  "data": {
+    "title": "技术栈构成",
+    "items": [
+      {
+        "id": "a",
+        "label": "TypeScript",
+        "group": "前端"
+      },
+      {
+        "id": "b",
+        "label": "React",
+        "group": "前端"
+      },
+      {
+        "id": "c",
+        "label": "Node.js",
+        "group": "服务端"
+      },
+      {
+        "id": "d",
+        "label": "PostgreSQL",
+        "group": "存储"
+      },
+      {
+        "id": "e",
+        "label": "Redis",
+        "group": "存储"
+      },
+      {
+        "id": "f",
+        "label": "Docker",
+        "group": "运维"
+      },
+      {
+        "id": "g",
+        "label": "Kubernetes",
+        "group": "运维"
+      },
+      {
+        "id": "h",
+        "label": "CI 流水线",
+        "group": "运维"
+      }
+    ]
+  }
+}

@@ -10,7 +10,8 @@ import {
   type AxisStyle,
 } from './axis-kit.js';
 import { renderLegend } from './legend-kit.js';
-import { FONT, SPACE } from '../design/tokens.js';
+import { FONT } from '../design/tokens.js';
+import { valueGutter } from './plot-kit.js';
 
 /** 分组柱状图：同一分类下并排比较多个系列。 */
 function render(ctx: ChartContext): string {
@@ -31,8 +32,7 @@ function render(ctx: ChartContext): string {
     ink: theme.mutedColor,
     labelSize: FONT.axisLabel,
   };
-  const labelWidth =
-    Math.max(...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+  const labelWidth = valueGutter(scale.ticks.map(formatTick), ctx.metrics);
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
 
   const categoryWidth = plot.width / categories.length;

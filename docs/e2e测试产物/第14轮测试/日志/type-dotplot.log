@@ -1,0 +1,76 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/dot-plot.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-dotplot.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "DotPlot",
+  "title": "各版本评分对比",
+  "data": {
+    "title": "各版本评分对比",
+    "items": [
+      {
+        "id": "a",
+        "label": "性能",
+        "group": "v1",
+        "value": 52
+      },
+      {
+        "id": "b",
+        "label": "性能",
+        "group": "v2",
+        "value": 71
+      },
+      {
+        "id": "c",
+        "label": "性能",
+        "group": "v3",
+        "value": 86
+      },
+      {
+        "id": "d",
+        "label": "稳定性",
+        "group": "v1",
+        "value": 78
+      },
+      {
+        "id": "e",
+        "label": "稳定性",
+        "group": "v2",
+        "value": 69
+      },
+      {
+        "id": "f",
+        "label": "稳定性",
+        "group": "v3",
+        "value": 84
+      },
+      {
+        "id": "g",
+        "label": "易用性",
+        "group": "v1",
+        "value": 41
+      },
+      {
+        "id": "h",
+        "label": "易用性",
+        "group": "v2",
+        "value": 58
+      },
+      {
+        "id": "i",
+        "label": "易用性",
+        "group": "v3",
+        "value": 74
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-dotplot.png",
+      "format": "png",
+      "bytes": 17052
+    }
+  ]
+}
+--- stderr ---
+

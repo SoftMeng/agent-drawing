@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/tornado.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-tornado.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Tornado",
+  "title": "方案影响因素",
+  "data": {
+    "title": "方案影响因素",
+    "items": [
+      {
+        "id": "a",
+        "label": "性能",
+        "group": "方案 A",
+        "value": 38
+      },
+      {
+        "id": "b",
+        "label": "成本",
+        "group": "方案 A",
+        "value": -26
+      },
+      {
+        "id": "c",
+        "label": "交付",
+        "group": "方案 A",
+        "value": 14
+      },
+      {
+        "id": "d",
+        "label": "性能",
+        "group": "方案 B",
+        "value": 22
+      },
+      {
+        "id": "e",
+        "label": "成本",
+        "group": "方案 B",
+        "value": -34
+      },
+      {
+        "id": "f",
+        "label": "交付",
+        "group": "方案 B",
+        "value": 9
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-tornado.png",
+      "format": "png",
+      "bytes": 27747
+    }
+  ]
+}
+--- stderr ---
+

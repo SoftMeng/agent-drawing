@@ -1,0 +1,70 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/strip-plot.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-stripplot.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "StripPlot",
+  "title": "各渠道延迟分布",
+  "data": {
+    "title": "各渠道延迟分布",
+    "items": [
+      {
+        "id": "a1",
+        "label": "40",
+        "group": "直连",
+        "value": 42
+      },
+      {
+        "id": "a2",
+        "label": "55",
+        "group": "直连",
+        "value": 55
+      },
+      {
+        "id": "a3",
+        "label": "48",
+        "group": "直连",
+        "value": 48
+      },
+      {
+        "id": "a4",
+        "label": "61",
+        "group": "直连",
+        "value": 61
+      },
+      {
+        "id": "b1",
+        "label": "90",
+        "group": "代理",
+        "value": 90
+      },
+      {
+        "id": "b2",
+        "label": "104",
+        "group": "代理",
+        "value": 104
+      },
+      {
+        "id": "b3",
+        "label": "88",
+        "group": "代理",
+        "value": 88
+      },
+      {
+        "id": "b4",
+        "label": "120",
+        "group": "代理",
+        "value": 120
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-stripplot.png",
+      "format": "png",
+      "bytes": 21528
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "type": "Table",
+  "title": "自研与采购方案逐项对比",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "自研与采购方案逐项对比",
+    "items": [],
+    "tableData": {
+      "headers": [
+        "对比维度",
+        "自研方案",
+        "采购方案"
+      ],
+      "rows": [
+        [
+          "性能",
+          "可深度定制，与现有架构贴合度高",
+          "成熟稳定，标准场景表现均衡"
+        ],
+        [
+          "成本",
+          "前期人力投入高，长期边际成本低",
+          "采购与订阅费用持续支出"
+        ],
+        [
+          "落地周期",
+          "周期长，需经历设计、开发、测试",
+          "周期短，部署配置即可上线"
+        ],
+        [
+          "维护难度",
+          "需自有团队承担升级与排障",
+          "厂商负责维护，升级随版本推进"
+        ]
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/AI抽取/ai-table.png",
+      "format": "png",
+      "bytes": 43028
+    }
+  ]
+}

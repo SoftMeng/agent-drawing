@@ -1,0 +1,84 @@
+$ node render 用蜂巢图展示技术栈的分类构成，每类下面放若干个技术条目。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/AI抽取/ai-honeycomb.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈分类构成",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "技术栈分类构成",
+    "items": [
+      {
+        "id": "c1",
+        "label": "前端框架",
+        "group": "前端"
+      },
+      {
+        "id": "c2",
+        "label": "构建工具",
+        "group": "前端"
+      },
+      {
+        "id": "c3",
+        "label": "UI 组件库",
+        "group": "前端"
+      },
+      {
+        "id": "c4",
+        "label": "后端框架",
+        "group": "后端"
+      },
+      {
+        "id": "c5",
+        "label": "数据库",
+        "group": "后端"
+      },
+      {
+        "id": "c6",
+        "label": "缓存中间件",
+        "group": "后端"
+      },
+      {
+        "id": "c7",
+        "label": "容器与编排",
+        "group": "运维"
+      },
+      {
+        "id": "c8",
+        "label": "持续集成",
+        "group": "运维"
+      },
+      {
+        "id": "c9",
+        "label": "监控告警",
+        "group": "运维"
+      },
+      {
+        "id": "c10",
+        "label": "机器学习",
+        "group": "数据与算法"
+      },
+      {
+        "id": "c11",
+        "label": "大数据计算",
+        "group": "数据与算法"
+      },
+      {
+        "id": "c12",
+        "label": "可视化分析",
+        "group": "数据与算法"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/AI抽取/ai-honeycomb.png",
+      "format": "png",
+      "bytes": 57709
+    }
+  ]
+}
+--- stderr ---
+

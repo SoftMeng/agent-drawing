@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/pie.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-pie.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Pie",
+  "title": "流量来源占比",
+  "data": {
+    "title": "流量来源占比",
+    "items": [
+      {
+        "id": "p1",
+        "label": "自然搜索",
+        "value": 42
+      },
+      {
+        "id": "p2",
+        "label": "付费广告",
+        "value": 26
+      },
+      {
+        "id": "p3",
+        "label": "社交媒体",
+        "value": 18
+      },
+      {
+        "id": "p4",
+        "label": "直接访问",
+        "value": 14
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-pie.png",
+      "format": "png",
+      "bytes": 25659
+    }
+  ]
+}
+--- stderr ---
+

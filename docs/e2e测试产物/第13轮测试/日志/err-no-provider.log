@@ -1,0 +1,9 @@
+$ node render 任意描述 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/边界与错误/err-no-provider.png
+exit: 1
+--- stdout ---
+
+--- stderr ---
+✗ 未找到可用的 AI provider。请设置以下任一环境变量：
+  ANTHROPIC_API_KEY  →  Anthropic Claude
+  GOOGLE_GENERATIVE_AI_API_KEY  →  Google Gemini
+  OPENAI_API_KEY  →  OpenAI 兼容（OpenAI / GLM / DeepSeek / Qwen / Kimi）

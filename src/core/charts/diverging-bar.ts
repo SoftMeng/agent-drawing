@@ -6,6 +6,7 @@ import { formatTick, niceScale } from './axis-kit.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { rowSlots } from './plot-kit.js';
 
 /**
  * 发散条形图：以中立档为轴心，负面档向左、正面档向右。
@@ -60,9 +61,7 @@ function render(ctx: ChartContext): string {
   // 比例尺按取整后的上界算，刻度才不会溢出绘图区
   const unit = plotWidth / 2 / scale.max;
   // 行高封顶并整体居中：条形图不该摊满整幅画布
-  const rowHeight = Math.min(78, ctx.area.height / categories.length);
-  const rowsHeight = rowHeight * categories.length;
-  const listTop = ctx.area.y + (ctx.area.height - rowsHeight) / 2;
+  const { top: listTop, height: rowsHeight, slot: rowHeight } = rowSlots(ctx.area, categories.length, 78);
   const barHeight = Math.max(14, Math.min(34, rowHeight * 0.46));
 
   const parts: string[] = [

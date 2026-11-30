@@ -1,0 +1,56 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/dendrogram.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-dendrogram.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Dendrogram",
+  "title": "客户分群谱系",
+  "data": {
+    "title": "客户分群谱系",
+    "items": [
+      {
+        "id": "all",
+        "label": "全部客户"
+      },
+      {
+        "id": "b2b",
+        "label": "企业客户",
+        "parentId": "all"
+      },
+      {
+        "id": "b2c",
+        "label": "个人客户",
+        "parentId": "all"
+      },
+      {
+        "id": "large",
+        "label": "大型企业",
+        "parentId": "b2b"
+      },
+      {
+        "id": "small",
+        "label": "中小企业",
+        "parentId": "b2b"
+      },
+      {
+        "id": "vip",
+        "label": "高净值",
+        "parentId": "b2c"
+      },
+      {
+        "id": "normal",
+        "label": "普通",
+        "parentId": "b2c"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-dendrogram.png",
+      "format": "png",
+      "bytes": 17332
+    }
+  ]
+}
+--- stderr ---
+

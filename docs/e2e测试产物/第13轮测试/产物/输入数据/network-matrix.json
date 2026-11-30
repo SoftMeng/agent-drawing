@@ -1,0 +1,49 @@
+{
+  "type": "NetworkMatrix",
+  "data": {
+    "title": "模块耦合度",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "core",
+          "label": "核心"
+        },
+        {
+          "id": "api",
+          "label": "接口"
+        },
+        {
+          "id": "web",
+          "label": "前端"
+        },
+        {
+          "id": "app",
+          "label": "客户端"
+        }
+      ],
+      "edges": [
+        {
+          "from": "core",
+          "to": "api",
+          "value": 9
+        },
+        {
+          "from": "api",
+          "to": "web",
+          "value": 6
+        },
+        {
+          "from": "api",
+          "to": "app",
+          "value": 5
+        },
+        {
+          "from": "web",
+          "to": "app",
+          "value": 2
+        }
+      ]
+    }
+  }
+}

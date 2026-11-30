@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/slope-chart.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-slopechart.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "SlopeChart",
+  "title": "渠道排名变化",
+  "data": {
+    "title": "渠道排名变化",
+    "items": [
+      {
+        "id": "s1",
+        "label": "上半年",
+        "group": "搜索",
+        "value": 62
+      },
+      {
+        "id": "s2",
+        "label": "下半年",
+        "group": "搜索",
+        "value": 48
+      },
+      {
+        "id": "s3",
+        "label": "上半年",
+        "group": "信息流",
+        "value": 41
+      },
+      {
+        "id": "s4",
+        "label": "下半年",
+        "group": "信息流",
+        "value": 67
+      },
+      {
+        "id": "s5",
+        "label": "上半年",
+        "group": "社群",
+        "value": 28
+      },
+      {
+        "id": "s6",
+        "label": "下半年",
+        "group": "社群",
+        "value": 31
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-slopechart.png",
+      "format": "png",
+      "bytes": 21822
+    }
+  ]
+}
+--- stderr ---
+

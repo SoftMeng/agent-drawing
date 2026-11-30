@@ -1,0 +1,62 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/honeycomb.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-honeycomb.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈构成",
+  "data": {
+    "title": "技术栈构成",
+    "items": [
+      {
+        "id": "a",
+        "label": "TypeScript",
+        "group": "前端"
+      },
+      {
+        "id": "b",
+        "label": "React",
+        "group": "前端"
+      },
+      {
+        "id": "c",
+        "label": "Node.js",
+        "group": "服务端"
+      },
+      {
+        "id": "d",
+        "label": "PostgreSQL",
+        "group": "存储"
+      },
+      {
+        "id": "e",
+        "label": "Redis",
+        "group": "存储"
+      },
+      {
+        "id": "f",
+        "label": "Docker",
+        "group": "运维"
+      },
+      {
+        "id": "g",
+        "label": "Kubernetes",
+        "group": "运维"
+      },
+      {
+        "id": "h",
+        "label": "CI 流水线",
+        "group": "运维"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-honeycomb.png",
+      "format": "png",
+      "bytes": 48575
+    }
+  ]
+}
+--- stderr ---
+

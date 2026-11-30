@@ -1,0 +1,37 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/venn.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-venn.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Venn",
+  "title": "目标客群交集",
+  "data": {
+    "title": "目标客群交集",
+    "items": [
+      {
+        "id": "a1",
+        "label": "中大型企业",
+        "group": "高客单,高频使用"
+      },
+      {
+        "id": "a2",
+        "label": "初创团队",
+        "group": "高客单"
+      },
+      {
+        "id": "b2",
+        "label": "开发者",
+        "group": "高频使用"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-venn.png",
+      "format": "png",
+      "bytes": 37324
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,32 @@
+{
+  "type": "Benchmark",
+  "data": {
+    "title": "门店业绩对标",
+    "items": [
+      {
+        "id": "a",
+        "label": "望京店",
+        "group": "华东",
+        "value": 182
+      },
+      {
+        "id": "b",
+        "label": "陆家嘴店",
+        "group": "华东",
+        "value": 146
+      },
+      {
+        "id": "c",
+        "label": "南山店",
+        "group": "华南",
+        "value": 205
+      },
+      {
+        "id": "d",
+        "label": "天河店",
+        "group": "华南",
+        "value": 128
+      }
+    ]
+  }
+}

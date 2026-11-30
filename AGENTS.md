@@ -38,7 +38,7 @@
 - 入口层 `cli/` `mcp/`：只做参数解析、编排、输出格式化
 - 编排层 `core/draw.ts`：端到端流程（抽取 → 合并布局意图 → 渲染 → 落盘）
 - 布局层 `core/layout/`：布局词表（`vocabulary.ts`）与意图解析（`resolve.ts` `distribute.ts` `graph.ts` `ring.ts`）
-- 组合层 `core/charts/`：图表类型 = 布局解析 + 原语组合，自描述元数据
+- 组合层 `core/charts/`：图表类型 = 布局解析 + 原语组合，自描述元数据；共享件 axis-kit / plot-kit / ring-kit / tree-kit / board-kit / legend-kit / card-fit
 - 原语层 `core/primitives/`：框 / 线 / 点 / 带 / 标题 / 文档，最小设计粒度
 - 支撑层 `core/design/`（设计度量）`core/text/`（文字原子）`core/shape/`（纯几何路径）`core/theme/`（主题）`core/ai/` `core/export/` `core/util/`
 

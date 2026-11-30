@@ -1,0 +1,18 @@
+{
+  "type": "QuoteCard",
+  "data": {
+    "title": "产品信条",
+    "items": [
+      {
+        "id": "a",
+        "label": "把复杂留给自己，把简单交给用户。",
+        "description": "产品原则"
+      },
+      {
+        "id": "b",
+        "label": "每一次点击都该有回应，每一个等待都该有交代。",
+        "description": "交互原则"
+      }
+    ]
+  }
+}

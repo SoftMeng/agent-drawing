@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/bubble-scatter.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-bubblescatter.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BubbleScatter",
+  "title": "市场规模与增速",
+  "data": {
+    "title": "市场规模与增速",
+    "items": [
+      {
+        "id": "a",
+        "label": "云服务",
+        "value": 62,
+        "secondary": 90
+      },
+      {
+        "id": "b",
+        "label": "数据库",
+        "value": 48,
+        "secondary": 55
+      },
+      {
+        "id": "c",
+        "label": "安全",
+        "value": 30,
+        "secondary": 78
+      },
+      {
+        "id": "d",
+        "label": "监控",
+        "value": 22,
+        "secondary": 26
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-bubblescatter.png",
+      "format": "png",
+      "bytes": 29523
+    }
+  ]
+}
+--- stderr ---
+

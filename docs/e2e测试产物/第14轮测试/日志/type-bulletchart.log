@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/bullet-chart.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-bulletchart.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BulletChart",
+  "title": "季度目标达成",
+  "data": {
+    "title": "季度目标达成",
+    "items": [
+      {
+        "id": "a",
+        "label": "新增用户",
+        "value": 820,
+        "secondary": 900
+      },
+      {
+        "id": "b",
+        "label": "付费转化",
+        "value": 64,
+        "secondary": 80
+      },
+      {
+        "id": "c",
+        "label": "响应时长",
+        "value": 240,
+        "secondary": 300
+      },
+      {
+        "id": "d",
+        "label": "客诉工单",
+        "value": 18,
+        "secondary": 20
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-bulletchart.png",
+      "format": "png",
+      "bytes": 21710
+    }
+  ]
+}
+--- stderr ---
+

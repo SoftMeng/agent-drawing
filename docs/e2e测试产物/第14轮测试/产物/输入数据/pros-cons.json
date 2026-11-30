@@ -1,0 +1,28 @@
+{
+  "type": "ProsCons",
+  "data": {
+    "title": "两种方案对比",
+    "items": [
+      {
+        "id": "a",
+        "label": "上线速度快",
+        "group": "优点"
+      },
+      {
+        "id": "b",
+        "label": "成本更低",
+        "group": "优点"
+      },
+      {
+        "id": "c",
+        "label": "维护成本高",
+        "group": "缺点"
+      },
+      {
+        "id": "d",
+        "label": "生态不完整",
+        "group": "缺点"
+      }
+    ]
+  }
+}

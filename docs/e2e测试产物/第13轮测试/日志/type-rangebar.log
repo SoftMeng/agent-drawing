@@ -1,0 +1,40 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/range-bar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-rangebar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "RangeBar",
+  "title": "各环节响应耗时区间",
+  "data": {
+    "title": "各环节响应耗时区间",
+    "items": [
+      {
+        "id": "a",
+        "label": "网关",
+        "value": 20,
+        "secondary": 60
+      },
+      {
+        "id": "b",
+        "label": "应用",
+        "value": 45,
+        "secondary": 130
+      },
+      {
+        "id": "c",
+        "label": "数据库",
+        "value": 90,
+        "secondary": 180
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-rangebar.png",
+      "format": "png",
+      "bytes": 22472
+    }
+  ]
+}
+--- stderr ---
+

@@ -5,6 +5,7 @@ import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { labelGutter, rowSlots } from './plot-kit.js';
 
 /** 进度清单：每行一条进度条，看完成度排名。 */
 function render(ctx: ChartContext): string {
@@ -13,12 +14,11 @@ function render(ctx: ChartContext): string {
   if (items.length === 0) return '';
 
   const { theme, font } = options;
-  const rowHeight = Math.min(64, ctx.area.height / items.length);
-  const listTop = ctx.area.y + (ctx.area.height - rowHeight * items.length) / 2;
-  const labelWidth = Math.min(
-    220,
-    Math.max(...items.map((item) => ctx.metrics.width(item.label, FONT.archItem))) + 16,
-  );
+  const { top: listTop, slot: rowHeight } = rowSlots(ctx.area, items.length, 64);
+  const labelWidth = labelGutter(items.map((item) => item.label), ctx.metrics, {
+    fontSize: FONT.archItem,
+    cap: 220,
+  });
   const barArea = ctx.area.width - labelWidth - 72;
 
   const parts: string[] = [ctx.title()];

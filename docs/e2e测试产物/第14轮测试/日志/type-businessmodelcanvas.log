@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/输入数据/business-model-canvas.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-businessmodelcanvas.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BusinessModelCanvas",
+  "title": "商业模式画布",
+  "data": {
+    "title": "商业模式画布",
+    "items": [
+      {
+        "id": "a",
+        "label": "中小团队",
+        "group": "客户细分"
+      },
+      {
+        "id": "b",
+        "label": "协作平台",
+        "group": "核心资源"
+      },
+      {
+        "id": "c",
+        "label": "按席位订阅",
+        "group": "收入来源"
+      },
+      {
+        "id": "d",
+        "label": "渠道合作",
+        "group": "渠道通路"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第14轮测试/产物/图表类型/type-businessmodelcanvas.png",
+      "format": "png",
+      "bytes": 42263
+    }
+  ]
+}
+--- stderr ---
+
