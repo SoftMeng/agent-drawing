@@ -5,7 +5,6 @@ import { renderCard } from '../primitives/card.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { renderTitle } from '../primitives/title.js';
-import { tint } from '../util/color.js';
 import { FONT, RADIUS, clamp } from '../design/tokens.js';
 import { DIAGRAM, PANEL_ACCENTS, ICON_ACCENTS, CARD_PADDING, ICON_SIZE, ICON_GAP } from '../theme/diagram.js';
 import { iconFragment } from '../theme/icon-fragment.js';
@@ -19,6 +18,19 @@ const CARD_MIN_H = 34;
 const CARD_MIN_H_DESC = 44;
 /** 卡片最小宽度：只保证卡片还是一张卡片，文字放不放得下由字号阶负责。 */
 const CARD_MIN_W = 64;
+
+/** 标题层级：分区与通栏层同级，分组低一档。 */
+type TitleKind = 'layer' | 'group';
+
+function titleKind(groupId: string, zoneIds: Set<string>, bandIds: Set<string>): TitleKind {
+  return zoneIds.has(groupId) || bandIds.has(groupId) ? 'layer' : 'group';
+}
+
+/** 标题字号：随标题带缩放，封顶按层级给 —— 层级差要看得见。 */
+function titleSize(headerHeight: number | undefined, kind: TitleKind): number {
+  const band = headerHeight ?? FONT.archGroupTitle * 1.6;
+  return Math.round(clamp(band * 0.62, 10, kind === 'layer' ? FONT.archZone : FONT.archGroupTitle));
+}
 
 function cardSpec(item: ArchItem) {
   return {
@@ -77,9 +89,11 @@ function render(ctx: ChartContext): string {
   const labels: string[] = [];
 
   for (const group of layout.groups) {
-    const isZone = zoneIds.has(group.id);
-    const isBand = bandIds.has(group.id);
-    const accent = isZone ? accentOf(group.id) : isBand ? bandAccent : accentOf(group.parentId ?? '');
+    const kind = titleKind(group.id, zoneIds, bandIds);
+    const isLayer = kind === 'layer';
+    const accent = bandIds.has(group.id)
+      ? bandAccent
+      : accentOf(zoneIds.has(group.id) ? group.id : (group.parentId ?? ''));
 
     frames.push(
       renderPanel({
@@ -87,9 +101,9 @@ function render(ctx: ChartContext): string {
         y: group.box.y,
         width: group.box.width,
         height: group.box.height,
-        radius: isZone ? RADIUS.panel : RADIUS.node,
-        fill: isZone ? tint(accent, 0.94) : DIAGRAM.groupFill,
-        stroke: isZone ? DIAGRAM.panelStroke : DIAGRAM.groupStroke,
+        radius: isLayer ? RADIUS.panel : RADIUS.node,
+        fill: zoneIds.has(group.id) ? DIAGRAM.panelFill : DIAGRAM.groupFill,
+        stroke: zoneIds.has(group.id) ? DIAGRAM.panelStroke : DIAGRAM.groupStroke,
         strokeWidth: 1,
         handDrawn: isHandDrawn,
         seed: seed + group.id.length,
@@ -97,11 +111,7 @@ function render(ctx: ChartContext): string {
     );
 
     if (!group.label || !group.labelPoint) continue;
-    // 标题字号随标题带缩放：标题带窄时必须降字号，否则会溢出撞到上一组
-    const band = group.headerHeight ?? FONT.archGroup * 1.4;
-    const size = Math.round(
-      clamp(band * 0.62, 10, isZone ? FONT.archZone : FONT.archGroup),
-    );
+    const size = titleSize(group.headerHeight, kind);
     labels.push(
       renderTextBlock({
         lines: [group.label],
@@ -110,26 +120,24 @@ function render(ctx: ChartContext): string {
         fontSize: size,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: isZone ? DIAGRAM.zoneInk : DIAGRAM.groupInk,
-        anchor: isZone ? 'middle' : 'start',
-        weight: 700,
+        fill: isLayer ? accent : DIAGRAM.groupInk,
+        anchor: isLayer ? 'middle' : 'start',
+        weight: isLayer ? 700 : 600,
       }),
     );
   }
 
-  // 边标签要避开卡片与各级标题，否则密集分区里会糊成一团；标题不容侵占
+  // 边标签要避开卡片与各级标题带，否则密集分区里会糊成一团；标题不容侵占
   const cardBoxes = layout.nodes.map((node) => node.box);
   const titleBoxes: { x: number; y: number; width: number; height: number }[] = [];
   for (const group of layout.groups) {
     if (!group.label || !group.labelPoint) continue;
-    const size = zoneIds.has(group.id) ? FONT.archZone : FONT.archGroup;
-    const width = ctx.metrics.width(group.label, size);
-    const centered = zoneIds.has(group.id);
+    // 占位取整条标题带：标签落在标题旁边会被读成标题的一部分
     titleBoxes.push({
-      x: centered ? group.labelPoint.x - width / 2 : group.labelPoint.x - 4,
-      y: group.labelPoint.y - size,
-      width: width + 8,
-      height: size * 1.6,
+      x: group.box.x,
+      y: group.box.y,
+      width: group.box.width,
+      height: group.headerHeight ?? FONT.archGroupTitle * 1.6,
     });
   }
 
@@ -198,6 +206,7 @@ function render(ctx: ChartContext): string {
         fill: DIAGRAM.cardFill,
         stroke: DIAGRAM.cardStroke,
         ink: DIAGRAM.cardInk,
+        descInk: DIAGRAM.cardDescInk,
         padding: CARD_PADDING,
         icon: entry.fragment ? { fragment: entry.fragment, color: iconColor, size: ICON_SIZE } : undefined,
         iconGap: ICON_GAP,

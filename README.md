@@ -15,9 +15,9 @@
 
 <br/>
 
-<img src="docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-architecture.png" alt="AI Agent 系统架构" width="88%" />
+<img src="docs/assets/hero-architecture.png" alt="现代 Web 应用分层架构" width="88%" />
 
-<sub>↑ AI Agent 系统架构 —— 由一句话描述直接生成</sub>
+<sub>↑ 现代 Web 应用分层架构 —— 由一句话描述直接生成</sub>
 
 </div>
 
@@ -90,9 +90,9 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 
 | | |
 | --- | --- |
-| ![](docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-roadmap.png)<br>*产品路线图 · Timeline* | ![](docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-table.png)<br>*方案对比 · Table* |
-| ![](docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-cycle.png)<br>*工作循环 · Cycle* | ![](docs/e2e测试产物/第16轮测试/产物/图表类型/type-mindmap.png)<br>*新品上市思路 · MindMap* |
-| ![](docs/e2e测试产物/第16轮测试/产物/图表类型/type-sankey.png)<br>*用户流量去向 · Sankey* | ![](docs/e2e测试产物/第16轮测试/产物/图表类型/type-radar.png)<br>*平台能力画像 · Radar* |
+| ![](docs/assets/gallery-architecture.png)<br>*分层架构 · Architecture* | ![](docs/assets/gallery-roadmap.png)<br>*产品路线图 · Roadmap* |
+| ![](docs/assets/gallery-table.png)<br>*方案对比 · Table* | ![](docs/assets/gallery-cycle.png)<br>*工作循环 · Cycle* |
+| ![](docs/assets/gallery-mindmap.png)<br>*新品上市思路 · MindMap* | ![](docs/assets/gallery-sankey.png)<br>*用户流量去向 · Sankey* |
 
 ---
 

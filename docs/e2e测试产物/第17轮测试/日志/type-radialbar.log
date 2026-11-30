@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/radial-bar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-radialbar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "RadialBar",
+  "title": "五维能力评估",
+  "data": {
+    "title": "五维能力评估",
+    "items": [
+      {
+        "id": "a",
+        "label": "性能",
+        "value": 82
+      },
+      {
+        "id": "b",
+        "label": "易用",
+        "value": 64
+      },
+      {
+        "id": "c",
+        "label": "扩展",
+        "value": 91
+      },
+      {
+        "id": "d",
+        "label": "稳定",
+        "value": 73
+      },
+      {
+        "id": "e",
+        "label": "成本",
+        "value": 58
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-radialbar.png",
+      "format": "png",
+      "bytes": 31195
+    }
+  ]
+}
+--- stderr ---
+

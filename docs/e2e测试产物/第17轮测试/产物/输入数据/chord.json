@@ -1,0 +1,59 @@
+{
+  "type": "Chord",
+  "data": {
+    "title": "用户迁移矩阵",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "a",
+          "label": "免费"
+        },
+        {
+          "id": "b",
+          "label": "基础版"
+        },
+        {
+          "id": "c",
+          "label": "专业版"
+        },
+        {
+          "id": "d",
+          "label": "企业版"
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b",
+          "value": 30
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "value": 18
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "value": 9
+        },
+        {
+          "from": "a",
+          "to": "c",
+          "value": 6
+        },
+        {
+          "from": "b",
+          "to": "d",
+          "value": 4
+        },
+        {
+          "from": "c",
+          "to": "b",
+          "value": 5
+        }
+      ]
+    }
+  }
+}

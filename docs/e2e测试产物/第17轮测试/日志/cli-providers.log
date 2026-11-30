@@ -1,0 +1,9 @@
+$ node providers
+exit: 0
+--- stdout ---
+AI Provider：
+  ✓ openai-compatible    OpenAI 兼容（OpenAI / GLM / DeepSeek / Qwen / Kimi）
+  ✓ anthropic            Anthropic Claude
+  ✗ google               Google Gemini  缺少 GOOGLE_GENERATIVE_AI_API_KEY
+--- stderr ---
+

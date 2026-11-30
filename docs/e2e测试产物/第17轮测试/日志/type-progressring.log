@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/progress-ring.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-progressring.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "ProgressRing",
+  "title": "交付进度",
+  "data": {
+    "title": "交付进度",
+    "items": [
+      {
+        "id": "a",
+        "label": "需求评审",
+        "value": 100
+      },
+      {
+        "id": "b",
+        "label": "设计交付",
+        "value": 72
+      },
+      {
+        "id": "c",
+        "label": "开发联调",
+        "value": 45
+      },
+      {
+        "id": "d",
+        "label": "验收上线",
+        "value": 20
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-progressring.png",
+      "format": "png",
+      "bytes": 40106
+    }
+  ]
+}
+--- stderr ---
+

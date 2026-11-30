@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/scatter.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-scatter.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Scatter",
+  "title": "投放与转化",
+  "data": {
+    "title": "投放与转化",
+    "items": [
+      {
+        "id": "s1",
+        "label": "A",
+        "value": 12
+      },
+      {
+        "id": "s2",
+        "label": "B",
+        "value": 28
+      },
+      {
+        "id": "s3",
+        "label": "C",
+        "value": 19
+      },
+      {
+        "id": "s4",
+        "label": "D",
+        "value": 41
+      },
+      {
+        "id": "s5",
+        "label": "E",
+        "value": 33
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-scatter.png",
+      "format": "png",
+      "bytes": 13944
+    }
+  ]
+}
+--- stderr ---
+

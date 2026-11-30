@@ -1,0 +1,278 @@
+$ node render 画一张 AI Agent 系统架构图：左边是用户与外部系统，中间是 AI Agent 核心（内含感知与理解、决策与规划、行动执行、记忆系统四个分组），右边是外部工具与服务，底部横跨一整条基础设施层。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-architecture.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Architecture",
+  "title": "AI Agent 系统架构图",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "AI Agent 系统架构图",
+    "items": [],
+    "archData": {
+      "zones": [
+        {
+          "id": "zone-user",
+          "label": "用户与外部系统",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "grp-user",
+              "label": "交互入口",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "u-human",
+                  "label": "终端用户",
+                  "description": "对话与任务下发",
+                  "icon": "user"
+                },
+                {
+                  "id": "u-api",
+                  "label": "业务系统",
+                  "description": "系统间调用",
+                  "icon": "bot"
+                }
+              ]
+            },
+            {
+              "id": "grp-ext",
+              "label": "外部系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "u-data",
+                  "label": "数据仓库",
+                  "description": "企业内数据源",
+                  "icon": "database"
+                },
+                {
+                  "id": "u-id",
+                  "label": "身份系统",
+                  "description": "身份与组织信息",
+                  "icon": "users"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zone-agent",
+          "label": "AI Agent 核心",
+          "columns": 2,
+          "groups": [
+            {
+              "id": "grp-perceive",
+              "label": "感知与理解",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "ag-input",
+                  "label": "输入感知",
+                  "description": "多模态输入接入",
+                  "icon": "scan-search"
+                },
+                {
+                  "id": "ag-nlu",
+                  "label": "语义理解",
+                  "description": "意图与实体抽取",
+                  "icon": "brain"
+                }
+              ]
+            },
+            {
+              "id": "grp-plan",
+              "label": "决策与规划",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "ag-plan",
+                  "label": "决策规划",
+                  "description": "任务拆解与路由",
+                  "icon": "git-branch"
+                },
+                {
+                  "id": "ag-collaborate",
+                  "label": "协同编排",
+                  "description": "多智能体协作",
+                  "icon": "network"
+                }
+              ]
+            },
+            {
+              "id": "grp-act",
+              "label": "行动执行",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "ag-tool",
+                  "label": "工具调用",
+                  "description": "工具选择与调用",
+                  "icon": "wrench"
+                },
+                {
+                  "id": "ag-exec",
+                  "label": "执行反馈",
+                  "description": "执行校验与重试",
+                  "icon": "check-circle"
+                }
+              ]
+            },
+            {
+              "id": "grp-memory",
+              "label": "记忆系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "ag-short",
+                  "label": "短期记忆",
+                  "description": "上下文与状态管理",
+                  "icon": "hard-drive"
+                },
+                {
+                  "id": "ag-long",
+                  "label": "长期记忆",
+                  "description": "知识沉淀与检索",
+                  "icon": "library"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zone-tools",
+          "label": "外部工具与服务",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "grp-tools",
+              "label": "工具集",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "t-search",
+                  "label": "搜索引擎",
+                  "description": "搜索与检索增强",
+                  "icon": "search"
+                },
+                {
+                  "id": "t-code",
+                  "label": "代码解释器",
+                  "description": "代码与脚本执行",
+                  "icon": "code"
+                },
+                {
+                  "id": "t-web",
+                  "label": "浏览器工具",
+                  "description": "浏览器自动化操作",
+                  "icon": "globe"
+                }
+              ]
+            },
+            {
+              "id": "grp-services",
+              "label": "服务接入",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "t-api",
+                  "label": "内部 API",
+                  "description": "内部 REST 服务",
+                  "icon": "server"
+                },
+                {
+                  "id": "t-third",
+                  "label": "第三方服务",
+                  "description": "第三方能力接入",
+                  "icon": "plug"
+                },
+                {
+                  "id": "t-llm",
+                  "label": "模型服务",
+                  "description": "模型推理服务",
+                  "icon": "cpu"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "id": "band-infra",
+          "label": "基础设施层",
+          "items": [
+            {
+              "id": "infra-container",
+              "label": "容器编排",
+              "description": "容器与编排",
+              "icon": "box"
+            },
+            {
+              "id": "infra-cloud",
+              "label": "云计算资源",
+              "description": "云端算力",
+              "icon": "cloud"
+            },
+            {
+              "id": "infra-storage",
+              "label": "数据存储",
+              "description": "向量与关系型存储",
+              "icon": "database"
+            },
+            {
+              "id": "infra-model",
+              "label": "大模型服务",
+              "description": "模型服务与网关",
+              "icon": "brain"
+            },
+            {
+              "id": "infra-obs",
+              "label": "监控与日志",
+              "description": "可观测与追踪",
+              "icon": "activity"
+            },
+            {
+              "id": "infra-sec",
+              "label": "安全与权限",
+              "description": "密钥与访问控制",
+              "icon": "shield-check"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "zone-agent",
+          "to": "band-infra",
+          "label": "模型调用"
+        },
+        {
+          "from": "zone-agent",
+          "to": "band-infra",
+          "label": "读写记忆"
+        },
+        {
+          "from": "zone-user",
+          "to": "band-infra",
+          "label": "接入鉴权"
+        },
+        {
+          "from": "zone-tools",
+          "to": "band-infra",
+          "label": "接口调用"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-architecture.png",
+      "format": "png",
+      "bytes": 95266
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,28 @@
+{
+  "type": "Rose",
+  "data": {
+    "title": "各业务线规模",
+    "items": [
+      {
+        "id": "r1",
+        "label": "云服务",
+        "value": 96
+      },
+      {
+        "id": "r2",
+        "label": "数据服务",
+        "value": 54
+      },
+      {
+        "id": "r3",
+        "label": "安全服务",
+        "value": 32
+      },
+      {
+        "id": "r4",
+        "label": "咨询",
+        "value": 14
+      }
+    ]
+  }
+}

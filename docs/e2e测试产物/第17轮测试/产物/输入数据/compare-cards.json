@@ -1,0 +1,32 @@
+{
+  "type": "CompareCards",
+  "data": {
+    "title": "两种部署方案",
+    "items": [
+      {
+        "id": "a",
+        "label": "上线快",
+        "group": "自研",
+        "description": "两周可见效果"
+      },
+      {
+        "id": "b",
+        "label": "成本高",
+        "group": "自研",
+        "description": "需长期维护"
+      },
+      {
+        "id": "c",
+        "label": "上线慢",
+        "group": "采购",
+        "description": "流程走完再上线"
+      },
+      {
+        "id": "d",
+        "label": "成本低",
+        "group": "采购",
+        "description": "按量付费"
+      }
+    ]
+  }
+}

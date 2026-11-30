@@ -1,0 +1,16 @@
+$ node themes
+exit: 0
+--- stdout ---
+主题：
+  clean      Clean Business       规范
+  napkin     Trapa Hand Drawn     手绘
+  marker     Brush Marker         手绘
+  editorial  Editorial            规范
+字体：
+  clean      Clean Sans
+  sketch     Hand Drawn
+  marker     Bold Marker
+  serif      Editorial Serif
+配色：5 组（0 - 4）
+--- stderr ---
+

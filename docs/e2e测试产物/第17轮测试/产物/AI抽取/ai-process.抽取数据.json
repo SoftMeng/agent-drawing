@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "type": "Process",
+  "title": "团队交付五步流程",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "团队交付五步流程",
+    "items": [
+      {
+        "id": "i1",
+        "label": "需求澄清",
+        "description": "对齐目标与范围边界"
+      },
+      {
+        "id": "i2",
+        "label": "交互稿设计",
+        "description": "确认流程与界面形态"
+      },
+      {
+        "id": "i3",
+        "label": "开发编码",
+        "description": "实现功能与接口"
+      },
+      {
+        "id": "i4",
+        "label": "测试验收",
+        "description": "验证质量与业务目标"
+      },
+      {
+        "id": "i5",
+        "label": "上线发布",
+        "description": "部署并交付使用"
+      }
+    ],
+    "layout": {
+      "density": "balanced",
+      "direction": "horizontal"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-process.png",
+      "format": "png",
+      "bytes": 41882
+    }
+  ]
+}

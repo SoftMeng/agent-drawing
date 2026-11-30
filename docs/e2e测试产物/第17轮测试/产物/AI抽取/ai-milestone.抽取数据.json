@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "type": "Milestone",
+  "title": "项目交付里程碑",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "项目交付里程碑",
+    "items": [
+      {
+        "id": "m1",
+        "label": "需求冻结",
+        "description": "范围锁定，方案评审通过",
+        "value": 25,
+        "group": "Q1"
+      },
+      {
+        "id": "m2",
+        "label": "灰度上线",
+        "description": "小流量验证核心链路",
+        "value": 50,
+        "group": "Q2"
+      },
+      {
+        "id": "m3",
+        "label": "全量发布",
+        "description": "全量用户可用",
+        "value": 75,
+        "group": "Q3"
+      },
+      {
+        "id": "m4",
+        "label": "能力开放",
+        "description": "对外生态与伙伴接入",
+        "value": 100,
+        "group": "Q4"
+      }
+    ],
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-milestone.png",
+      "format": "png",
+      "bytes": 22932
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "type": "Architecture",
+  "data": {
+    "title": "现代Web应用分层架构",
+    "items": [],
+    "archData": {
+      "zones": [
+        {
+          "id": "z1",
+          "label": "接入层",
+          "groups": [
+            {
+              "id": "g1",
+              "label": "流量入口",
+              "items": [
+                {
+                  "id": "a1",
+                  "label": "API 网关",
+                  "description": "统一路由与协议转换",
+                  "icon": "globe"
+                },
+                {
+                  "id": "a2",
+                  "label": "身份认证",
+                  "description": "OAuth、JWT 与 SSO",
+                  "icon": "shield"
+                },
+                {
+                  "id": "a3",
+                  "label": "限流熔断",
+                  "description": "流量保护与故障隔离",
+                  "icon": "gauge"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z2",
+          "label": "应用层",
+          "groups": [
+            {
+              "id": "g2",
+              "label": "业务处理",
+              "items": [
+                {
+                  "id": "b1",
+                  "label": "业务编排",
+                  "description": "流程编排与事务协调",
+                  "icon": "workflow"
+                },
+                {
+                  "id": "b2",
+                  "label": "任务调度",
+                  "description": "定时与分布式作业",
+                  "icon": "calendar-clock"
+                },
+                {
+                  "id": "b3",
+                  "label": "事件总线",
+                  "description": "异步事件发布订阅",
+                  "icon": "radio"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z3",
+          "label": "存储层",
+          "groups": [
+            {
+              "id": "g3",
+              "label": "数据与状态",
+              "columns": 2,
+              "items": [
+                {
+                  "id": "c1",
+                  "label": "主数据库",
+                  "description": "核心持久化数据",
+                  "icon": "database"
+                },
+                {
+                  "id": "c2",
+                  "label": "缓存",
+                  "description": "Redis 热数据加速",
+                  "icon": "zap"
+                },
+                {
+                  "id": "c3",
+                  "label": "对象存储",
+                  "description": "文件与静态资源",
+                  "icon": "folder"
+                },
+                {
+                  "id": "c4",
+                  "label": "消息队列",
+                  "description": "可靠异步投递",
+                  "icon": "mail"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "id": "bd1",
+          "label": "运维保障",
+          "items": [
+            {
+              "id": "d1",
+              "label": "日志与链路追踪",
+              "description": "可观测性体系",
+              "icon": "activity"
+            },
+            {
+              "id": "d2",
+              "label": "配置与密钥管理",
+              "description": "中心化配置下发",
+              "icon": "settings"
+            },
+            {
+              "id": "d3",
+              "label": "CI/CD 流水线",
+              "description": "自动化构建发布",
+              "icon": "git-branch"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "a1",
+          "to": "b1",
+          "label": "转发请求"
+        },
+        {
+          "from": "a2",
+          "to": "b1",
+          "label": "校验身份"
+        },
+        {
+          "from": "a3",
+          "to": "b1",
+          "label": "异常熔断"
+        },
+        {
+          "from": "b1",
+          "to": "c1",
+          "label": "读写数据"
+        },
+        {
+          "from": "b1",
+          "to": "c2",
+          "label": "热点加速"
+        },
+        {
+          "from": "b1",
+          "to": "c3",
+          "label": "资源上传"
+        },
+        {
+          "from": "b2",
+          "to": "c4",
+          "label": "异步投递"
+        },
+        {
+          "from": "b3",
+          "to": "c4",
+          "label": "事件写入"
+        }
+      ]
+    },
+    "layout": {
+      "density": "balanced",
+      "direction": "horizontal"
+    }
+  }
+}

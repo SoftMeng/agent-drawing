@@ -1,0 +1,32 @@
+{
+  "type": "BubbleScatter",
+  "data": {
+    "title": "市场规模与增速",
+    "items": [
+      {
+        "id": "a",
+        "label": "云服务",
+        "value": 62,
+        "secondary": 90
+      },
+      {
+        "id": "b",
+        "label": "数据库",
+        "value": 48,
+        "secondary": 55
+      },
+      {
+        "id": "c",
+        "label": "安全",
+        "value": 30,
+        "secondary": 78
+      },
+      {
+        "id": "d",
+        "label": "监控",
+        "value": 22,
+        "secondary": 26
+      }
+    ]
+  }
+}

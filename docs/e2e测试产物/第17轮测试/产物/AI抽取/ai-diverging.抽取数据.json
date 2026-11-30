@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "type": "DivergingBar",
+  "title": "问卷满意度发散对比",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "问卷满意度发散对比",
+    "items": [
+      {
+        "label": "服务响应速度",
+        "value": 42,
+        "group": "满意",
+        "id": ""
+      },
+      {
+        "label": "服务响应速度",
+        "value": 33,
+        "group": "一般",
+        "id": ""
+      },
+      {
+        "label": "服务响应速度",
+        "value": 25,
+        "group": "不满意",
+        "id": ""
+      },
+      {
+        "label": "产品功能完整性",
+        "value": 55,
+        "group": "满意",
+        "id": ""
+      },
+      {
+        "label": "产品功能完整性",
+        "value": 28,
+        "group": "一般",
+        "id": ""
+      },
+      {
+        "label": "产品功能完整性",
+        "value": 17,
+        "group": "不满意",
+        "id": ""
+      },
+      {
+        "label": "价格合理性",
+        "value": 31,
+        "group": "满意",
+        "id": ""
+      },
+      {
+        "label": "价格合理性",
+        "value": 38,
+        "group": "一般",
+        "id": ""
+      },
+      {
+        "label": "价格合理性",
+        "value": 31,
+        "group": "不满意",
+        "id": ""
+      },
+      {
+        "label": "技术支持专业度",
+        "value": 48,
+        "group": "满意",
+        "id": ""
+      },
+      {
+        "label": "技术支持专业度",
+        "value": 30,
+        "group": "一般",
+        "id": ""
+      },
+      {
+        "label": "技术支持专业度",
+        "value": 22,
+        "group": "不满意",
+        "id": ""
+      },
+      {
+        "label": "界面易用性",
+        "value": 39,
+        "group": "满意",
+        "id": ""
+      },
+      {
+        "label": "界面易用性",
+        "value": 41,
+        "group": "一般",
+        "id": ""
+      },
+      {
+        "label": "界面易用性",
+        "value": 20,
+        "group": "不满意",
+        "id": ""
+      }
+    ],
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-diverging.png",
+      "format": "png",
+      "bytes": 27298
+    }
+  ]
+}

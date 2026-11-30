@@ -32,6 +32,8 @@ export const FONT = {
   archItemMin: 11,
   archGroup: 17,
   archZone: 19,
+  /** 架构图分组标题：比分区标题低一档，层级才分得开 */
+  archGroupTitle: 13,
 } as const;
 
 export const RADIUS = {

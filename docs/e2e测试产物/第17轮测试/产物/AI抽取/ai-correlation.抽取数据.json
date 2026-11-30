@@ -1,0 +1,118 @@
+{
+  "ok": true,
+  "type": "CorrelationMatrix",
+  "title": "四项指标相关系数矩阵",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "四项指标相关系数矩阵",
+    "items": [
+      {
+        "id": "m1",
+        "label": "曝光",
+        "value": 1,
+        "group": "曝光"
+      },
+      {
+        "id": "m2",
+        "label": "曝光",
+        "value": 0.82,
+        "group": "点击"
+      },
+      {
+        "id": "m3",
+        "label": "曝光",
+        "value": 0.61,
+        "group": "转化"
+      },
+      {
+        "id": "m4",
+        "label": "曝光",
+        "value": -0.24,
+        "group": "价格"
+      },
+      {
+        "id": "m5",
+        "label": "点击",
+        "value": 0.82,
+        "group": "曝光"
+      },
+      {
+        "id": "m6",
+        "label": "点击",
+        "value": 1,
+        "group": "点击"
+      },
+      {
+        "id": "m7",
+        "label": "点击",
+        "value": 0.74,
+        "group": "转化"
+      },
+      {
+        "id": "m8",
+        "label": "点击",
+        "value": -0.31,
+        "group": "价格"
+      },
+      {
+        "id": "m9",
+        "label": "转化",
+        "value": 0.61,
+        "group": "曝光"
+      },
+      {
+        "id": "m10",
+        "label": "转化",
+        "value": 0.74,
+        "group": "点击"
+      },
+      {
+        "id": "m11",
+        "label": "转化",
+        "value": 1,
+        "group": "转化"
+      },
+      {
+        "id": "m12",
+        "label": "转化",
+        "value": -0.18,
+        "group": "价格"
+      },
+      {
+        "id": "m13",
+        "label": "价格",
+        "value": -0.24,
+        "group": "曝光"
+      },
+      {
+        "id": "m14",
+        "label": "价格",
+        "value": -0.31,
+        "group": "点击"
+      },
+      {
+        "id": "m15",
+        "label": "价格",
+        "value": -0.18,
+        "group": "转化"
+      },
+      {
+        "id": "m16",
+        "label": "价格",
+        "value": 1,
+        "group": "价格"
+      }
+    ],
+    "layout": {
+      "density": "compact"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-correlation.png",
+      "format": "png",
+      "bytes": 37665
+    }
+  ]
+}

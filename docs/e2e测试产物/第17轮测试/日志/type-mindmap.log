@@ -1,0 +1,66 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/mind-map.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-mindmap.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "MindMap",
+  "title": "新品上市思路",
+  "data": {
+    "title": "新品上市思路",
+    "items": [
+      {
+        "id": "launch",
+        "label": "新品上市"
+      },
+      {
+        "id": "position",
+        "label": "定位",
+        "parentId": "launch"
+      },
+      {
+        "id": "audience",
+        "label": "目标人群",
+        "parentId": "launch"
+      },
+      {
+        "id": "channel",
+        "label": "渠道",
+        "parentId": "launch"
+      },
+      {
+        "id": "price",
+        "label": "定价",
+        "parentId": "launch"
+      },
+      {
+        "id": "young",
+        "label": "年轻用户",
+        "parentId": "audience"
+      },
+      {
+        "id": "pro",
+        "label": "专业用户",
+        "parentId": "audience"
+      },
+      {
+        "id": "online",
+        "label": "线上",
+        "parentId": "channel"
+      },
+      {
+        "id": "offline",
+        "label": "线下",
+        "parentId": "channel"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-mindmap.png",
+      "format": "png",
+      "bytes": 43299
+    }
+  ]
+}
+--- stderr ---
+

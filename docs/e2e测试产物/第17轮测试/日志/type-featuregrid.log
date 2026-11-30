@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/feature-grid.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-featuregrid.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "FeatureGrid",
+  "title": "功能覆盖对照",
+  "data": {
+    "title": "功能覆盖对照",
+    "items": [
+      {
+        "id": "a1",
+        "label": "实时协同",
+        "group": "编辑器"
+      },
+      {
+        "id": "a2",
+        "label": "版本回滚",
+        "group": "编辑器"
+      },
+      {
+        "id": "b1",
+        "label": "实时协同",
+        "group": "协作"
+      },
+      {
+        "id": "b2",
+        "label": "权限管理",
+        "group": "协作"
+      },
+      {
+        "id": "c1",
+        "label": "版本回滚",
+        "group": "运维"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-featuregrid.png",
+      "format": "png",
+      "bytes": 25124
+    }
+  ]
+}
+--- stderr ---
+

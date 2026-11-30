@@ -1,0 +1,6 @@
+$ node --version
+exit: 0
+--- stdout ---
+0.1.0
+--- stderr ---
+

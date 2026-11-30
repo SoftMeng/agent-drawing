@@ -102,18 +102,6 @@ function groupHeightRatio(group: GroupPlan, r: Ratios): number {
   return header + group.rows + (group.rows - 1) * r.itemGapY + r.groupPadY * 2;
 }
 
-/** 分组按列数切成若干行。 */
-export function groupRows(groups: GroupPlan[], columns: number): GroupPlan[][] {
-  const count = Math.max(1, columns);
-  const rows: GroupPlan[][] = [];
-  groups.forEach((group, index) => {
-    const row = Math.floor(index / count);
-    rows[row] = rows[row] ?? [];
-    rows[row]!.push(group);
-  });
-  return rows;
-}
-
 /** 分组按列数切成若干列（纵向堆叠）。 */
 export function groupColumns(groups: GroupPlan[], columns: number): GroupPlan[][] {
   const count = Math.max(1, columns);
@@ -122,17 +110,17 @@ export function groupColumns(groups: GroupPlan[], columns: number): GroupPlan[][
   return cols;
 }
 
-/** 分区宽度：取最宽一行。 */
+/** 分区宽度：按列取最宽的一列。 */
 export function zoneWidthRatio(groups: GroupPlan[], columns: number, r: Ratios): number {
-  const widest = Math.max(
-    0,
-    ...groupRows(groups, columns).map(
-      (row) =>
-        row.reduce((sum, group) => sum + groupWidthRatio(group, r), 0) +
-        Math.max(0, row.length - 1) * r.groupGap,
-    ),
-  );
-  return widest + r.zonePadX * 2;
+  const columnWidths: number[] = [];
+  for (let column = 0; column < columns; column += 1) {
+    const inColumn = groups.filter((_, index) => index % columns === column);
+    columnWidths.push(Math.max(0, ...inColumn.map((group) => groupWidthRatio(group, r))));
+  }
+  const width =
+    columnWidths.reduce((sum, columnWidth) => sum + columnWidth, 0) +
+    Math.max(0, columns - 1) * r.groupGap;
+  return width + r.zonePadX * 2;
 }
 
 /** 分区高度：取最高一列。 */

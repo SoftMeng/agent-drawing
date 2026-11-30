@@ -1,0 +1,124 @@
+$ node render 用蜂巢图展示技术栈的分类构成，每类下面放若干个技术条目。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-honeycomb.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈分类构成",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "技术栈分类构成",
+    "items": [
+      {
+        "id": "h1",
+        "label": "React",
+        "group": "前端"
+      },
+      {
+        "id": "h2",
+        "label": "Vue",
+        "group": "前端"
+      },
+      {
+        "id": "h3",
+        "label": "TypeScript",
+        "group": "前端"
+      },
+      {
+        "id": "h4",
+        "label": "Vite",
+        "group": "前端"
+      },
+      {
+        "id": "h5",
+        "label": "Node.js",
+        "group": "后端"
+      },
+      {
+        "id": "h6",
+        "label": "Go",
+        "group": "后端"
+      },
+      {
+        "id": "h7",
+        "label": "Spring Boot",
+        "group": "后端"
+      },
+      {
+        "id": "h8",
+        "label": "Redis",
+        "group": "后端"
+      },
+      {
+        "id": "h9",
+        "label": "PostgreSQL",
+        "group": "数据库"
+      },
+      {
+        "id": "h10",
+        "label": "MySQL",
+        "group": "数据库"
+      },
+      {
+        "id": "h11",
+        "label": "MongoDB",
+        "group": "数据库"
+      },
+      {
+        "id": "h12",
+        "label": "Elasticsearch",
+        "group": "数据库"
+      },
+      {
+        "id": "h13",
+        "label": "Docker",
+        "group": "基础设施"
+      },
+      {
+        "id": "h14",
+        "label": "Kubernetes",
+        "group": "基础设施"
+      },
+      {
+        "id": "h15",
+        "label": "Terraform",
+        "group": "基础设施"
+      },
+      {
+        "id": "h16",
+        "label": "CI/CD",
+        "group": "基础设施"
+      },
+      {
+        "id": "h17",
+        "label": "Python",
+        "group": "数据与AI"
+      },
+      {
+        "id": "h18",
+        "label": "PyTorch",
+        "group": "数据与AI"
+      },
+      {
+        "id": "h19",
+        "label": "Spark",
+        "group": "数据与AI"
+      },
+      {
+        "id": "h20",
+        "label": "LLM 应用",
+        "group": "数据与AI"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-honeycomb.png",
+      "format": "png",
+      "bytes": 64892
+    }
+  ]
+}
+--- stderr ---
+

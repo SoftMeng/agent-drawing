@@ -1,0 +1,82 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/diverging-bar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-divergingbar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "DivergingBar",
+  "title": "客户满意度分布",
+  "data": {
+    "title": "客户满意度分布",
+    "items": [
+      {
+        "id": "a",
+        "label": "产品易用性",
+        "group": "非常满意",
+        "value": 18
+      },
+      {
+        "id": "b",
+        "label": "产品易用性",
+        "group": "满意",
+        "value": 34
+      },
+      {
+        "id": "c",
+        "label": "产品易用性",
+        "group": "一般",
+        "value": 26
+      },
+      {
+        "id": "d",
+        "label": "产品易用性",
+        "group": "不满意",
+        "value": 14
+      },
+      {
+        "id": "e",
+        "label": "产品易用性",
+        "group": "非常不满意",
+        "value": 8
+      },
+      {
+        "id": "f",
+        "label": "售后响应",
+        "group": "非常满意",
+        "value": 12
+      },
+      {
+        "id": "g",
+        "label": "售后响应",
+        "group": "满意",
+        "value": 28
+      },
+      {
+        "id": "h",
+        "label": "售后响应",
+        "group": "一般",
+        "value": 32
+      },
+      {
+        "id": "i",
+        "label": "售后响应",
+        "group": "不满意",
+        "value": 19
+      },
+      {
+        "id": "j",
+        "label": "售后响应",
+        "group": "非常不满意",
+        "value": 9
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-divergingbar.png",
+      "format": "png",
+      "bytes": 18941
+    }
+  ]
+}
+--- stderr ---
+

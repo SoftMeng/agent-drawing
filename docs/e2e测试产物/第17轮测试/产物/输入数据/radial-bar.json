@@ -1,0 +1,33 @@
+{
+  "type": "RadialBar",
+  "data": {
+    "title": "五维能力评估",
+    "items": [
+      {
+        "id": "a",
+        "label": "性能",
+        "value": 82
+      },
+      {
+        "id": "b",
+        "label": "易用",
+        "value": 64
+      },
+      {
+        "id": "c",
+        "label": "扩展",
+        "value": 91
+      },
+      {
+        "id": "d",
+        "label": "稳定",
+        "value": 73
+      },
+      {
+        "id": "e",
+        "label": "成本",
+        "value": 58
+      }
+    ]
+  }
+}

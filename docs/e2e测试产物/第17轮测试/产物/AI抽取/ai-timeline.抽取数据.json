@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "type": "Timeline",
+  "title": "今年产品推进季度时间线",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "今年产品推进季度时间线",
+    "items": [
+      {
+        "id": "q1",
+        "label": "Q1 基础平台",
+        "description": "搭建底层架构与基础设施"
+      },
+      {
+        "id": "q2",
+        "label": "Q2 核心功能",
+        "description": "上线产品核心功能模块"
+      },
+      {
+        "id": "q3",
+        "label": "Q3 生态接入",
+        "description": "打通伙伴接口与生态合作"
+      },
+      {
+        "id": "q4",
+        "label": "Q4 规模化增长",
+        "description": "用户与营收规模化增长"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-timeline.png",
+      "format": "png",
+      "bytes": 39296
+    }
+  ]
+}

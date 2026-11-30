@@ -1,0 +1,38 @@
+{
+  "type": "Swot",
+  "data": {
+    "title": "产品 SWOT 分析",
+    "items": [
+      {
+        "id": "s1",
+        "label": "上线快",
+        "group": "优势"
+      },
+      {
+        "id": "s2",
+        "label": "体验轻",
+        "group": "优势"
+      },
+      {
+        "id": "w1",
+        "label": "生态少",
+        "group": "劣势"
+      },
+      {
+        "id": "o1",
+        "label": "AI 需求旺",
+        "group": "机会"
+      },
+      {
+        "id": "t1",
+        "label": "大厂入场",
+        "group": "威胁"
+      },
+      {
+        "id": "t2",
+        "label": "获客成本高",
+        "group": "威胁"
+      }
+    ]
+  }
+}

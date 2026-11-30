@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/heatmap.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-heatmap.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Heatmap",
+  "title": "各环节活跃度",
+  "data": {
+    "title": "各环节活跃度",
+    "items": [
+      {
+        "id": "q1",
+        "label": "周一",
+        "group": "上午",
+        "value": 32
+      },
+      {
+        "id": "q2",
+        "label": "周二",
+        "group": "上午",
+        "value": 48
+      },
+      {
+        "id": "q3",
+        "label": "周三",
+        "group": "上午",
+        "value": 56
+      },
+      {
+        "id": "q4",
+        "label": "周一",
+        "group": "下午",
+        "value": 41
+      },
+      {
+        "id": "q5",
+        "label": "周二",
+        "group": "下午",
+        "value": 62
+      },
+      {
+        "id": "q6",
+        "label": "周三",
+        "group": "下午",
+        "value": 74
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-heatmap.png",
+      "format": "png",
+      "bytes": 19437
+    }
+  ]
+}
+--- stderr ---
+

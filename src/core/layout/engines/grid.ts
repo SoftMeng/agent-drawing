@@ -2,7 +2,7 @@ import type { EngineEdge, EngineGroup, EngineLayout, EngineNode, Point, Rect } f
 import { pointAtPath } from '../../util/geometry.js';
 import { routeBetween } from './grid-route.js';
 import type { GridRequest } from './grid-types.js';
-import { groupRows, planLayout, ratios } from './grid-plan.js';
+import { planLayout, ratios } from './grid-plan.js';
 
 /** 矩阵布局：分区（列）× 分组（块）× 条目（卡片），底部可加通栏层。 */
 export function layoutGrid(request: GridRequest): EngineLayout {
@@ -25,28 +25,29 @@ export function layoutGrid(request: GridRequest): EngineLayout {
     const zoneWidth = zone.widthRatio * card.width;
     const zoneHeight = zone.heightRatio * card.height;
     zoneCenters.push(zoneX + zoneWidth / 2);
-    // 分组按网格排布：行内横向排列，列内纵向堆叠
+    // 分组按列对齐：同列的分组共享一条左边界与同一宽度，行与行才整齐
     const gapX = r.groupGap * card.width;
-    const rowOrigins: number[] = [];
-    for (const row of groupRows(zone.groups, zone.columns)) {
-      const rowWidth =
-        row.reduce((sum, group) => sum + group.widthRatio * card.width, 0) +
-        Math.max(0, row.length - 1) * gapX;
-      let cursor = zoneX + (zoneWidth - rowWidth) / 2;
-      for (const group of row) {
-        rowOrigins.push(cursor);
-        cursor += group.widthRatio * card.width + gapX;
-      }
+    const columnWidths: number[] = [];
+    for (let column = 0; column < zone.columns; column += 1) {
+      const inColumn = zone.groups.filter((_, index) => index % zone.columns === column);
+      columnWidths.push(Math.max(0, ...inColumn.map((group) => group.widthRatio * card.width)));
+    }
+    const columnsWidth =
+      columnWidths.reduce((sum, width) => sum + width, 0) + Math.max(0, zone.columns - 1) * gapX;
+    const columnOrigins: number[] = [];
+    let cursor = zoneX + (zoneWidth - columnsWidth) / 2;
+    for (const width of columnWidths) {
+      columnOrigins.push(cursor);
+      cursor += width + gapX;
     }
     const columnTops = new Array(zone.columns).fill((r.zoneHeader + r.zonePadY) * card.height);
     headerBands.push({ x: zoneX, y: 0, width: zoneWidth, height: r.zoneHeader * card.height });
 
     zone.groups.forEach((group, groupIndex) => {
-      const groupWidth = group.widthRatio * card.width;
+      const groupWidth = columnWidths[groupIndex % zone.columns]!;
       const groupHeight = group.heightRatio * card.height;
-      const groupX = rowOrigins[groupIndex]!;
+      const groupX = columnOrigins[groupIndex % zone.columns]!;
       const groupTop = columnTops[groupIndex % zone.columns]!;
-      const originX = groupX + r.groupPadX * card.width;
       const originY =
         groupTop + r.groupPadY * card.height + (group.spec.label ? r.groupHeader * card.height : 0);
       if (group.spec.label) {
@@ -58,17 +59,21 @@ export function layoutGrid(request: GridRequest): EngineLayout {
         });
       }
 
+      // 条目块在面板里居中，不满的尾行在块内居中
+      const gap = r.itemGapX * card.width;
+      const step = card.width + gap;
+      const itemsWidth = group.columns * card.width + Math.max(0, group.columns - 1) * gap;
+      const blockX = groupX + (groupWidth - itemsWidth) / 2;
+
       group.spec.items.forEach((item, index) => {
         const column = index % group.columns;
         const row = Math.floor(index / group.columns);
-        // 不满的尾行在分组内居中，不靠左留空洞
         const inRow = Math.min(group.columns, group.spec.items.length - row * group.columns);
-        const step = card.width * (1 + r.itemGapX);
-        const rowOffset = ((group.columns - inRow) * step) / 2;
+        const rowOffset = (itemsWidth - (inRow * card.width + Math.max(0, inRow - 1) * gap)) / 2;
         nodes.push({
           id: item.id,
           box: {
-            x: originX + rowOffset + column * step,
+            x: blockX + rowOffset + column * step,
             y: originY + row * (card.height + r.itemGapY * card.height),
             width: card.width,
             height: card.height,
@@ -147,6 +152,7 @@ export function layoutGrid(request: GridRequest): EngineLayout {
       id: band.id,
       label: band.label,
       box: { x: 0, y: bandY, width, height: bandHeight },
+      headerHeight: r.bandHeader * card.height,
       labelPoint: { x: width / 2, y: bandY + (r.bandHeader * card.height) / 2 },
       childIds: band.items.map((item) => item.id),
     });
@@ -155,14 +161,14 @@ export function layoutGrid(request: GridRequest): EngineLayout {
   }
 
   const boxes = new Map(nodes.map((node) => [node.id, node.box]));
-  // 标题带也是障碍：走线不得穿过任何标题文字
-  const obstacles: Rect[] = [...boxes.values(), ...headerBands];
+  // 卡片与标题带都是障碍：走线不得穿过任何标题文字
+  const obstacles: Rect[] = [...boxes.values()];
   const edges: EngineEdge[] = [];
   for (const edge of request.edges) {
     const from = boxes.get(edge.from);
     const to = boxes.get(edge.to);
     if (!from || !to) continue;
-    const points = routeBetween(from, to, obstacles);
+    const points = routeBetween(from, to, obstacles, headerBands);
     const result: EngineEdge = { id: edge.id, from: edge.from, to: edge.to, points };
     if (edge.label) {
       result.label = edge.label;

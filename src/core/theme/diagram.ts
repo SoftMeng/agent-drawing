@@ -19,6 +19,8 @@ export const DIAGRAM = {
   cardStroke: '#e3e3e9',
   /** 卡片文字：深灰，不用主题色 */
   cardInk: '#3f3f46',
+  /** 卡片副文：实色浅灰，小字也要读得清 */
+  cardDescInk: '#6b7280',
   /** 分区标题：近黑 */
   zoneInk: '#18181b',
   /** 分组标题：中性灰 */

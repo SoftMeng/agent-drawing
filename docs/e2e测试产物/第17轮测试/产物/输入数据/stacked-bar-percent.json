@@ -1,0 +1,32 @@
+{
+  "type": "StackedBarPercent",
+  "data": {
+    "title": "各渠道结构占比",
+    "items": [
+      {
+        "id": "a1",
+        "label": "直营",
+        "group": "新客",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "直营",
+        "group": "老客",
+        "value": 80
+      },
+      {
+        "id": "b1",
+        "label": "渠道",
+        "group": "新客",
+        "value": 60
+      },
+      {
+        "id": "b2",
+        "label": "渠道",
+        "group": "老客",
+        "value": 140
+      }
+    ]
+  }
+}

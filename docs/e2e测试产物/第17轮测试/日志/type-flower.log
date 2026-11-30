@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/flower.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-flower.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Flower",
+  "title": "增长引擎",
+  "data": {
+    "title": "增长引擎",
+    "items": [
+      {
+        "id": "fl1",
+        "label": "内容",
+        "value": 88
+      },
+      {
+        "id": "fl2",
+        "label": "渠道",
+        "value": 64
+      },
+      {
+        "id": "fl3",
+        "label": "口碑",
+        "value": 42
+      },
+      {
+        "id": "fl4",
+        "label": "合作",
+        "value": 26
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-flower.png",
+      "format": "png",
+      "bytes": 29791
+    }
+  ]
+}
+--- stderr ---
+

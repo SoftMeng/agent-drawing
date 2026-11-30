@@ -1,0 +1,23 @@
+{
+  "type": "Process",
+  "data": {
+    "title": "中英混排 Mixed Script Test",
+    "items": [
+      {
+        "id": "a",
+        "label": "需求澄清",
+        "description": "Requirement clarification"
+      },
+      {
+        "id": "b",
+        "label": "Design",
+        "description": "交互稿与视觉规范"
+      },
+      {
+        "id": "c",
+        "label": "开发编码",
+        "description": "Implementation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/pyramid.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-pyramid.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Pyramid",
+  "title": "用户价值金字塔",
+  "data": {
+    "title": "用户价值金字塔",
+    "items": [
+      {
+        "id": "a",
+        "label": "品牌心智",
+        "description": "成为首选"
+      },
+      {
+        "id": "b",
+        "label": "核心功能",
+        "description": "解决关键问题"
+      },
+      {
+        "id": "c",
+        "label": "易用体验",
+        "description": "低门槛上手"
+      },
+      {
+        "id": "d",
+        "label": "基础能力",
+        "description": "稳定可用"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-pyramid.png",
+      "format": "png",
+      "bytes": 34012
+    }
+  ]
+}
+--- stderr ---
+

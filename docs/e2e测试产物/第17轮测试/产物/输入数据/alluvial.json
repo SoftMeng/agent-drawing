@@ -1,0 +1,56 @@
+{
+  "type": "Alluvial",
+  "data": {
+    "title": "用户分层随时间迁移",
+    "items": [
+      {
+        "id": "a1",
+        "label": "新客",
+        "group": "1月",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "活跃",
+        "group": "1月",
+        "value": 80
+      },
+      {
+        "id": "b1",
+        "label": "新客",
+        "group": "2月",
+        "value": 60
+      },
+      {
+        "id": "b2",
+        "label": "活跃",
+        "group": "2月",
+        "value": 110
+      },
+      {
+        "id": "b3",
+        "label": "流失",
+        "group": "2月",
+        "value": 30
+      },
+      {
+        "id": "c1",
+        "label": "新客",
+        "group": "3月",
+        "value": 40
+      },
+      {
+        "id": "c2",
+        "label": "活跃",
+        "group": "3月",
+        "value": 130
+      },
+      {
+        "id": "c3",
+        "label": "流失",
+        "group": "3月",
+        "value": 30
+      }
+    ]
+  }
+}

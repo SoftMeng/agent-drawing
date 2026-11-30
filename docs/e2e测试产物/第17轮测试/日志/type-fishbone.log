@@ -1,0 +1,51 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/fishbone.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-fishbone.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Fishbone",
+  "title": "交付延迟根因分析",
+  "data": {
+    "title": "交付延迟根因分析",
+    "items": [
+      {
+        "id": "r",
+        "label": "交付延期"
+      },
+      {
+        "id": "a1",
+        "label": "需求不清晰",
+        "group": "流程"
+      },
+      {
+        "id": "a2",
+        "label": "排期冲突",
+        "group": "流程"
+      },
+      {
+        "id": "b1",
+        "label": "第三方延迟",
+        "group": "资源"
+      },
+      {
+        "id": "c1",
+        "label": "技术债累积",
+        "group": "技术"
+      },
+      {
+        "id": "c2",
+        "label": "测试不足",
+        "group": "技术"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-fishbone.png",
+      "format": "png",
+      "bytes": 24964
+    }
+  ]
+}
+--- stderr ---
+

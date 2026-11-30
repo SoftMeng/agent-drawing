@@ -1,0 +1,57 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/goal-board.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-goalboard.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "GoalBoard",
+  "title": "季度目标看板",
+  "data": {
+    "title": "季度目标看板",
+    "items": [
+      {
+        "id": "a",
+        "label": "提升留存",
+        "description": "次月留存达 45%",
+        "group": "增长",
+        "value": 72
+      },
+      {
+        "id": "b",
+        "label": "拉新渠道",
+        "description": "月新增 2 万",
+        "group": "增长",
+        "value": 54
+      },
+      {
+        "id": "c",
+        "label": "接口性能",
+        "description": "P95 降到 200ms",
+        "group": "体验",
+        "value": 88
+      },
+      {
+        "id": "d",
+        "label": "设计系统",
+        "description": "组件覆盖 80%",
+        "group": "体验",
+        "value": 41
+      },
+      {
+        "id": "e",
+        "label": "故障演练",
+        "description": "季度两次",
+        "group": "稳定性",
+        "value": 33
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-goalboard.png",
+      "format": "png",
+      "bytes": 33247
+    }
+  ]
+}
+--- stderr ---
+

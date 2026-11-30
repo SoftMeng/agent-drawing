@@ -1,0 +1,49 @@
+{
+  "type": "NetworkTopology",
+  "data": {
+    "title": "服务链路拓扑",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "gw",
+          "label": "网关"
+        },
+        {
+          "id": "api",
+          "label": "订单服务"
+        },
+        {
+          "id": "db",
+          "label": "主库"
+        },
+        {
+          "id": "cache",
+          "label": "缓存"
+        },
+        {
+          "id": "mq",
+          "label": "消息队列"
+        }
+      ],
+      "edges": [
+        {
+          "from": "gw",
+          "to": "api"
+        },
+        {
+          "from": "api",
+          "to": "db"
+        },
+        {
+          "from": "api",
+          "to": "cache"
+        },
+        {
+          "from": "api",
+          "to": "mq"
+        }
+      ]
+    }
+  }
+}

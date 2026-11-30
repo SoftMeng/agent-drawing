@@ -1,0 +1,33 @@
+{
+  "type": "Wheel",
+  "data": {
+    "title": "核心能力",
+    "items": [
+      {
+        "id": "w1",
+        "label": "接入",
+        "value": 30
+      },
+      {
+        "id": "w2",
+        "label": "推理",
+        "value": 26
+      },
+      {
+        "id": "w3",
+        "label": "工具",
+        "value": 22
+      },
+      {
+        "id": "w4",
+        "label": "记忆",
+        "value": 12
+      },
+      {
+        "id": "w5",
+        "label": "评估",
+        "value": 10
+      }
+    ]
+  }
+}

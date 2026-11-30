@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "type": "Roadmap",
+  "title": "2026 年产品路线图",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "2026 年产品路线图",
+    "items": [
+      {
+        "id": "q1",
+        "label": "Q1 基础平台",
+        "value": 1,
+        "duration": 13,
+        "group": "Q1"
+      },
+      {
+        "id": "q2",
+        "label": "Q2 核心功能",
+        "value": 14,
+        "duration": 13,
+        "group": "Q2"
+      },
+      {
+        "id": "q3",
+        "label": "Q3 生态伙伴",
+        "value": 27,
+        "duration": 13,
+        "group": "Q3"
+      },
+      {
+        "id": "q4",
+        "label": "Q4 规模化增长",
+        "value": 40,
+        "duration": 13,
+        "group": "Q4"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/AI抽取/ai-roadmap.png",
+      "format": "png",
+      "bytes": 29751
+    }
+  ]
+}

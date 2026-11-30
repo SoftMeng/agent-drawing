@@ -1,0 +1,38 @@
+{
+  "type": "Histogram",
+  "data": {
+    "title": "订单金额分布",
+    "items": [
+      {
+        "id": "h1",
+        "label": "订单",
+        "value": 23
+      },
+      {
+        "id": "h2",
+        "label": "订单",
+        "value": 41
+      },
+      {
+        "id": "h3",
+        "label": "订单",
+        "value": 58
+      },
+      {
+        "id": "h4",
+        "label": "订单",
+        "value": 72
+      },
+      {
+        "id": "h5",
+        "label": "订单",
+        "value": 96
+      },
+      {
+        "id": "h6",
+        "label": "订单",
+        "value": 118
+      }
+    ]
+  }
+}

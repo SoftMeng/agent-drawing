@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/输入数据/step-line.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-stepline.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "StepLine",
+  "title": "累计部署次数",
+  "data": {
+    "title": "累计部署次数",
+    "items": [
+      {
+        "id": "st1",
+        "label": "1月",
+        "value": 12
+      },
+      {
+        "id": "st2",
+        "label": "2月",
+        "value": 18
+      },
+      {
+        "id": "st3",
+        "label": "3月",
+        "value": 18
+      },
+      {
+        "id": "st4",
+        "label": "4月",
+        "value": 27
+      },
+      {
+        "id": "st5",
+        "label": "5月",
+        "value": 34
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第17轮测试/产物/图表类型/type-stepline.png",
+      "format": "png",
+      "bytes": 17300
+    }
+  ]
+}
+--- stderr ---
+

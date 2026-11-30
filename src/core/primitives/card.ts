@@ -24,6 +24,8 @@ export interface CardOptions {
   fill: string;
   stroke: string;
   ink: string;
+  /** 副文颜色：缺省沿用主文色 */
+  descInk?: string;
   icon?: CardIcon;
   /** 左侧色条：标出卡片所属分支 */
   accent?: string;
@@ -142,9 +144,9 @@ export function renderCard(options: CardOptions): string {
         fontSize: descSize,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: ink,
+        fill: options.descInk ?? ink,
         anchor: 'start',
-        opacity: 0.72,
+        opacity: options.descInk ? undefined : 0.72,
         lineHeight: 1.25,
       }),
     );

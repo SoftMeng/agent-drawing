@@ -127,5 +127,6 @@ scripts/baseline.ts             像素基线比对
 tests/                          vitest 单测
 docs/constraint/                本约束体系
 docs/规格/                      交付预期规格（程序必须满足的行为）
+docs/assets/                    README 用图（封面与画廊，真实渲染产出）
 docs/e2e测试产物/                E2E 轮次归档
 ```

@@ -11,8 +11,9 @@ const STUB = 12;
  * 卡片之间的走线：全正交。
  * 同行直连；跨行先横向引出，竖段走卡片列间隙，横段走行间空档，再横向入卡。
  * 走廊按「压卡张数主导 + 绕行距离」打分取最优 —— 宁可绕远，不从卡片底下过。
+ * 标题带单独计权：压标题比压卡片严重得多。
  */
-export function routeBetween(from: Rect, to: Rect, obstacles: Rect[]): Point[] {
+export function routeBetween(from: Rect, to: Rect, obstacles: Rect[], titles: Rect[] = []): Point[] {
   const fromRight = to.x + to.width / 2 >= from.x + from.width / 2;
   const exit = {
     x: fromRight ? from.x + from.width : from.x,
@@ -28,7 +29,7 @@ export function routeBetween(from: Rect, to: Rect, obstacles: Rect[]): Point[] {
   const enter = { x: fromRight ? entry.x - STUB : entry.x + STUB, y: entry.y };
 
   const others = obstacles.filter((box) => box !== from && box !== to);
-  const corridor = bestCorridor(leave, enter, others);
+  const corridor = bestCorridor(leave, enter, others, titles);
   const y = corridor ?? (exit.y + entry.y) / 2;
   return [exit, leave, { x: leave.x, y }, { x: enter.x, y }, enter, entry];
 }
@@ -72,10 +73,10 @@ function crossings(points: Point[], obstacles: Rect[]): number {
 
 /**
  * 在卡片行与行之间的空档里挑走廊。
- * 候选是所有空档的中点，得分 = 压卡张数（主导）+ 绕行距离（并列时取近的）。
+ * 候选是所有空档的中点，得分 = 压标题张数（主导）+ 压卡张数 + 绕行距离。
  */
-function bestCorridor(from: Point, to: Point, obstacles: Rect[]): number | undefined {
-  const spans = obstacles
+function bestCorridor(from: Point, to: Point, obstacles: Rect[], titles: Rect[]): number | undefined {
+  const spans = [...obstacles, ...titles]
     .map((box) => ({ top: box.y, bottom: box.y + box.height }))
     .sort((a, b) => a.top - b.top);
   if (spans.length === 0) return undefined;
@@ -93,7 +94,8 @@ function bestCorridor(from: Point, to: Point, obstacles: Rect[]): number | undef
   let bestCost = Number.POSITIVE_INFINITY;
   for (const y of gaps) {
     const path: Point[] = [from, { x: from.x, y }, { x: to.x, y }, to];
-    const cost = crossings(path, obstacles) * 10_000 + Math.abs(y - midY);
+    const cost =
+      crossings(path, titles) * 200_000 + crossings(path, obstacles) * 10_000 + Math.abs(y - midY);
     if (cost < bestCost) {
       best = y;
       bestCost = cost;
