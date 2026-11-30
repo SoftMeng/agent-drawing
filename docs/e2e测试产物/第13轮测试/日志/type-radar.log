@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/radar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-radar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Radar",
+  "title": "平台能力画像",
+  "data": {
+    "title": "平台能力画像",
+    "items": [
+      {
+        "id": "r1",
+        "label": "性能",
+        "value": 82
+      },
+      {
+        "id": "r2",
+        "label": "稳定性",
+        "value": 91
+      },
+      {
+        "id": "r3",
+        "label": "易用性",
+        "value": 74
+      },
+      {
+        "id": "r4",
+        "label": "扩展性",
+        "value": 66
+      },
+      {
+        "id": "r5",
+        "label": "生态",
+        "value": 78
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-radar.png",
+      "format": "png",
+      "bytes": 39528
+    }
+  ]
+}
+--- stderr ---
+

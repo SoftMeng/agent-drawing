@@ -8,7 +8,7 @@ import { FONT } from '../design/tokens.js';
 /** 一周的列数。 */
 const COLS = 7;
 /** 单元格边长上限。 */
-const MAX_CELL = 44;
+const MAX_CELL = 64;
 
 /** 日历热力图：按天排格子，颜色深浅表示强度。 */
 function render(ctx: ChartContext): string {

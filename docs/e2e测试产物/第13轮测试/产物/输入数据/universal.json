@@ -1,0 +1,71 @@
+{
+  "type": "Universal",
+  "data": {
+    "title": "订单处理流程",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "用户下单",
+          "type": "start"
+        },
+        {
+          "id": "n2",
+          "label": "库存校验"
+        },
+        {
+          "id": "n3",
+          "label": "库存充足?",
+          "type": "decision"
+        },
+        {
+          "id": "n4",
+          "label": "扣减库存"
+        },
+        {
+          "id": "n5",
+          "label": "支付网关",
+          "type": "process"
+        },
+        {
+          "id": "n6",
+          "label": "订单完成",
+          "type": "end"
+        },
+        {
+          "id": "n7",
+          "label": "通知补货"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n1",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "to": "n3"
+        },
+        {
+          "from": "n3",
+          "to": "n4",
+          "label": "是"
+        },
+        {
+          "from": "n3",
+          "to": "n7",
+          "label": "否"
+        },
+        {
+          "from": "n4",
+          "to": "n5"
+        },
+        {
+          "from": "n5",
+          "to": "n6"
+        }
+      ]
+    }
+  }
+}

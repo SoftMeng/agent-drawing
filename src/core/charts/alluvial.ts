@@ -2,6 +2,7 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutAlluvial } from '../layout/engines/alluvial.js';
 import { densityFactor } from '../layout/resolve.js';
 import { renderPolygon } from '../primitives/polygon.js';
+import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
@@ -40,10 +41,27 @@ function render(ctx: ChartContext): string {
     parts.push(
       renderPolygon({
         points: edge.points,
-        fill: tint(color, 0.55),
+        fill: tint(color, 0.42),
         stroke: theme.backgroundColor,
-        strokeWidth: 0.8,
-        opacity: 0.75,
+        strokeWidth: 1,
+        opacity: 0.85,
+      }),
+    );
+  }
+
+  // 阶段柱：每个阶段按分类堆叠，读者一眼看到构成
+  for (const node of layout.nodes) {
+    const category = node.id.split('|').pop() ?? '';
+    const color = colorOf.get(category) ?? ctx.color(0);
+    parts.push(
+      renderPanel({
+        x: node.box.x,
+        y: node.box.y,
+        width: node.box.width,
+        height: node.box.height,
+        radius: 3,
+        fill: color,
+        stroke: 'none',
       }),
     );
   }

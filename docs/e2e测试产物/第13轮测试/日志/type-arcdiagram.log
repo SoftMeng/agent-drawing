@@ -1,0 +1,63 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/arc-diagram.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-arcdiagram.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "ArcDiagram",
+  "title": "用户兴趣关联",
+  "data": {
+    "title": "用户兴趣关联",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "a",
+          "label": "户外"
+        },
+        {
+          "id": "b",
+          "label": "摄影"
+        },
+        {
+          "id": "c",
+          "label": "露营"
+        },
+        {
+          "id": "d",
+          "label": "徒步"
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b"
+        },
+        {
+          "from": "a",
+          "to": "c"
+        },
+        {
+          "from": "b",
+          "to": "d"
+        },
+        {
+          "from": "c",
+          "to": "d"
+        },
+        {
+          "from": "d",
+          "to": "a"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-arcdiagram.png",
+      "format": "png",
+      "bytes": 41882
+    }
+  ]
+}
+--- stderr ---
+

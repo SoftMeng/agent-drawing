@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/swimlane.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-swimlane.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Swimlane",
+  "title": "报销审批流程",
+  "data": {
+    "title": "报销审批流程",
+    "items": [
+      {
+        "id": "a",
+        "label": "提交申请",
+        "group": "员工"
+      },
+      {
+        "id": "b",
+        "label": "主管审批",
+        "group": "主管"
+      },
+      {
+        "id": "c",
+        "label": "财务复核",
+        "group": "财务"
+      },
+      {
+        "id": "d",
+        "label": "出纳付款",
+        "group": "财务"
+      },
+      {
+        "id": "e",
+        "label": "归档",
+        "group": "员工"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-swimlane.png",
+      "format": "png",
+      "bytes": 28388
+    }
+  ]
+}
+--- stderr ---
+

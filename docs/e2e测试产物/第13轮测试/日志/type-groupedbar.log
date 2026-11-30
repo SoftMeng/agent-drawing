@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/输入数据/grouped-bar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-groupedbar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "GroupedBar",
+  "title": "各渠道季度营收（万元）",
+  "data": {
+    "title": "各渠道季度营收（万元）",
+    "items": [
+      {
+        "id": "g1",
+        "label": "线上",
+        "group": "Q1",
+        "value": 128
+      },
+      {
+        "id": "g2",
+        "label": "门店",
+        "group": "Q1",
+        "value": 86
+      },
+      {
+        "id": "g3",
+        "label": "线上",
+        "group": "Q2",
+        "value": 152
+      },
+      {
+        "id": "g4",
+        "label": "门店",
+        "group": "Q2",
+        "value": 94
+      },
+      {
+        "id": "g5",
+        "label": "线上",
+        "group": "Q3",
+        "value": 176
+      },
+      {
+        "id": "g6",
+        "label": "门店",
+        "group": "Q3",
+        "value": 103
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第13轮测试/产物/图表类型/type-groupedbar.png",
+      "format": "png",
+      "bytes": 26080
+    }
+  ]
+}
+--- stderr ---
+

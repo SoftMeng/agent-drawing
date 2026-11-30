@@ -41,14 +41,27 @@ function render(ctx: ChartContext): string {
 
   const parts: string[] = [ctx.title()];
 
+  // 每栏按内容定高，两栏等高并整体居中
+  const laneHeight = new Map<string, number>();
+  for (const group of layout.groups) {
+    const nodes = layout.nodes.filter((node) => node.groupId === group.id);
+    const bottom = nodes.reduce(
+      (max, node) => Math.max(max, node.box.y + node.box.height),
+      group.box.y,
+    );
+    laneHeight.set(group.id, bottom - group.box.y + 18);
+  }
+  const contentHeight = Math.max(...laneHeight.values());
+  const offset = Math.max(0, (ctx.area.height - contentHeight) / 2);
+
   layout.groups.forEach((group, index) => {
     const color = ctx.color(index % 6);
     parts.push(
       renderPanel({
         x: group.box.x,
-        y: group.box.y,
+        y: group.box.y + offset,
         width: group.box.width,
-        height: group.box.height,
+        height: laneHeight.get(group.id) ?? group.box.height,
         radius: RADIUS.panel,
         fill: tint(color, 0.95),
         stroke: tint(color, 0.72),
@@ -60,7 +73,7 @@ function render(ctx: ChartContext): string {
       renderTextBlock({
         lines: [group.label ?? ''],
         x: group.labelPoint.x,
-        y: group.labelPoint.y,
+        y: group.labelPoint.y + offset,
         fontSize: FONT.archGroup,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
@@ -81,7 +94,7 @@ function render(ctx: ChartContext): string {
       renderTextBlock({
         lines: [truncateText(item.label, node.box.width - 28, FONT.archItem)],
         x: node.box.x + 18,
-        y: node.box.y + node.box.height / 2 + FONT.archItem * 0.34,
+        y: node.box.y + offset + node.box.height / 2 + FONT.archItem * 0.34,
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
@@ -94,7 +107,7 @@ function render(ctx: ChartContext): string {
       renderTextBlock({
         lines: ['•'],
         x: node.box.x + 6,
-        y: node.box.y + node.box.height / 2 + FONT.archItem * 0.34,
+        y: node.box.y + offset + node.box.height / 2 + FONT.archItem * 0.34,
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,

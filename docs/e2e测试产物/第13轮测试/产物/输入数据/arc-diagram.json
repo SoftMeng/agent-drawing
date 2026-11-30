@@ -1,0 +1,49 @@
+{
+  "type": "ArcDiagram",
+  "data": {
+    "title": "用户兴趣关联",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "a",
+          "label": "户外"
+        },
+        {
+          "id": "b",
+          "label": "摄影"
+        },
+        {
+          "id": "c",
+          "label": "露营"
+        },
+        {
+          "id": "d",
+          "label": "徒步"
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b"
+        },
+        {
+          "from": "a",
+          "to": "c"
+        },
+        {
+          "from": "b",
+          "to": "d"
+        },
+        {
+          "from": "c",
+          "to": "d"
+        },
+        {
+          "from": "d",
+          "to": "a"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Waterfall",
+  "data": {
+    "title": "利润构成（万元）",
+    "items": [
+      {
+        "id": "w1",
+        "label": "营收",
+        "value": 320
+      },
+      {
+        "id": "w2",
+        "label": "成本",
+        "value": -140
+      },
+      {
+        "id": "w3",
+        "label": "费用",
+        "value": -62
+      },
+      {
+        "id": "w4",
+        "label": "其他",
+        "value": 18
+      }
+    ]
+  }
+}

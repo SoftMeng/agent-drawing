@@ -969,17 +969,11 @@ export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
   },
   CalendarHeatmap: {
     title: '团队每日提交',
-    items: [
-      { id: 'a', label: '1', value: 3 },
-      { id: 'b', label: '2', value: 5 },
-      { id: 'c', label: '3', value: 1 },
-      { id: 'd', label: '4', value: 8 },
-      { id: 'e', label: '5', value: 6 },
-      { id: 'f', label: '6', value: 2 },
-      { id: 'g', label: '7', value: 9 },
-      { id: 'h', label: '8', value: 4 },
-      { id: 'i', label: '9', value: 7 },
-    ],
+    items: Array.from({ length: 56 }, (_, i) => ({
+      id: `d${i}`,
+      label: String(i + 1),
+      value: i % 7 >= 5 ? (i % 3) + 1 : ((i * 5) % 9) + 2,
+    })),
   },
   DualAxis: {
     title: '量价走势',

@@ -2,6 +2,7 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { renderDot } from '../primitives/mark.js';
+import { renderTextBlock } from '../text/render.js';
 import {
   formatTick,
   niceScale,
@@ -91,6 +92,23 @@ function render(ctx: ChartContext): string {
       style,
     ),
   );
+
+  // 右轴：累计占比 0-100%，读者才知道那条线是百分比
+  for (const tick of [0, 50, 100]) {
+    parts.push(
+      renderTextBlock({
+        lines: [`${tick}%`],
+        x: plot.x + plot.width + 10,
+        y: plot.y + plot.height * (1 - tick / 100) + FONT.axisLabel * 0.35,
+        fontSize: FONT.axisLabel,
+        fontFamily: font.latin,
+        fontFamilyCjk: font.cjk,
+        fill: theme.dangerColor,
+        anchor: 'start',
+        opacity: 0.7,
+      }),
+    );
+  }
 
   return parts.join('');
 }

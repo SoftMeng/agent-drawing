@@ -32,11 +32,10 @@ function render(ctx: ChartContext): string {
     spacing: densityFactor(hints),
     cardsAlong: 'row',
     laneLabelWidth: 0,
-    maxCardHeight: Math.min(ctx.area.height, 300),
+    maxCardHeight: Math.min(ctx.area.height, 240),
     maxCardWidth: 380,
   });
 
-  const cardTop = ctx.area.y + Math.max(0, (ctx.area.height - 300) / 2);
   const parts: string[] = [ctx.title()];
 
   layout.nodes.forEach((node, index) => {
@@ -49,7 +48,7 @@ function render(ctx: ChartContext): string {
     parts.push(
       renderPanel({
         x: node.box.x,
-        y: cardTop + (node.box.y - ctx.area.y),
+        y: node.box.y,
         width: node.box.width,
         height: node.box.height,
         radius: RADIUS.panel,
@@ -61,7 +60,7 @@ function render(ctx: ChartContext): string {
     parts.push(
       renderPanel({
         x: node.box.x,
-        y: cardTop + (node.box.y - ctx.area.y),
+        y: node.box.y,
         width: node.box.width,
         height: 6,
         radius: 3,
@@ -82,7 +81,7 @@ function render(ctx: ChartContext): string {
         renderTextBlock({
           lines: [value],
           x: node.box.x + 20,
-          y: cardTop + (node.box.y - ctx.area.y) + node.box.height * 0.46,
+          y: node.box.y + node.box.height * 0.52,
           fontSize: valueSize,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
@@ -97,7 +96,7 @@ function render(ctx: ChartContext): string {
       renderTextBlock({
         lines: [truncateText(item.label, node.box.width - 40, FONT.archGroup)],
         x: node.box.x + 20,
-        y: cardTop + (node.box.y - ctx.area.y) + node.box.height - (item.description ? 40 : 24),
+        y: node.box.y + node.box.height - (item.description ? 40 : 24),
         fontSize: FONT.archGroup,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
@@ -112,7 +111,7 @@ function render(ctx: ChartContext): string {
         renderTextBlock({
           lines: [truncateText(item.description, node.box.width - 40, FONT.archItem)],
           x: node.box.x + 20,
-          y: cardTop + (node.box.y - ctx.area.y) + node.box.height - 18,
+          y: node.box.y + node.box.height - 18,
           fontSize: FONT.archItem,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
