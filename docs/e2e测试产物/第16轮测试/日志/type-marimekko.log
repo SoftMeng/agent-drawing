@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/marimekko.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-marimekko.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Marimekko",
+  "title": "渠道结构构成",
+  "data": {
+    "title": "渠道结构构成",
+    "items": [
+      {
+        "id": "a",
+        "label": "自营",
+        "group": "线上",
+        "value": 320
+      },
+      {
+        "id": "b",
+        "label": "经销",
+        "group": "线上",
+        "value": 180
+      },
+      {
+        "id": "c",
+        "label": "直营",
+        "group": "线下",
+        "value": 260
+      },
+      {
+        "id": "d",
+        "label": "加盟",
+        "group": "线下",
+        "value": 140
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-marimekko.png",
+      "format": "png",
+      "bytes": 17952
+    }
+  ]
+}
+--- stderr ---
+

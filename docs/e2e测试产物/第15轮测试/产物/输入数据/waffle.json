@@ -1,0 +1,23 @@
+{
+  "type": "Waffle",
+  "data": {
+    "title": "目标达成情况",
+    "items": [
+      {
+        "id": "a",
+        "label": "营收目标",
+        "value": 78
+      },
+      {
+        "id": "b",
+        "label": "用户增长",
+        "value": 92
+      },
+      {
+        "id": "c",
+        "label": "成本控制",
+        "value": 61
+      }
+    ]
+  }
+}

@@ -1,0 +1,295 @@
+$ node render 画一张 AI Agent 系统架构图：左边是用户与外部系统，中间是 AI Agent 核心（内含感知与理解、决策与规划、行动执行、记忆系统四个分组），右边是外部工具与服务，底部横跨一整条基础设施层。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/AI抽取/ai-architecture.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Architecture",
+  "title": "AI Agent 系统架构图",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "AI Agent 系统架构图",
+    "items": [],
+    "archData": {
+      "zones": [
+        {
+          "id": "zone-user",
+          "label": "用户与外部系统",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "g-user",
+              "label": "用户入口",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "u-human",
+                  "label": "终端用户",
+                  "description": "对话与任务下发",
+                  "icon": "user"
+                },
+                {
+                  "id": "u-org",
+                  "label": "企业协同方",
+                  "description": "客服、工单与协同",
+                  "icon": "users"
+                }
+              ]
+            },
+            {
+              "id": "g-ext",
+              "label": "外部系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "e-saas",
+                  "label": "业务系统",
+                  "description": "ERP、CRM、工单系统",
+                  "icon": "briefcase"
+                },
+                {
+                  "id": "e-api",
+                  "label": "第三方接口",
+                  "description": "接口、Webhook 与消息",
+                  "icon": "plug"
+                },
+                {
+                  "id": "e-im",
+                  "label": "消息渠道",
+                  "description": "邮件、IM 与通知渠道",
+                  "icon": "message-square"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zone-agent",
+          "label": "AI Agent 核心",
+          "columns": 2,
+          "groups": [
+            {
+              "id": "g-perceive",
+              "label": "感知与理解",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "p-multimodal",
+                  "label": "多模态感知",
+                  "description": "文本、语音与图像解析",
+                  "icon": "scan"
+                },
+                {
+                  "id": "p-nlu",
+                  "label": "语义理解",
+                  "description": "意图识别与实体抽取",
+                  "icon": "brain"
+                }
+              ]
+            },
+            {
+              "id": "g-decide",
+              "label": "决策与规划",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "d-planning",
+                  "label": "任务规划",
+                  "description": "目标拆解与策略选择",
+                  "icon": "git-branch"
+                },
+                {
+                  "id": "d-reason",
+                  "label": "推理决策",
+                  "description": "推理链与自我校验",
+                  "icon": "cpu"
+                }
+              ]
+            },
+            {
+              "id": "g-act",
+              "label": "行动执行",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "a-toolcall",
+                  "label": "工具调用",
+                  "description": "工具编排与参数生成",
+                  "icon": "wand"
+                },
+                {
+                  "id": "a-output",
+                  "label": "执行反馈",
+                  "description": "输出生成与结果反馈",
+                  "icon": "send"
+                }
+              ]
+            },
+            {
+              "id": "g-memory",
+              "label": "记忆系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "m-short",
+                  "label": "短期记忆",
+                  "description": "短期上下文与状态",
+                  "icon": "clock"
+                },
+                {
+                  "id": "m-long",
+                  "label": "长期记忆",
+                  "description": "长期知识与经验沉淀",
+                  "icon": "archive"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zone-tool",
+          "label": "外部工具与服务",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "g-tool",
+              "label": "外部工具",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "t-search",
+                  "label": "搜索工具",
+                  "description": "检索、地图与浏览器",
+                  "icon": "search"
+                },
+                {
+                  "id": "t-data",
+                  "label": "数据工具",
+                  "description": "SQL 与数据分析",
+                  "icon": "database"
+                },
+                {
+                  "id": "t-code",
+                  "label": "代码沙箱",
+                  "description": "代码执行与自动化",
+                  "icon": "terminal"
+                }
+              ]
+            },
+            {
+              "id": "g-service",
+              "label": "外部服务",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "s-model",
+                  "label": "模型服务",
+                  "description": "大模型与 Embedding",
+                  "icon": "brain"
+                },
+                {
+                  "id": "s-kb",
+                  "label": "知识服务",
+                  "description": "向量库与知识库",
+                  "icon": "database"
+                },
+                {
+                  "id": "s-api",
+                  "label": "API 网关",
+                  "description": "鉴权、计费与审计",
+                  "icon": "shield-check"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "id": "b1",
+          "label": "基础设施层",
+          "items": [
+            {
+              "id": "infra-vector",
+              "label": "数据与存储",
+              "description": "向量库与检索增强",
+              "icon": "database"
+            },
+            {
+              "id": "infra-compute",
+              "label": "算力与调度",
+              "description": "容器编排与弹性伸缩",
+              "icon": "server"
+            },
+            {
+              "id": "infra-model",
+              "label": "模型网关",
+              "description": "多模型接入与路由",
+              "icon": "brain"
+            },
+            {
+              "id": "infra-obs",
+              "label": "安全与运维",
+              "description": "鉴权、审计与可观测",
+              "icon": "shield-check"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "zone-user",
+          "to": "g-perceive",
+          "label": "提问与指令"
+        },
+        {
+          "from": "g-perceive",
+          "to": "g-decide",
+          "label": "上下文理解"
+        },
+        {
+          "from": "g-decide",
+          "to": "g-act",
+          "label": "执行指令"
+        },
+        {
+          "from": "g-act",
+          "to": "g-memory",
+          "label": "读写记忆"
+        },
+        {
+          "from": "g-memory",
+          "to": "g-perceive",
+          "label": "检索召回"
+        },
+        {
+          "from": "g-act",
+          "to": "g-tool",
+          "label": "工具调用"
+        },
+        {
+          "from": "g-tool",
+          "to": "g-act",
+          "label": "执行结果"
+        },
+        {
+          "from": "g-perceive",
+          "to": "b-infra",
+          "label": "统一认证"
+        }
+      ]
+    },
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/AI抽取/ai-architecture.png",
+      "format": "png",
+      "bytes": 102618
+    }
+  ]
+}
+--- stderr ---
+

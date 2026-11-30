@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/rose.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-rose.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Rose",
+  "title": "各业务线规模",
+  "data": {
+    "title": "各业务线规模",
+    "items": [
+      {
+        "id": "r1",
+        "label": "云服务",
+        "value": 96
+      },
+      {
+        "id": "r2",
+        "label": "数据服务",
+        "value": 54
+      },
+      {
+        "id": "r3",
+        "label": "安全服务",
+        "value": 32
+      },
+      {
+        "id": "r4",
+        "label": "咨询",
+        "value": 14
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-rose.png",
+      "format": "png",
+      "bytes": 21428
+    }
+  ]
+}
+--- stderr ---
+

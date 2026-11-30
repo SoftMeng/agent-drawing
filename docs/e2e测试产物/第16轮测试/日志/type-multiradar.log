@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/multi-radar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-multiradar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "MultiRadar",
+  "title": "两个版本能力对比",
+  "data": {
+    "title": "两个版本能力对比",
+    "items": [
+      {
+        "id": "a1",
+        "label": "性能",
+        "group": "旧版",
+        "value": 60
+      },
+      {
+        "id": "a2",
+        "label": "稳定",
+        "group": "旧版",
+        "value": 80
+      },
+      {
+        "id": "a3",
+        "label": "易用",
+        "group": "旧版",
+        "value": 55
+      },
+      {
+        "id": "b1",
+        "label": "性能",
+        "group": "新版",
+        "value": 88
+      },
+      {
+        "id": "b2",
+        "label": "稳定",
+        "group": "新版",
+        "value": 76
+      },
+      {
+        "id": "b3",
+        "label": "易用",
+        "group": "新版",
+        "value": 92
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-multiradar.png",
+      "format": "png",
+      "bytes": 38261
+    }
+  ]
+}
+--- stderr ---
+

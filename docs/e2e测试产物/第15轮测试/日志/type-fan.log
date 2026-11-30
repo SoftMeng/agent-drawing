@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/fan.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-fan.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Fan",
+  "title": "核心能力拆解",
+  "data": {
+    "title": "核心能力拆解",
+    "items": [
+      {
+        "id": "a",
+        "label": "数据接入",
+        "description": "统一采集通道"
+      },
+      {
+        "id": "b",
+        "label": "模型推理",
+        "description": "低延迟推理"
+      },
+      {
+        "id": "c",
+        "label": "效果评估",
+        "description": "离线在线双轨"
+      },
+      {
+        "id": "d",
+        "label": "成本控制",
+        "description": "多级缓存降本"
+      },
+      {
+        "id": "e",
+        "label": "安全合规",
+        "description": "端到端加密"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-fan.png",
+      "format": "png",
+      "bytes": 40177
+    }
+  ]
+}
+--- stderr ---
+

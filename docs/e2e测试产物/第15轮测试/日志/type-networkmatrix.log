@@ -1,0 +1,63 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/network-matrix.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-networkmatrix.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "NetworkMatrix",
+  "title": "模块耦合度",
+  "data": {
+    "title": "模块耦合度",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "core",
+          "label": "核心"
+        },
+        {
+          "id": "api",
+          "label": "接口"
+        },
+        {
+          "id": "web",
+          "label": "前端"
+        },
+        {
+          "id": "app",
+          "label": "客户端"
+        }
+      ],
+      "edges": [
+        {
+          "from": "core",
+          "to": "api",
+          "value": 9
+        },
+        {
+          "from": "api",
+          "to": "web",
+          "value": 6
+        },
+        {
+          "from": "api",
+          "to": "app",
+          "value": 5
+        },
+        {
+          "from": "web",
+          "to": "app",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-networkmatrix.png",
+      "format": "png",
+      "bytes": 28052
+    }
+  ]
+}
+--- stderr ---
+

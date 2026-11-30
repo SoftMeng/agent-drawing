@@ -1,0 +1,52 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/correlation-matrix.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-correlationmatrix.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "CorrelationMatrix",
+  "title": "指标相关性",
+  "data": {
+    "title": "指标相关性",
+    "items": [
+      {
+        "id": "a",
+        "label": "曝光",
+        "group": "点击",
+        "value": 0.82
+      },
+      {
+        "id": "b",
+        "label": "点击",
+        "group": "转化",
+        "value": 0.61
+      },
+      {
+        "id": "c",
+        "label": "曝光",
+        "group": "转化",
+        "value": 0.44
+      },
+      {
+        "id": "d",
+        "label": "价格",
+        "group": "转化",
+        "value": -0.38
+      },
+      {
+        "id": "e",
+        "label": "价格",
+        "group": "点击",
+        "value": -0.21
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-correlationmatrix.png",
+      "format": "png",
+      "bytes": 33588
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,56 @@
+{
+  "type": "Kline",
+  "data": {
+    "title": "近四周收盘",
+    "items": [
+      {
+        "id": "a",
+        "label": "开",
+        "group": "第1周",
+        "value": 118
+      },
+      {
+        "id": "b",
+        "label": "高",
+        "group": "第1周",
+        "value": 126
+      },
+      {
+        "id": "c",
+        "label": "低",
+        "group": "第1周",
+        "value": 112
+      },
+      {
+        "id": "d",
+        "label": "收",
+        "group": "第1周",
+        "value": 121
+      },
+      {
+        "id": "e",
+        "label": "开",
+        "group": "第2周",
+        "value": 122
+      },
+      {
+        "id": "f",
+        "label": "高",
+        "group": "第2周",
+        "value": 130
+      },
+      {
+        "id": "g",
+        "label": "低",
+        "group": "第2周",
+        "value": 119
+      },
+      {
+        "id": "h",
+        "label": "收",
+        "group": "第2周",
+        "value": 128
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "Gantt",
+  "data": {
+    "title": "版本迭代排期",
+    "items": [
+      {
+        "id": "a",
+        "label": "需求调研",
+        "group": "产品",
+        "value": 1,
+        "duration": 2
+      },
+      {
+        "id": "b",
+        "label": "原型设计",
+        "group": "设计",
+        "value": 3,
+        "duration": 3
+      },
+      {
+        "id": "c",
+        "label": "视觉稿",
+        "group": "设计",
+        "value": 5,
+        "duration": 2
+      },
+      {
+        "id": "d",
+        "label": "前端开发",
+        "group": "研发",
+        "value": 4,
+        "duration": 4
+      },
+      {
+        "id": "e",
+        "label": "服务端开发",
+        "group": "研发",
+        "value": 3,
+        "duration": 5
+      },
+      {
+        "id": "f",
+        "label": "联调测试",
+        "group": "测试",
+        "value": 8,
+        "duration": 3
+      }
+    ]
+  }
+}

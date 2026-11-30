@@ -1,0 +1,154 @@
+$ node render 用蜂巢图展示技术栈的分类构成，每类下面放若干个技术条目。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-honeycomb.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈分类构成",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "技术栈分类构成",
+    "items": [
+      {
+        "id": "fe-react",
+        "label": "React",
+        "description": "组件化 UI 开发框架",
+        "group": "前端开发"
+      },
+      {
+        "id": "fe-vue",
+        "label": "Vue",
+        "description": "渐进式前端框架",
+        "group": "前端开发"
+      },
+      {
+        "id": "fe-ts",
+        "label": "TypeScript",
+        "description": "类型安全的 JS 超集",
+        "group": "前端开发"
+      },
+      {
+        "id": "fe-tw",
+        "label": "Tailwind",
+        "description": "原子化 CSS 方案",
+        "group": "前端开发"
+      },
+      {
+        "id": "be-go",
+        "label": "Go",
+        "description": "高并发后端语言",
+        "group": "后端服务"
+      },
+      {
+        "id": "be-java",
+        "label": "Java",
+        "description": "企业级服务开发生态",
+        "group": "后端服务"
+      },
+      {
+        "id": "be-node",
+        "label": "Node.js",
+        "description": "异步 IO 运行时",
+        "group": "后端服务"
+      },
+      {
+        "id": "be-python",
+        "label": "FastAPI",
+        "description": "轻量 Web 框架",
+        "group": "后端服务"
+      },
+      {
+        "id": "db-mysql",
+        "label": "MySQL",
+        "description": "关系型主库",
+        "group": "数据存储"
+      },
+      {
+        "id": "db-redis",
+        "label": "Redis",
+        "description": "内存缓存与队列",
+        "group": "数据存储"
+      },
+      {
+        "id": "db-mongo",
+        "label": "MongoDB",
+        "description": "文档型数据库",
+        "group": "数据存储"
+      },
+      {
+        "id": "db-es",
+        "label": "Elasticsearch",
+        "description": "日志与检索引擎",
+        "group": "数据存储"
+      },
+      {
+        "id": "infra-docker",
+        "label": "Docker",
+        "description": "应用容器化",
+        "group": "基础设施"
+      },
+      {
+        "id": "infra-k8s",
+        "label": "Kubernetes",
+        "description": "容器编排调度",
+        "group": "基础设施"
+      },
+      {
+        "id": "infra-nginx",
+        "label": "Nginx",
+        "description": "反向代理与网关",
+        "group": "基础设施"
+      },
+      {
+        "id": "infra-cicd",
+        "label": "CI/CD",
+        "description": "持续集成与部署",
+        "group": "基础设施"
+      },
+      {
+        "id": "ai-pytorch",
+        "label": "PyTorch",
+        "description": "深度学习框架",
+        "group": "AI 与算法"
+      },
+      {
+        "id": "ai-langchain",
+        "label": "LangChain",
+        "description": "LLM 应用编排",
+        "group": "AI 与算法"
+      },
+      {
+        "id": "ai-vector",
+        "label": "向量检索",
+        "description": "向量相似度检索",
+        "group": "AI 与算法"
+      }
+    ],
+    "tableData": {
+      "headers": [],
+      "rows": []
+    },
+    "graphData": {
+      "nodes": [],
+      "edges": []
+    },
+    "archData": {
+      "zones": [],
+      "bands": [],
+      "edges": []
+    },
+    "layout": {
+      "density": "compact"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-honeycomb.png",
+      "format": "png",
+      "bytes": 62927
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,12 @@
+{
+  "type": "Process",
+  "data": {
+    "title": "单步骤",
+    "items": [
+      {
+        "id": "a",
+        "label": "一步"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/funnel.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-funnel.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Funnel",
+  "title": "注册转化",
+  "data": {
+    "title": "注册转化",
+    "items": [
+      {
+        "id": "f1",
+        "label": "访问",
+        "value": 10000
+      },
+      {
+        "id": "f2",
+        "label": "注册",
+        "value": 3200
+      },
+      {
+        "id": "f3",
+        "label": "激活",
+        "value": 1480
+      },
+      {
+        "id": "f4",
+        "label": "付费",
+        "value": 420
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-funnel.png",
+      "format": "png",
+      "bytes": 30773
+    }
+  ]
+}
+--- stderr ---
+

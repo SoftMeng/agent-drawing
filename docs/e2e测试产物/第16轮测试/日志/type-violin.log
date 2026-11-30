@@ -1,0 +1,70 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/violin.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-violin.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Violin",
+  "title": "各版本性能分布",
+  "data": {
+    "title": "各版本性能分布",
+    "items": [
+      {
+        "id": "a1",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 42
+      },
+      {
+        "id": "a2",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 51
+      },
+      {
+        "id": "a3",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 47
+      },
+      {
+        "id": "a4",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 55
+      },
+      {
+        "id": "b1",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 68
+      },
+      {
+        "id": "b2",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 74
+      },
+      {
+        "id": "b3",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 81
+      },
+      {
+        "id": "b4",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 77
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-violin.png",
+      "format": "png",
+      "bytes": 22258
+    }
+  ]
+}
+--- stderr ---
+

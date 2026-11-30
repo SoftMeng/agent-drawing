@@ -1,0 +1,85 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/universal.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-universal.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Universal",
+  "title": "订单处理流程",
+  "data": {
+    "title": "订单处理流程",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "用户下单",
+          "type": "start"
+        },
+        {
+          "id": "n2",
+          "label": "库存校验"
+        },
+        {
+          "id": "n3",
+          "label": "库存充足?",
+          "type": "decision"
+        },
+        {
+          "id": "n4",
+          "label": "扣减库存"
+        },
+        {
+          "id": "n5",
+          "label": "支付网关",
+          "type": "process"
+        },
+        {
+          "id": "n6",
+          "label": "订单完成",
+          "type": "end"
+        },
+        {
+          "id": "n7",
+          "label": "通知补货"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n1",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "to": "n3"
+        },
+        {
+          "from": "n3",
+          "to": "n4",
+          "label": "是"
+        },
+        {
+          "from": "n3",
+          "to": "n7",
+          "label": "否"
+        },
+        {
+          "from": "n4",
+          "to": "n5"
+        },
+        {
+          "from": "n5",
+          "to": "n6"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-universal.png",
+      "format": "png",
+      "bytes": 37061
+    }
+  ]
+}
+--- stderr ---
+

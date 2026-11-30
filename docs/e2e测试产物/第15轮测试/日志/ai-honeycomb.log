@@ -1,0 +1,177 @@
+$ node render 用蜂巢图展示技术栈的分类构成，每类下面放若干个技术条目。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/AI抽取/ai-honeycomb.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈分类构成",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "技术栈分类构成",
+    "items": [
+      {
+        "id": "h1",
+        "label": "React",
+        "description": "组件化 UI 框架",
+        "group": "前端"
+      },
+      {
+        "id": "h2",
+        "label": "Vue 3",
+        "description": "渐进式框架",
+        "group": "前端"
+      },
+      {
+        "id": "h3",
+        "label": "TypeScript",
+        "description": "类型化开发",
+        "group": "前端"
+      },
+      {
+        "id": "h4",
+        "label": "Tailwind",
+        "description": "原子化样式",
+        "group": "前端"
+      },
+      {
+        "id": "h5",
+        "label": "Next.js",
+        "description": "服务端渲染",
+        "group": "前端"
+      },
+      {
+        "id": "h6",
+        "label": "Spring Boot",
+        "description": "企业级后端",
+        "group": "后端"
+      },
+      {
+        "id": "h7",
+        "label": "Go",
+        "description": "云原生微服务",
+        "group": "后端"
+      },
+      {
+        "id": "h8",
+        "label": "Node.js",
+        "description": "异步服务框架",
+        "group": "后端"
+      },
+      {
+        "id": "h9",
+        "label": "FastAPI",
+        "description": "Python Web 框架",
+        "group": "后端"
+      },
+      {
+        "id": "h10",
+        "label": "PostgreSQL",
+        "description": "关系型主库",
+        "group": "数据库"
+      },
+      {
+        "id": "h11",
+        "label": "Redis",
+        "description": "缓存与队列",
+        "group": "数据库"
+      },
+      {
+        "id": "h12",
+        "label": "MongoDB",
+        "description": "文档型存储",
+        "group": "数据库"
+      },
+      {
+        "id": "h13",
+        "label": "ClickHouse",
+        "description": "列式分析库",
+        "group": "数据库"
+      },
+      {
+        "id": "h14",
+        "label": "Kubernetes",
+        "description": "容器编排",
+        "group": "基础设施"
+      },
+      {
+        "id": "h15",
+        "label": "Docker",
+        "description": "容器运行时",
+        "group": "基础设施"
+      },
+      {
+        "id": "h16",
+        "label": "Terraform",
+        "description": "基础设施即代码",
+        "group": "基础设施"
+      },
+      {
+        "id": "h17",
+        "label": "AWS",
+        "description": "公有云平台",
+        "group": "基础设施"
+      },
+      {
+        "id": "h18",
+        "label": "Prometheus",
+        "description": "指标采集",
+        "group": "可观测"
+      },
+      {
+        "id": "h19",
+        "label": "Grafana",
+        "description": "可视化大盘",
+        "group": "可观测"
+      },
+      {
+        "id": "h20",
+        "label": "OpenTelemetry",
+        "description": "链路追踪",
+        "group": "可观测"
+      },
+      {
+        "id": "h21",
+        "label": "Loki",
+        "description": "日志聚合",
+        "group": "可观测"
+      },
+      {
+        "id": "h22",
+        "label": "Playwright",
+        "description": "端到端测试",
+        "group": "交付流水线"
+      },
+      {
+        "id": "h23",
+        "label": "Jest",
+        "description": "单元测试框架",
+        "group": "交付流水线"
+      },
+      {
+        "id": "h24",
+        "label": "GitHub Actions",
+        "description": "CI/CD 自动化",
+        "group": "交付流水线"
+      },
+      {
+        "id": "h25",
+        "label": "Harbor",
+        "description": "制品与镜像仓库",
+        "group": "交付流水线"
+      }
+    ],
+    "layout": {
+      "density": "compact"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/AI抽取/ai-honeycomb.png",
+      "format": "png",
+      "bytes": 75473
+    }
+  ]
+}
+--- stderr ---
+

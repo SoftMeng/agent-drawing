@@ -1,0 +1,28 @@
+{
+  "type": "ProgressList",
+  "data": {
+    "title": "季度目标完成度",
+    "items": [
+      {
+        "id": "a",
+        "label": "新签客户",
+        "value": 86
+      },
+      {
+        "id": "b",
+        "label": "续约率",
+        "value": 64
+      },
+      {
+        "id": "c",
+        "label": "回款",
+        "value": 92
+      },
+      {
+        "id": "d",
+        "label": "品牌曝光",
+        "value": 45
+      }
+    ]
+  }
+}

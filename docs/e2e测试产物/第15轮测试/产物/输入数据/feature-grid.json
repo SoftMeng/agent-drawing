@@ -1,0 +1,33 @@
+{
+  "type": "FeatureGrid",
+  "data": {
+    "title": "功能覆盖对照",
+    "items": [
+      {
+        "id": "a1",
+        "label": "实时协同",
+        "group": "编辑器"
+      },
+      {
+        "id": "a2",
+        "label": "版本回滚",
+        "group": "编辑器"
+      },
+      {
+        "id": "b1",
+        "label": "实时协同",
+        "group": "协作"
+      },
+      {
+        "id": "b2",
+        "label": "权限管理",
+        "group": "协作"
+      },
+      {
+        "id": "c1",
+        "label": "版本回滚",
+        "group": "运维"
+      }
+    ]
+  }
+}

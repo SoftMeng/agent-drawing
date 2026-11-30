@@ -1,0 +1,31 @@
+{
+  "type": "Milestone",
+  "data": {
+    "title": "版本交付节奏",
+    "items": [
+      {
+        "id": "a",
+        "label": "需求冻结",
+        "group": "2026 Q1",
+        "value": 100
+      },
+      {
+        "id": "b",
+        "label": "灰度发布",
+        "group": "2026 Q2",
+        "value": 60
+      },
+      {
+        "id": "c",
+        "label": "全量上线",
+        "group": "2026 Q3",
+        "value": 20
+      },
+      {
+        "id": "d",
+        "label": "能力开放",
+        "group": "2026 Q4"
+      }
+    ]
+  }
+}

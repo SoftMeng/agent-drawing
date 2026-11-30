@@ -1,0 +1,70 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/box-plot.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-boxplot.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BoxPlot",
+  "title": "各版本交付时长（天）",
+  "data": {
+    "title": "各版本交付时长（天）",
+    "items": [
+      {
+        "id": "x1",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 12
+      },
+      {
+        "id": "x2",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 15
+      },
+      {
+        "id": "x3",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 19
+      },
+      {
+        "id": "x4",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 24
+      },
+      {
+        "id": "x5",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 8
+      },
+      {
+        "id": "x6",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 9
+      },
+      {
+        "id": "x7",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 11
+      },
+      {
+        "id": "x8",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 13
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-boxplot.png",
+      "format": "png",
+      "bytes": 15920
+    }
+  ]
+}
+--- stderr ---
+

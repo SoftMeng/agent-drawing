@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "type": "DivergingBar",
+  "title": "问卷满意度发散条形图",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "问卷满意度发散条形图",
+    "items": [
+      {
+        "id": "q1-s",
+        "label": "题目一",
+        "group": "满意"
+      },
+      {
+        "id": "q1-n",
+        "label": "题目一",
+        "group": "一般"
+      },
+      {
+        "id": "q1-d",
+        "label": "题目一",
+        "group": "不满意"
+      },
+      {
+        "id": "q2-s",
+        "label": "题目二",
+        "group": "满意"
+      },
+      {
+        "id": "q2-n",
+        "label": "题目二",
+        "group": "一般"
+      },
+      {
+        "id": "q2-d",
+        "label": "题目二",
+        "group": "不满意"
+      },
+      {
+        "id": "q3-s",
+        "label": "题目三",
+        "group": "满意"
+      },
+      {
+        "id": "q3-n",
+        "label": "题目三",
+        "group": "一般"
+      },
+      {
+        "id": "q3-d",
+        "label": "题目三",
+        "group": "不满意"
+      }
+    ],
+    "tableData": {
+      "headers": [],
+      "rows": []
+    },
+    "graphData": {
+      "nodes": [],
+      "edges": []
+    },
+    "archData": {
+      "zones": [],
+      "bands": [],
+      "edges": []
+    },
+    "layout": {
+      "density": "compact"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-diverging.png",
+      "format": "png",
+      "bytes": 5212
+    }
+  ]
+}

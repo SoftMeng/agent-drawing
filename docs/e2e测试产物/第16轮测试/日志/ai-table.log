@@ -1,0 +1,64 @@
+$ node render 请做一张逐项对比表：自研方案和采购方案在性能、成本、落地周期、维护难度四个维度上分别是什么情况？ -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-table.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Table",
+  "title": "自研方案 vs 采购方案对比",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "自研方案 vs 采购方案对比",
+    "items": [],
+    "tableData": {
+      "headers": [
+        "对比维度",
+        "自研方案",
+        "采购方案"
+      ],
+      "rows": [
+        [
+          "性能",
+          "可按业务深度定制优化，瓶颈场景可针对性调优",
+          "受厂商产品能力约束，通用性强但定制上限有限"
+        ],
+        [
+          "成本",
+          "前期投入高：人力、时间、试错成本大，长期边际成本低",
+          "前期投入低： License 与服务费明确，长期存在订阅与扩容费用"
+        ],
+        [
+          "落地周期",
+          "长：需经历设计、开发、测试、验证等环节，周期不可控因素多",
+          "短：部署实施为主，通常可快速上线交付"
+        ],
+        [
+          "维护难度",
+          "高：依赖自有团队持续投入，人员流动带来知识流失风险",
+          "低：由厂商负责升级、补丁与技术支持，团队负担较轻"
+        ]
+      ]
+    },
+    "graphData": {
+      "nodes": [],
+      "edges": []
+    },
+    "archData": {
+      "zones": [],
+      "bands": [],
+      "edges": []
+    },
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-table.png",
+      "format": "png",
+      "bytes": 55297
+    }
+  ]
+}
+--- stderr ---
+

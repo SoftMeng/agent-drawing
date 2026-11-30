@@ -1,0 +1,33 @@
+{
+  "type": "Swimlane",
+  "data": {
+    "title": "报销审批流程",
+    "items": [
+      {
+        "id": "a",
+        "label": "提交申请",
+        "group": "员工"
+      },
+      {
+        "id": "b",
+        "label": "主管审批",
+        "group": "主管"
+      },
+      {
+        "id": "c",
+        "label": "财务复核",
+        "group": "财务"
+      },
+      {
+        "id": "d",
+        "label": "出纳付款",
+        "group": "财务"
+      },
+      {
+        "id": "e",
+        "label": "归档",
+        "group": "员工"
+      }
+    ]
+  }
+}

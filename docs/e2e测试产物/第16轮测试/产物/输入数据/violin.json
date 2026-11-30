@@ -1,0 +1,56 @@
+{
+  "type": "Violin",
+  "data": {
+    "title": "各版本性能分布",
+    "items": [
+      {
+        "id": "a1",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 42
+      },
+      {
+        "id": "a2",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 51
+      },
+      {
+        "id": "a3",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 47
+      },
+      {
+        "id": "a4",
+        "label": "v1.0",
+        "group": "v1.0",
+        "value": 55
+      },
+      {
+        "id": "b1",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 68
+      },
+      {
+        "id": "b2",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 74
+      },
+      {
+        "id": "b3",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 81
+      },
+      {
+        "id": "b4",
+        "label": "v2.0",
+        "group": "v2.0",
+        "value": 77
+      }
+    ]
+  }
+}

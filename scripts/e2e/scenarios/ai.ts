@@ -31,7 +31,12 @@ export function resolveAiEnv(): AiEnv | undefined {
 
   return {
     label: baseUrl ?? 'api.anthropic.com',
-    env: { ANTHROPIC_API_KEY: apiKey, ...(baseUrl ? { ANTHROPIC_BASE_URL: baseUrl } : {}) },
+    env: {
+      ANTHROPIC_API_KEY: apiKey,
+      ...(baseUrl ? { ANTHROPIC_BASE_URL: baseUrl } : {}),
+      // 钉住 provider：默认解析顺序变了也不影响本轮要测的路径
+      AGENT_DRAW_PROVIDER: 'anthropic',
+    },
   };
 }
 

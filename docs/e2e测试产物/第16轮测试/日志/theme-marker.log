@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/process.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/主题/theme-marker.png --json --theme marker
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Process",
+  "title": "产品开发生命周期",
+  "data": {
+    "title": "产品开发生命周期",
+    "items": [
+      {
+        "id": "a",
+        "label": "构思",
+        "description": "梳理核心场景"
+      },
+      {
+        "id": "b",
+        "label": "设计",
+        "description": "产出交互原型"
+      },
+      {
+        "id": "c",
+        "label": "开发",
+        "description": "编写核心代码"
+      },
+      {
+        "id": "d",
+        "label": "测试",
+        "description": "QA 与缺陷修复"
+      },
+      {
+        "id": "e",
+        "label": "部署",
+        "description": "灰度发布上线"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/主题/theme-marker.png",
+      "format": "png",
+      "bytes": 44866
+    }
+  ]
+}
+--- stderr ---
+

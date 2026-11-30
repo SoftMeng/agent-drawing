@@ -1,0 +1,44 @@
+{
+  "type": "StackedBarHorizontal",
+  "data": {
+    "title": "收入构成",
+    "items": [
+      {
+        "id": "a1",
+        "label": "华东",
+        "group": "订阅",
+        "value": 120
+      },
+      {
+        "id": "a2",
+        "label": "华东",
+        "group": "服务",
+        "value": 40
+      },
+      {
+        "id": "b1",
+        "label": "华北",
+        "group": "订阅",
+        "value": 90
+      },
+      {
+        "id": "b2",
+        "label": "华北",
+        "group": "服务",
+        "value": 65
+      },
+      {
+        "id": "c1",
+        "label": "华南",
+        "group": "订阅",
+        "value": 70
+      },
+      {
+        "id": "c2",
+        "label": "华南",
+        "group": "服务",
+        "value": 30
+      }
+    ]
+  }
+}

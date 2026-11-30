@@ -1,0 +1,52 @@
+$ node render 数据团队的工作是一个持续循环：采集数据、清洗建模、训练评估、上线监控，然后回到采集环节。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/AI抽取/ai-cycle.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Cycle",
+  "title": "数据团队工作闭环",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "数据团队工作闭环",
+    "items": [
+      {
+        "id": "c1",
+        "label": "数据采集",
+        "description": "业务与日志数据接入"
+      },
+      {
+        "id": "c2",
+        "label": "清洗建模",
+        "description": "去噪、特征与模型构建"
+      },
+      {
+        "id": "c3",
+        "label": "训练评估",
+        "description": "实验对比与指标验证"
+      },
+      {
+        "id": "c4",
+        "label": "上线监控",
+        "description": "部署上线与持续监控"
+      },
+      {
+        "id": "c5",
+        "label": "回流迭代",
+        "description": "反馈驱动新一轮采集"
+      }
+    ],
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/AI抽取/ai-cycle.png",
+      "format": "png",
+      "bytes": 53020
+    }
+  ]
+}
+--- stderr ---
+

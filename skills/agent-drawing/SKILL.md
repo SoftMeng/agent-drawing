@@ -23,7 +23,7 @@ description: 把一段文字描述转成结构化图表并输出 PNG / SVG 图�
 agent-draw doctor
 ```
 
-- `AI Provider` 一项为 ✗ → 说明缺少 API Key。向用户说明需要哪个环境变量（`ANTHROPIC_API_KEY` / `GOOGLE_GENERATIVE_AI_API_KEY` / `OPENAI_API_KEY`），由用户自行配置，**不要代填密钥**。
+- `AI Provider` 一项为 ✗ → 说明缺少 API Key。向用户说明需要哪个环境变量（`MY_OPENAI_API_KEY` 或 `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` / `GOOGLE_GENERATIVE_AI_API_KEY`），由用户自行配置，**不要代填密钥**。
 - `PNG 光栅化` 为 ✗ → 改用 `--output xxx.svg` 输出矢量图。
 
 ## 主流程

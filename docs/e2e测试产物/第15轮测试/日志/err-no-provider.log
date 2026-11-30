@@ -1,0 +1,10 @@
+$ node render 任意描述 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/边界与错误/err-no-provider.png
+exit: 1
+--- stdout ---
+
+--- stderr ---
+(node:38446) Warning: AI SDK Warning System: To turn off warning logging, set the AI_SDK_LOG_WARNINGS global to false.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:38446) Warning: AI SDK Warning (openai-compatible.chat / MiniMax-M3): The feature "responseFormat" is not supported. JSON response format schema is only supported with structuredOutputs
+✗ AI 修正输出后仍不是合法 JSON。
+  → 换用其他模型重试。

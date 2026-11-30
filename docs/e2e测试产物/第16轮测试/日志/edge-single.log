@@ -1,0 +1,26 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/edge-single.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/边界与错误/edge-single.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Process",
+  "title": "单步骤",
+  "data": {
+    "title": "单步骤",
+    "items": [
+      {
+        "id": "a",
+        "label": "一步"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/边界与错误/edge-single.png",
+      "format": "png",
+      "bytes": 10779
+    }
+  ]
+}
+--- stderr ---
+

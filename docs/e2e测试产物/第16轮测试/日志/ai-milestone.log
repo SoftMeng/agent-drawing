@@ -1,0 +1,48 @@
+$ node render 把项目的关键交付节点列成里程碑，每个节点标注时间点：需求冻结、灰度上线、全量发布、能力开放。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-milestone.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Milestone",
+  "title": "项目关键交付里程碑",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "项目关键交付里程碑",
+    "items": [
+      {
+        "id": "m1",
+        "label": "需求冻结",
+        "description": "范围锁定，进入开发阶段",
+        "group": "时间点待定"
+      },
+      {
+        "id": "m2",
+        "label": "灰度上线",
+        "description": "小流量验证核心链路",
+        "group": "时间点待定"
+      },
+      {
+        "id": "m3",
+        "label": "全量发布",
+        "description": "面向全部用户开放",
+        "group": "时间点待定"
+      },
+      {
+        "id": "m4",
+        "label": "能力开放",
+        "description": "对外开放接口与生态能力",
+        "group": "时间点待定"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-milestone.png",
+      "format": "png",
+      "bytes": 20004
+    }
+  ]
+}
+--- stderr ---
+

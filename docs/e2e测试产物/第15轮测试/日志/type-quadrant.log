@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/quadrant.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-quadrant.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Quadrant",
+  "title": "产品优先级矩阵",
+  "data": {
+    "title": "产品优先级矩阵",
+    "items": [
+      {
+        "id": "a",
+        "label": "核心功能",
+        "value": 82,
+        "secondary": 74
+      },
+      {
+        "id": "b",
+        "label": "新模块",
+        "value": 64,
+        "secondary": 88
+      },
+      {
+        "id": "c",
+        "label": "旧功能",
+        "value": 40,
+        "secondary": 30
+      },
+      {
+        "id": "d",
+        "label": "试验项目",
+        "value": 22,
+        "secondary": 58
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-quadrant.png",
+      "format": "png",
+      "bytes": 30000
+    }
+  ]
+}
+--- stderr ---
+

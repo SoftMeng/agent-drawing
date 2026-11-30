@@ -1,0 +1,15 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/repro.json --theme napkin --seed 42 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/可复现性/repro-seed-42-a.png
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/可复现性/repro-seed-42-a.png  (png, 42.8 KB)
+--- stderr ---
+
+
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/repro.json --theme napkin --seed 42 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/可复现性/repro-seed-42-b.png
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/可复现性/repro-seed-42-b.png  (png, 42.8 KB)
+--- stderr ---
+

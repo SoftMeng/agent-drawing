@@ -1,0 +1,10 @@
+$ node doctor
+exit: 0
+--- stdout ---
+环境自检：
+  ✓ Node             v22.23.5
+  ✓ AI Provider      openai-compatible (MiniMax-M3)
+  ✓ PNG 光栅化       @resvg/resvg-js 可用
+  ✓ 系统字体         2 个字体目录，4 套字体栈
+--- stderr ---
+

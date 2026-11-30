@@ -94,6 +94,7 @@ npx tsx scripts/generate-font-metrics.ts   # 换随包字体后重生成字宽�
 - 图标来自 lucide，但只在开发期跑 `npx tsx scripts/generate-icons.ts` 生成 `src/core/theme/icons.ts`；运行期不依赖 lucide、不读文件（渲染层保持纯函数）
 - d3-hierarchy 的 `stratify` 是流式 API：`stratify().id(...).parentId(...)(data)`；`partition` 必须先 `.sum()` 否则角度为 NaN
 - resvg 的 `defaultFontFamily` 必须是真实字体名，填 `'sans-serif'` 会导致回退失效
+- AI 默认 provider 是 OpenAI 兼容端点：读 `MY_OPENAI_PROXY_URL` / `MY_OPENAI_API_KEY` / `MY_OPENAI_MODEL_NAME`（缺一分别回落 `OPENAI_BASE_URL` / `OPENAI_API_KEY` / `gpt-4o-mini`）；`AGENT_DRAW_PROVIDER` 与 `AGENT_DRAW_MODEL` 仍可覆盖。E2E 的 AI 场景显式钉住 anthropic，不受默认顺序影响
 - AI SDK v7 用 `generateText` + `Output.object({ schema })`；`generateObject` 已弃用
 - `@resvg/resvg-js` 是 optionalDependency：PNG 不可用时降级为 SVG 并明确报错，不崩溃
 - 环形图箭头终点不能按半径估算，要用节点包围盒二分求交点

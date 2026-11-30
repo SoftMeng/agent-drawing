@@ -1,0 +1,27 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/gauge.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-gauge.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Gauge",
+  "title": "季度目标完成度",
+  "data": {
+    "title": "季度目标完成度",
+    "items": [
+      {
+        "id": "g1",
+        "label": "已完成",
+        "value": 78
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-gauge.png",
+      "format": "png",
+      "bytes": 25258
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,75 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/dependency-graph.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-dependencygraph.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "DependencyGraph",
+  "title": "服务依赖关系",
+  "data": {
+    "title": "服务依赖关系",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "web",
+          "label": "前端应用"
+        },
+        {
+          "id": "api",
+          "label": "接口服务"
+        },
+        {
+          "id": "auth",
+          "label": "鉴权服务"
+        },
+        {
+          "id": "order",
+          "label": "订单服务"
+        },
+        {
+          "id": "db",
+          "label": "数据库"
+        },
+        {
+          "id": "mq",
+          "label": "消息队列"
+        }
+      ],
+      "edges": [
+        {
+          "from": "web",
+          "to": "api"
+        },
+        {
+          "from": "web",
+          "to": "auth"
+        },
+        {
+          "from": "api",
+          "to": "auth"
+        },
+        {
+          "from": "api",
+          "to": "order"
+        },
+        {
+          "from": "order",
+          "to": "db"
+        },
+        {
+          "from": "order",
+          "to": "mq"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-dependencygraph.png",
+      "format": "png",
+      "bytes": 32532
+    }
+  ]
+}
+--- stderr ---
+

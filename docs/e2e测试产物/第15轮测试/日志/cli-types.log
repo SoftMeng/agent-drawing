@@ -1,0 +1,106 @@
+$ node types
+exit: 0
+--- stdout ---
+图表类型：
+  Process    流程图       有先后顺序的步骤、流程、阶段
+  Cycle      环形图       首尾相接的循环、迭代闭环
+  Pyramid    金字塔       层级递进、价值分层、由抽象到具体
+  Timeline   时间轴       有时间点或阶段推进的时间线
+  Table      对比表       两个及以上对象的逐项对比
+  Bar        条形图       需要比较数值大小
+  Line       折线图       数值随时间或顺序变化的趋势
+  Area       面积图       数值随顺序变化的量级与构成
+  Scatter    散点图       两个数值之间的相关关系
+  Bubble     气泡图       量级差异明显的分布与构成
+  Lollipop   棒棒糖图     数值比较但要轻盈的场合
+  GroupedBar 分组柱状图   同一分类下多个系列的横向比较
+  Waterfall  瀑布图       增减项如何累积成总量
+  Histogram  直方图       数值分布的集中程度与形态
+  BoxPlot    箱线图       多个分类的分布对比与离群点
+  Radar      雷达图       同一主体在多个维度上的能力轮廓
+  Funnel     漏斗图       逐级转化的流失与留存
+  Heatmap    热力图       行 × 列的强度与密度
+  Pareto     帕累托图     少数原因造成多数结果
+  StepLine   阶梯图       区间内保持不变的累计量
+  Gauge      仪表盘       单个关键指标的完成度
+  SlopeChart 斜率图       两个时点之间的排名与增减变化
+  Pie        饼图         少量分类的占比构成
+  Donut      甜甜圈图     占比构成且要看总量
+  Rose       玫瑰图       数量级差异明显的分类构成
+  Wheel      轮盘图       围绕一个主题的并列构成
+  Flower     花瓣图       围绕中心的并列构成
+  Fan        扇形展开图   一个中心概念向若干并列维度展开
+  Universal  通用关系图   含分支、判断、回路、多角色的流程或关系
+  Architecture 架构图       分层分区的系统架构、模块划分、能力地图
+  OrgChart   组织架构树   组织结构、层级关系、职责划分
+  Treemap    矩形树图     构成占比、模块权重、预算分配
+  Sunburst   旭日图       层级构成、辐射式分类、占比层级
+  TreeHorizontal 横向树图     层级关系、分类拆解、决策路径
+  MindMap    思维导图     头脑风暴、知识拆解、主题发散
+  Dendrogram 树状图       聚类结果、相似度分层、分类谱系
+  Icicle     冰锥图       层级构成逐层拆解、目录结构、预算分解
+  BubbleHierarchy 气泡层级图   层级占比、组织规模、品类构成
+  Kanban     看板         任务流转、看板管理、状态分布
+  Swimlane   泳道图       跨角色流程、审批链路、跨部门协作
+  Swot       SWOT 矩阵    内部分析、外部环境、竞争格局盘点
+  ArcDiagram 弧图         两两关系、相似度、引用与依赖
+  SequenceDiagram 时序图       交互流程、协议时序、调用顺序
+  Sankey     桑基图       流量去向、能量分配、转化路径
+  Violin     小提琴图     多个分类的分布形态对比
+  Dumbbell   哑铃图       两期对比、前后变化、差距一览
+  Tornado    龙卷风图     正负因素对比、影响大小排序、敏感性分析
+  Waffle     华夫图       占比构成、完成度、达成率
+  KpiCard    KPI 数字卡   核心指标看板、一句话结论、成果汇报
+  ProgressRing 进度环       完成度、达成率、健康度指标
+  ProsCons   优劣对照     方案对比、取舍说明、正反两面
+  Pest       PEST 分析    宏观环境扫描、战略输入、外部约束
+  StateMachine 状态机       状态流转、订单状态、设备生命周期
+  ErDiagram  ER 图        数据模型、表结构关系、领域建模
+  NetworkTopology 网络拓扑     系统拓扑、基础设施依赖、服务链路
+  QuoteCard  金句卡       结论强调、观点引用、语录展示
+  DecisionTree 决策树       判断逻辑、分类规则、决策路径
+  FeatureGrid 特性网格     功能覆盖、能力对照、需求矩阵
+  BusinessModelCanvas 商业模式画布 商业模式梳理、价值主张与结构
+  RadialBar  极坐标条形图 多维指标对比、雷达式量级展示
+  Chord      弦图         群体迁移、关联矩阵、关系强度
+  StripPlot  散点带图     样本分布、离散程度、异常值观察
+  PopulationPyramid 人口金字塔   人口结构、年龄分布、性别对比
+  Gantt      甘特图       项目排期、任务进度、里程碑计划
+  Roadmap    路线图       版本规划、阶段目标、交付节奏
+  NetworkMatrix 关联矩阵     两两关系强度、依赖热力、矩阵对比
+  StackArea  堆叠面积图   构成随时间的变化、总量与结构
+  TimelineVertical 纵向时间线   事件序列、发布历史、进展回顾
+  MultiLine  多系列折线图 多条趋势对比、指标走势、分组变化
+  MultiRadar 多系列雷达图 多对象多维度对比、能力画像
+  ProgressList 进度清单     完成度排名、任务达成、指标进度
+  Sparkline  迷你趋势卡   指标概览、卡片内嵌走势、轻量对比
+  Quadrant   象限图       双维度定位、优先级矩阵、资源投放
+  BubbleScatter 气泡散点图   三维度对比、规模与位置同时观察
+  StackedBar 堆叠柱状图   分类内部的构成占比
+  StackedBarHorizontal 横向堆叠条形图 构成对比、多项占比横看
+  CalendarHeatmap 日历热力图   每日活跃、贡献记录、习惯打卡
+  DualAxis   双轴折线图   量纲不同的两条趋势、量与价、量与率
+  Benchmark  对标图       实际值与基准对比、达标情况
+  Fishbone   鱼骨图       根因分析、问题归因、故障排查
+  Venn       维恩图       集合关系、交叠人群、方案覆盖
+  BumpChart  名次变化图   排名演变、竞争格局、榜单走势
+  StackedBarPercent 百分比堆叠条 构成占比对照、结构差异
+  Alluvial   冲积图       人群随时间的迁移、构成变化、流量留存
+  CumulativeArea 累积面积图   总量堆积、累计贡献、规模增长
+  ConfusionMatrix 混淆矩阵     分类效果评估、模型判别质量
+  Burndown   燃尽图       迭代进度、剩余工作量、缺陷收敛
+  Kline      K 线图       行情走势、开高低收、逐期对比
+  RangeBar   区间条形图   起止区间、波动范围、前后区间对比
+  CompareCards 方案对比卡   多方案并列对比、选型评估、卖点对照
+  PriorityMatrix 优先级矩阵   投入产出排序、资源分配、事项取舍
+  DependencyGraph 依赖图       模块依赖、服务调用链、构建顺序
+  Milestone  里程碑       关键节点、版本节奏、交付时间点
+  Honeycomb  蜂巢图       主题分布、模块拼图、分类面积占比
+  CorrelationMatrix 相关矩阵     变量相关性、特征冗余、指标联动
+  DivergingBar 发散条形图   满意度、评价倾向、正负方向的量表
+  GoalBoard  目标板       OKR、季度目标、任务达成度
+  BulletChart 子弹图       实际值对目标值、绩效达成、达成度对照
+  DotPlot    点图         多组数值对比、分布位置、差异微读
+  Marimekko  马赛克图     交叉构成、渠道结构、体量与占比同时看
+--- stderr ---
+

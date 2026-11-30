@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "type": "DivergingBar",
+  "title": "问卷满意度发散条形图",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "问卷满意度发散条形图",
+    "items": [
+      {
+        "id": "q1-s",
+        "label": "服务响应速度",
+        "group": "满意"
+      },
+      {
+        "id": "q1-m",
+        "label": "服务响应速度",
+        "group": "一般"
+      },
+      {
+        "id": "q1-d",
+        "label": "服务响应速度",
+        "group": "不满意"
+      },
+      {
+        "id": "q2-s",
+        "label": "专业能力水平",
+        "group": "满意"
+      },
+      {
+        "id": "q2-m",
+        "label": "专业能力水平",
+        "group": "一般"
+      },
+      {
+        "id": "q2-d",
+        "label": "专业能力水平",
+        "group": "不满意"
+      },
+      {
+        "id": "q3-s",
+        "label": "沟通与解释",
+        "group": "满意"
+      },
+      {
+        "id": "q3-m",
+        "label": "沟通与解释",
+        "group": "一般"
+      },
+      {
+        "id": "q3-d",
+        "label": "沟通与解释",
+        "group": "不满意"
+      },
+      {
+        "id": "q4-s",
+        "label": "方案针对性",
+        "group": "满意"
+      },
+      {
+        "id": "q4-m",
+        "label": "方案针对性",
+        "group": "一般"
+      },
+      {
+        "id": "q4-d",
+        "label": "方案针对性",
+        "group": "不满意"
+      },
+      {
+        "id": "q5-s",
+        "label": "交付及时性",
+        "group": "满意"
+      },
+      {
+        "id": "q5-m",
+        "label": "交付及时性",
+        "group": "一般"
+      },
+      {
+        "id": "q5-d",
+        "label": "交付及时性",
+        "group": "不满意"
+      }
+    ],
+    "layout": {
+      "density": "compact"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/AI抽取/ai-diverging.png",
+      "format": "png",
+      "bytes": 5212
+    }
+  ]
+}

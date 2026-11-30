@@ -1,0 +1,28 @@
+{
+  "type": "Lollipop",
+  "data": {
+    "title": "满意度评分",
+    "items": [
+      {
+        "id": "l1",
+        "label": "交付",
+        "value": 86
+      },
+      {
+        "id": "l2",
+        "label": "支持",
+        "value": 74
+      },
+      {
+        "id": "l3",
+        "label": "价格",
+        "value": 68
+      },
+      {
+        "id": "l4",
+        "label": "易用",
+        "value": 91
+      }
+    ]
+  }
+}

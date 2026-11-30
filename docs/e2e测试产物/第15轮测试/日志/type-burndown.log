@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/burndown.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-burndown.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Burndown",
+  "title": "迭代剩余工作量",
+  "data": {
+    "title": "迭代剩余工作量",
+    "items": [
+      {
+        "id": "a",
+        "label": "D1",
+        "value": 120
+      },
+      {
+        "id": "b",
+        "label": "D2",
+        "value": 104
+      },
+      {
+        "id": "c",
+        "label": "D3",
+        "value": 82
+      },
+      {
+        "id": "d",
+        "label": "D4",
+        "value": 61
+      },
+      {
+        "id": "e",
+        "label": "D5",
+        "value": 40
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-burndown.png",
+      "format": "png",
+      "bytes": 18990
+    }
+  ]
+}
+--- stderr ---
+

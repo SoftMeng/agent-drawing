@@ -1,0 +1,37 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/donut.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-donut.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Donut",
+  "title": "订单构成",
+  "data": {
+    "title": "订单构成",
+    "items": [
+      {
+        "id": "d1",
+        "label": "订阅",
+        "value": 128
+      },
+      {
+        "id": "d2",
+        "label": "增值服务",
+        "value": 46
+      },
+      {
+        "id": "d3",
+        "label": "广告",
+        "value": 22
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-donut.png",
+      "format": "png",
+      "bytes": 26832
+    }
+  ]
+}
+--- stderr ---
+

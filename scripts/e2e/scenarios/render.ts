@@ -195,8 +195,11 @@ export function errorScenarios(): Scenario[] {
         const run = await ctx.runCli(args, {
           env: {
             ANTHROPIC_API_KEY: undefined,
+            MY_ANTHROPIC_API_KEY: undefined,
             GOOGLE_GENERATIVE_AI_API_KEY: undefined,
             OPENAI_API_KEY: undefined,
+            MY_OPENAI_API_KEY: undefined,
+            MY_OPENAI_PROXY_URL: undefined,
             AGENT_DRAW_PROVIDER: undefined,
           },
         });

@@ -1,0 +1,44 @@
+{
+  "type": "BumpChart",
+  "data": {
+    "title": "季度品牌声量排名",
+    "items": [
+      {
+        "id": "a1",
+        "label": "品牌 A",
+        "group": "Q1",
+        "value": 92
+      },
+      {
+        "id": "a2",
+        "label": "品牌 A",
+        "group": "Q2",
+        "value": 78
+      },
+      {
+        "id": "b1",
+        "label": "品牌 B",
+        "group": "Q1",
+        "value": 88
+      },
+      {
+        "id": "b2",
+        "label": "品牌 B",
+        "group": "Q2",
+        "value": 95
+      },
+      {
+        "id": "c1",
+        "label": "品牌 C",
+        "group": "Q1",
+        "value": 70
+      },
+      {
+        "id": "c2",
+        "label": "品牌 C",
+        "group": "Q2",
+        "value": 84
+      }
+    ]
+  }
+}

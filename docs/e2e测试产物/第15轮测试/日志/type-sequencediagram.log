@@ -1,0 +1,68 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/sequence-diagram.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-sequencediagram.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "SequenceDiagram",
+  "title": "下单时序",
+  "data": {
+    "title": "下单时序",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "u",
+          "label": "用户"
+        },
+        {
+          "id": "s",
+          "label": "商城"
+        },
+        {
+          "id": "p",
+          "label": "支付"
+        },
+        {
+          "id": "w",
+          "label": "仓库"
+        }
+      ],
+      "edges": [
+        {
+          "from": "u",
+          "to": "s",
+          "label": "提交订单"
+        },
+        {
+          "from": "s",
+          "to": "p",
+          "label": "发起支付"
+        },
+        {
+          "from": "p",
+          "to": "s",
+          "label": "支付结果"
+        },
+        {
+          "from": "s",
+          "to": "w",
+          "label": "扣减库存"
+        },
+        {
+          "from": "w",
+          "to": "u",
+          "label": "发货通知"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-sequencediagram.png",
+      "format": "png",
+      "bytes": 25470
+    }
+  ]
+}
+--- stderr ---
+

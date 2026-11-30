@@ -1,0 +1,57 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/org-chart.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-orgchart.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "OrgChart",
+  "title": "组织架构",
+  "data": {
+    "title": "组织架构",
+    "items": [
+      {
+        "id": "ceo",
+        "label": "首席执行官",
+        "description": "战略与组织"
+      },
+      {
+        "id": "cto",
+        "label": "技术负责人",
+        "parentId": "ceo"
+      },
+      {
+        "id": "cfo",
+        "label": "财务负责人",
+        "parentId": "ceo"
+      },
+      {
+        "id": "platform",
+        "label": "平台研发",
+        "parentId": "cto"
+      },
+      {
+        "id": "ai",
+        "label": "AI 研发",
+        "parentId": "cto"
+      },
+      {
+        "id": "hr",
+        "label": "人力资源",
+        "parentId": "cfo"
+      },
+      {
+        "id": "fin",
+        "label": "财务核算",
+        "parentId": "cfo"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-orgchart.png",
+      "format": "png",
+      "bytes": 39180
+    }
+  ]
+}
+--- stderr ---
+

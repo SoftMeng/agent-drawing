@@ -1,0 +1,52 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/area.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-area.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Area",
+  "title": "月度活跃用户（千）",
+  "data": {
+    "title": "月度活跃用户（千）",
+    "items": [
+      {
+        "id": "m1",
+        "label": "1月",
+        "value": 128
+      },
+      {
+        "id": "m2",
+        "label": "2月",
+        "value": 164
+      },
+      {
+        "id": "m3",
+        "label": "3月",
+        "value": 151
+      },
+      {
+        "id": "m4",
+        "label": "4月",
+        "value": 218
+      },
+      {
+        "id": "m5",
+        "label": "5月",
+        "value": 246
+      },
+      {
+        "id": "m6",
+        "label": "6月",
+        "value": 293
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-area.png",
+      "format": "png",
+      "bytes": 23688
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,33 @@
+{
+  "type": "Burndown",
+  "data": {
+    "title": "迭代剩余工作量",
+    "items": [
+      {
+        "id": "a",
+        "label": "D1",
+        "value": 120
+      },
+      {
+        "id": "b",
+        "label": "D2",
+        "value": 104
+      },
+      {
+        "id": "c",
+        "label": "D3",
+        "value": 82
+      },
+      {
+        "id": "d",
+        "label": "D4",
+        "value": 61
+      },
+      {
+        "id": "e",
+        "label": "D5",
+        "value": 40
+      }
+    ]
+  }
+}

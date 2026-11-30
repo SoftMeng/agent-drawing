@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/progress-list.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-progresslist.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "ProgressList",
+  "title": "季度目标完成度",
+  "data": {
+    "title": "季度目标完成度",
+    "items": [
+      {
+        "id": "a",
+        "label": "新签客户",
+        "value": 86
+      },
+      {
+        "id": "b",
+        "label": "续约率",
+        "value": 64
+      },
+      {
+        "id": "c",
+        "label": "回款",
+        "value": 92
+      },
+      {
+        "id": "d",
+        "label": "品牌曝光",
+        "value": 45
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-progresslist.png",
+      "format": "png",
+      "bytes": 18518
+    }
+  ]
+}
+--- stderr ---
+

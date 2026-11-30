@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/输入数据/stacked-bar.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-stackedbar.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "StackedBar",
+  "title": "收入构成（万元）",
+  "data": {
+    "title": "收入构成（万元）",
+    "items": [
+      {
+        "id": "s1",
+        "label": "订阅",
+        "group": "Q1",
+        "value": 128
+      },
+      {
+        "id": "s2",
+        "label": "增值",
+        "group": "Q1",
+        "value": 46
+      },
+      {
+        "id": "s3",
+        "label": "订阅",
+        "group": "Q2",
+        "value": 152
+      },
+      {
+        "id": "s4",
+        "label": "增值",
+        "group": "Q2",
+        "value": 58
+      },
+      {
+        "id": "s5",
+        "label": "订阅",
+        "group": "Q3",
+        "value": 176
+      },
+      {
+        "id": "s6",
+        "label": "增值",
+        "group": "Q3",
+        "value": 71
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/图表类型/type-stackedbar.png",
+      "format": "png",
+      "bytes": 21972
+    }
+  ]
+}
+--- stderr ---
+

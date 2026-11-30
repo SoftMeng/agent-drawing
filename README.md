@@ -40,13 +40,19 @@ agent-draw doctor        # 环境自检
 
 ### 配置 AI 凭据
 
-任选其一：
+默认走 OpenAI 兼容端点（代理优先，标准变量名兜底）：
+
+```bash
+export MY_OPENAI_PROXY_URL=https://api.minimaxi.com/v1   # 端点
+export MY_OPENAI_API_KEY=...                              # 密钥
+export MY_OPENAI_MODEL_NAME=MiniMax-M3                    # 模型
+```
+
+也可用 `OPENAI_API_KEY` / `OPENAI_BASE_URL` 兜底。另外两个 provider 随时可用：
 
 ```bash
 export ANTHROPIC_API_KEY=...                       # Claude
 export GOOGLE_GENERATIVE_AI_API_KEY=...            # Gemini
-export OPENAI_API_KEY=...                          # OpenAI 兼容端点
-export OPENAI_BASE_URL=https://open.bigmodel.cn/api/paas/v4   # 智谱 GLM / DeepSeek / Qwen / Kimi
 ```
 
 也可用 `AGENT_DRAW_PROVIDER` 与 `AGENT_DRAW_MODEL` 指定默认 provider 与模型。

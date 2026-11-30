@@ -1,0 +1,28 @@
+{
+  "type": "Flower",
+  "data": {
+    "title": "增长引擎",
+    "items": [
+      {
+        "id": "fl1",
+        "label": "内容",
+        "value": 88
+      },
+      {
+        "id": "fl2",
+        "label": "渠道",
+        "value": 64
+      },
+      {
+        "id": "fl3",
+        "label": "口碑",
+        "value": 42
+      },
+      {
+        "id": "fl4",
+        "label": "合作",
+        "value": 26
+      }
+    ]
+  }
+}

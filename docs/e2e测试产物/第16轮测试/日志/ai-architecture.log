@@ -1,0 +1,312 @@
+$ node render 画一张 AI Agent 系统架构图：左边是用户与外部系统，中间是 AI Agent 核心（内含感知与理解、决策与规划、行动执行、记忆系统四个分组），右边是外部工具与服务，底部横跨一整条基础设施层。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-architecture.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Architecture",
+  "title": "AI Agent 系统架构",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "AI Agent 系统架构",
+    "items": [],
+    "archData": {
+      "zones": [
+        {
+          "id": "z1",
+          "label": "用户与外部系统",
+          "groups": [
+            {
+              "id": "z1g",
+              "label": "",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z1-user",
+                  "label": "用户",
+                  "description": "终端用户发起指令",
+                  "icon": "user"
+                },
+                {
+                  "id": "z1-biz",
+                  "label": "业务系统",
+                  "description": "ERP / CRM 等业务入口",
+                  "icon": "building-2"
+                },
+                {
+                  "id": "z1-data",
+                  "label": "数据源",
+                  "description": "文档与语料输入",
+                  "icon": "database"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z2",
+          "label": "AI Agent 核心",
+          "columns": 2,
+          "groups": [
+            {
+              "id": "z2g-perceive",
+              "label": "感知与理解",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z2-parse",
+                  "label": "输入解析",
+                  "description": "多模态输入解析",
+                  "icon": "scan-text"
+                },
+                {
+                  "id": "z2-intent",
+                  "label": "意图识别",
+                  "description": "识别用户真实意图",
+                  "icon": "compass"
+                },
+                {
+                  "id": "z2-ctx",
+                  "label": "上下文管理",
+                  "description": "维护对话上下文",
+                  "icon": "layers"
+                }
+              ]
+            },
+            {
+              "id": "z2g-decide",
+              "label": "决策与规划",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z2-plan",
+                  "label": "任务规划",
+                  "description": "拆解目标与步骤",
+                  "icon": "route"
+                },
+                {
+                  "id": "z2-reason",
+                  "label": "推理决策",
+                  "description": "推理与反思循环",
+                  "icon": "brain"
+                },
+                {
+                  "id": "z2-toolsel",
+                  "label": "工具选择",
+                  "description": "选择合适的工具",
+                  "icon": "wrench"
+                }
+              ]
+            },
+            {
+              "id": "z2g-act",
+              "label": "行动执行",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z2-toolcall",
+                  "label": "工具调用",
+                  "description": "调用外部工具",
+                  "icon": "zap"
+                },
+                {
+                  "id": "z2-merge",
+                  "label": "结果整合",
+                  "description": "汇总与校验结果",
+                  "icon": "git-merge"
+                },
+                {
+                  "id": "z2-response",
+                  "label": "响应生成",
+                  "description": "生成最终回答",
+                  "icon": "send"
+                }
+              ]
+            },
+            {
+              "id": "z2g-memory",
+              "label": "记忆系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "z2-short",
+                  "label": "短期记忆",
+                  "description": "会话级短期上下文",
+                  "icon": "timer"
+                },
+                {
+                  "id": "z2-long",
+                  "label": "长期记忆",
+                  "description": "用户偏好与经验沉淀",
+                  "icon": "hard-drive"
+                },
+                {
+                  "id": "z2-retrieve",
+                  "label": "知识检索",
+                  "description": "向量检索知识库",
+                  "icon": "book-open"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z3",
+          "label": "外部工具与服务",
+          "groups": [
+            {
+              "id": "z3g",
+              "label": "",
+              "columns": 2,
+              "items": [
+                {
+                  "id": "z3-search",
+                  "label": "搜索引擎",
+                  "description": "联网信息获取",
+                  "icon": "search"
+                },
+                {
+                  "id": "z3-sandbox",
+                  "label": "代码沙箱",
+                  "description": "代码运行环境",
+                  "icon": "terminal"
+                },
+                {
+                  "id": "z3-api",
+                  "label": "API 服务",
+                  "description": "第三方服务接入",
+                  "icon": "plug"
+                },
+                {
+                  "id": "z3-file",
+                  "label": "文件系统",
+                  "description": "文档与资源存取",
+                  "icon": "folder"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "id": "band-infra",
+          "label": "基础设施层",
+          "items": [
+            {
+              "id": "b-model",
+              "label": "模型服务",
+              "icon": "cpu"
+            },
+            {
+              "id": "b-vector",
+              "label": "向量数据库",
+              "icon": "database"
+            },
+            {
+              "id": "b-monitor",
+              "label": "监控与日志",
+              "icon": "activity"
+            },
+            {
+              "id": "b-security",
+              "label": "安全与合规",
+              "icon": "shield-check"
+            },
+            {
+              "id": "b-compute",
+              "label": "算力资源",
+              "icon": "server"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "z1-user",
+          "to": "z2-parse",
+          "label": "发送指令"
+        },
+        {
+          "from": "z1-biz",
+          "to": "z2-parse",
+          "label": "业务事件"
+        },
+        {
+          "from": "z1-data",
+          "to": "z2-long",
+          "label": "语料入库"
+        },
+        {
+          "from": "z2-parse",
+          "to": "z2-intent"
+        },
+        {
+          "from": "z2-intent",
+          "to": "z2-plan"
+        },
+        {
+          "from": "z2-plan",
+          "to": "z2-toolsel"
+        },
+        {
+          "from": "z2-reason",
+          "to": "z2-short",
+          "label": "经验回写"
+        },
+        {
+          "from": "z2-retrieve",
+          "to": "z2-reason",
+          "label": "知识支撑"
+        },
+        {
+          "from": "z2-toolcall",
+          "to": "z3-api",
+          "label": "服务调用"
+        },
+        {
+          "from": "z2-toolcall",
+          "to": "z3-search",
+          "label": "信息检索"
+        },
+        {
+          "from": "z2-toolcall",
+          "to": "z3-sandbox",
+          "label": "代码执行"
+        },
+        {
+          "from": "z2-toolcall",
+          "to": "z3-file",
+          "label": "文件读写"
+        },
+        {
+          "from": "z2-toolcall",
+          "to": "z1-biz",
+          "label": "数据回写"
+        },
+        {
+          "from": "z2-response",
+          "to": "z1-user",
+          "label": "返回结果"
+        }
+      ]
+    },
+    "layout": {
+      "direction": "horizontal",
+      "emphasis": [
+        "z2-plan",
+        "z2-toolcall",
+        "z2-response"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第16轮测试/产物/AI抽取/ai-architecture.png",
+      "format": "png",
+      "bytes": 107855
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/输入数据/bump-chart.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-bumpchart.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "BumpChart",
+  "title": "季度品牌声量排名",
+  "data": {
+    "title": "季度品牌声量排名",
+    "items": [
+      {
+        "id": "a1",
+        "label": "品牌 A",
+        "group": "Q1",
+        "value": 92
+      },
+      {
+        "id": "a2",
+        "label": "品牌 A",
+        "group": "Q2",
+        "value": 78
+      },
+      {
+        "id": "b1",
+        "label": "品牌 B",
+        "group": "Q1",
+        "value": 88
+      },
+      {
+        "id": "b2",
+        "label": "品牌 B",
+        "group": "Q2",
+        "value": 95
+      },
+      {
+        "id": "c1",
+        "label": "品牌 C",
+        "group": "Q1",
+        "value": 70
+      },
+      {
+        "id": "c2",
+        "label": "品牌 C",
+        "group": "Q2",
+        "value": 84
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第15轮测试/产物/图表类型/type-bumpchart.png",
+      "format": "png",
+      "bytes": 28321
+    }
+  ]
+}
+--- stderr ---
+
