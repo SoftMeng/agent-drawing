@@ -1,0 +1,67 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/calendar-heatmap.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-calendarheatmap.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "CalendarHeatmap",
+  "title": "团队每日提交",
+  "data": {
+    "title": "团队每日提交",
+    "items": [
+      {
+        "id": "a",
+        "label": "1",
+        "value": 3
+      },
+      {
+        "id": "b",
+        "label": "2",
+        "value": 5
+      },
+      {
+        "id": "c",
+        "label": "3",
+        "value": 1
+      },
+      {
+        "id": "d",
+        "label": "4",
+        "value": 8
+      },
+      {
+        "id": "e",
+        "label": "5",
+        "value": 6
+      },
+      {
+        "id": "f",
+        "label": "6",
+        "value": 2
+      },
+      {
+        "id": "g",
+        "label": "7",
+        "value": 9
+      },
+      {
+        "id": "h",
+        "label": "8",
+        "value": 4
+      },
+      {
+        "id": "i",
+        "label": "9",
+        "value": 7
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-calendarheatmap.png",
+      "format": "png",
+      "bytes": 12936
+    }
+  ]
+}
+--- stderr ---
+

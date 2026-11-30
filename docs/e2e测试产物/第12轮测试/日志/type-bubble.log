@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/bubble.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-bubble.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Bubble",
+  "title": "渠道体量",
+  "data": {
+    "title": "渠道体量",
+    "items": [
+      {
+        "id": "b1",
+        "label": "搜索",
+        "value": 320
+      },
+      {
+        "id": "b2",
+        "label": "信息流",
+        "value": 780
+      },
+      {
+        "id": "b3",
+        "label": "社群",
+        "value": 140
+      },
+      {
+        "id": "b4",
+        "label": "短视频",
+        "value": 560
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-bubble.png",
+      "format": "png",
+      "bytes": 20759
+    }
+  ]
+}
+--- stderr ---
+

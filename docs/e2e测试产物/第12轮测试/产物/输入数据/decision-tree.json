@@ -1,0 +1,36 @@
+{
+  "type": "DecisionTree",
+  "data": {
+    "title": "续费决策逻辑",
+    "items": [
+      {
+        "id": "root",
+        "label": "是否续费"
+      },
+      {
+        "id": "a",
+        "label": "月活跃高",
+        "parentId": "root",
+        "description": "是"
+      },
+      {
+        "id": "b",
+        "label": "价格敏感",
+        "parentId": "root",
+        "description": "否"
+      },
+      {
+        "id": "c",
+        "label": "推荐年包",
+        "parentId": "a",
+        "description": "是"
+      },
+      {
+        "id": "d",
+        "label": "提供优惠",
+        "parentId": "b",
+        "description": "是"
+      }
+    ]
+  }
+}

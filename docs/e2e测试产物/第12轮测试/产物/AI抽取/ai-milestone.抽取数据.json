@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "type": "Milestone",
+  "title": "项目关键交付里程碑",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "项目关键交付里程碑",
+    "items": [
+      {
+        "id": "m1",
+        "label": "需求冻结",
+        "value": 0,
+        "group": "需求阶段"
+      },
+      {
+        "id": "m2",
+        "label": "灰度上线",
+        "value": 60,
+        "group": "发布阶段"
+      },
+      {
+        "id": "m3",
+        "label": "全量发布",
+        "value": 85,
+        "group": "发布阶段"
+      },
+      {
+        "id": "m4",
+        "label": "能力开放",
+        "value": 100,
+        "group": "运营阶段"
+      }
+    ],
+    "layout": {
+      "density": "balanced",
+      "direction": "horizontal"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/AI抽取/ai-milestone.png",
+      "format": "png",
+      "bytes": 23252
+    }
+  ]
+}

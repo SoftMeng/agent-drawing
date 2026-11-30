@@ -1,0 +1,81 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/icicle.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-icicle.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Icicle",
+  "title": "成本结构分解",
+  "data": {
+    "title": "成本结构分解",
+    "items": [
+      {
+        "id": "cost",
+        "label": "总成本",
+        "value": 100
+      },
+      {
+        "id": "rd",
+        "label": "研发",
+        "parentId": "cost",
+        "value": 45
+      },
+      {
+        "id": "sales",
+        "label": "销售",
+        "parentId": "cost",
+        "value": 30
+      },
+      {
+        "id": "ops",
+        "label": "运营",
+        "parentId": "cost",
+        "value": 25
+      },
+      {
+        "id": "salary",
+        "label": "人力",
+        "parentId": "rd",
+        "value": 28
+      },
+      {
+        "id": "tool",
+        "label": "工具",
+        "parentId": "rd",
+        "value": 17
+      },
+      {
+        "id": "ad",
+        "label": "广告",
+        "parentId": "sales",
+        "value": 18
+      },
+      {
+        "id": "agent",
+        "label": "渠道",
+        "parentId": "sales",
+        "value": 12
+      },
+      {
+        "id": "host",
+        "label": "托管",
+        "parentId": "ops",
+        "value": 15
+      },
+      {
+        "id": "other",
+        "label": "其他",
+        "parentId": "ops",
+        "value": 10
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-icicle.png",
+      "format": "png",
+      "bytes": 32679
+    }
+  ]
+}
+--- stderr ---
+

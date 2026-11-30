@@ -1,0 +1,6 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/不存在的文件.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/边界与错误/err-missing-file.png
+exit: 1
+--- stdout ---
+
+--- stderr ---
+✗ ENOENT: no such file or directory, open '/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/不存在的文件.json'

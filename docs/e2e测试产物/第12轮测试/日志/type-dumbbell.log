@@ -1,0 +1,58 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/dumbbell.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-dumbbell.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Dumbbell",
+  "title": "改造前后对比",
+  "data": {
+    "title": "改造前后对比",
+    "items": [
+      {
+        "id": "a1",
+        "label": "首页",
+        "group": "首页",
+        "value": 42
+      },
+      {
+        "id": "a2",
+        "label": "首页",
+        "group": "首页",
+        "value": 68
+      },
+      {
+        "id": "b1",
+        "label": "搜索",
+        "group": "搜索",
+        "value": 55
+      },
+      {
+        "id": "b2",
+        "label": "搜索",
+        "group": "搜索",
+        "value": 61
+      },
+      {
+        "id": "c1",
+        "label": "详情",
+        "group": "详情",
+        "value": 30
+      },
+      {
+        "id": "c2",
+        "label": "详情",
+        "group": "详情",
+        "value": 72
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-dumbbell.png",
+      "format": "png",
+      "bytes": 22590
+    }
+  ]
+}
+--- stderr ---
+

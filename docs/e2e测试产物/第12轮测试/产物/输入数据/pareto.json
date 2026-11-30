@@ -1,0 +1,33 @@
+{
+  "type": "Pareto",
+  "data": {
+    "title": "故障原因分布",
+    "items": [
+      {
+        "id": "p1",
+        "label": "内存泄漏",
+        "value": 42
+      },
+      {
+        "id": "p2",
+        "label": "配置错误",
+        "value": 26
+      },
+      {
+        "id": "p3",
+        "label": "依赖超时",
+        "value": 14
+      },
+      {
+        "id": "p4",
+        "label": "流量激增",
+        "value": 9
+      },
+      {
+        "id": "p5",
+        "label": "其他",
+        "value": 5
+      }
+    ]
+  }
+}

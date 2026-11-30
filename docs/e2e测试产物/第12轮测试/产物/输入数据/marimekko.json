@@ -1,0 +1,32 @@
+{
+  "type": "Marimekko",
+  "data": {
+    "title": "渠道结构构成",
+    "items": [
+      {
+        "id": "a",
+        "label": "自营",
+        "group": "线上",
+        "value": 320
+      },
+      {
+        "id": "b",
+        "label": "经销",
+        "group": "线上",
+        "value": 180
+      },
+      {
+        "id": "c",
+        "label": "直营",
+        "group": "线下",
+        "value": 260
+      },
+      {
+        "id": "d",
+        "label": "加盟",
+        "group": "线下",
+        "value": 140
+      }
+    ]
+  }
+}

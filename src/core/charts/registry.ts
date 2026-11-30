@@ -1,0 +1,244 @@
+import type { ChartContext, ChartDefinition, DataShape } from './definition.js';
+import { processDefinition } from './process.js';
+import { cycleDefinition } from './cycle.js';
+import { pyramidDefinition } from './pyramid.js';
+import { timelineDefinition } from './timeline.js';
+import { tableDefinition } from './table.js';
+import { barDefinition } from './bar.js';
+import { lineDefinition } from './line.js';
+import { areaDefinition } from './area.js';
+import { scatterDefinition } from './scatter.js';
+import { bubbleDefinition } from './bubble.js';
+import { lollipopDefinition } from './lollipop.js';
+import { groupedBarDefinition } from './grouped-bar.js';
+import { waterfallDefinition } from './waterfall.js';
+import { histogramDefinition } from './histogram.js';
+import { boxPlotDefinition } from './box-plot.js';
+import { radarDefinition } from './radar.js';
+import { funnelDefinition } from './funnel.js';
+import { heatmapDefinition } from './heatmap.js';
+import { paretoDefinition } from './pareto.js';
+import { stepLineDefinition } from './step-line.js';
+import { gaugeDefinition } from './gauge.js';
+import { slopeChartDefinition } from './slope-chart.js';
+import { pieDefinition } from './pie.js';
+import { donutDefinition } from './donut.js';
+import { roseDefinition } from './rose.js';
+import { wheelDefinition } from './wheel.js';
+import { flowerDefinition } from './flower.js';
+import { fanDefinition } from './fan.js';
+import { universalDefinition } from './universal.js';
+import { architectureDefinition } from './architecture.js';
+import { orgChartDefinition } from './org-chart.js';
+import { treemapDefinition } from './treemap.js';
+import { sunburstDefinition } from './sunburst.js';
+import { treeHorizontalDefinition } from './tree-horizontal.js';
+import { mindMapDefinition } from './mind-map.js';
+import { dendrogramDefinition } from './dendrogram.js';
+import { icicleDefinition } from './icicle.js';
+import { bubbleHierarchyDefinition } from './bubble-hierarchy.js';
+import { kanbanDefinition } from './kanban.js';
+import { swimlaneDefinition } from './swimlane.js';
+import { swotDefinition } from './swot.js';
+import { arcDiagramDefinition } from './arc-diagram.js';
+import { sequenceDiagramDefinition } from './sequence-diagram.js';
+import { sankeyDefinition } from './sankey.js';
+import { violinDefinition } from './violin.js';
+import { dumbbellDefinition } from './dumbbell.js';
+import { tornadoDefinition } from './tornado.js';
+import { waffleDefinition } from './waffle.js';
+import { kpiCardDefinition } from './kpi-card.js';
+import { progressRingDefinition } from './progress-ring.js';
+import { prosConsDefinition } from './pros-cons.js';
+import { pestDefinition } from './pest.js';
+import { stateMachineDefinition } from './state-machine.js';
+import { erDiagramDefinition } from './er-diagram.js';
+import { networkTopologyDefinition } from './network-topology.js';
+import { quoteCardDefinition } from './quote-card.js';
+import { decisionTreeDefinition } from './decision-tree.js';
+import { featureGridDefinition } from './feature-grid.js';
+import { businessModelCanvasDefinition } from './business-model-canvas.js';
+import { radialBarDefinition } from './radial-bar.js';
+import { chordDefinition } from './chord.js';
+import { stripPlotDefinition } from './strip-plot.js';
+import { populationPyramidDefinition } from './population-pyramid.js';
+import { ganttDefinition } from './gantt.js';
+import { roadmapDefinition } from './roadmap.js';
+import { networkMatrixDefinition } from './network-matrix.js';
+import { stackAreaDefinition } from './stack-area.js';
+import { timelineVerticalDefinition } from './timeline-vertical.js';
+import { multiLineDefinition } from './multi-line.js';
+import { multiRadarDefinition } from './multi-radar.js';
+import { progressListDefinition } from './progress-list.js';
+import { sparklineDefinition } from './sparkline.js';
+import { quadrantDefinition } from './quadrant.js';
+import { bubbleScatterDefinition } from './bubble-scatter.js';
+import { stackedBarDefinition } from './stacked-bar.js';
+import { stackedBarHorizontalDefinition } from './stacked-bar-horizontal.js';
+import { calendarHeatmapDefinition } from './calendar-heatmap.js';
+import { dualAxisDefinition } from './dual-axis.js';
+import { benchmarkDefinition } from './benchmark.js';
+import { fishboneDefinition } from './fishbone.js';
+import { vennDefinition } from './venn.js';
+import { bumpChartDefinition } from './bump-chart.js';
+import { stackedBarPercentDefinition } from './stacked-bar-percent.js';
+import { alluvialDefinition } from './alluvial.js';
+import { cumulativeAreaDefinition } from './cumulative-area.js';
+import { confusionMatrixDefinition } from './confusion-matrix.js';
+import { burndownDefinition } from './burndown.js';
+import { klineDefinition } from './kline.js';
+import { rangeBarDefinition } from './range-bar.js';
+import { compareCardsDefinition } from './compare-cards.js';
+import { priorityMatrixDefinition } from './priority-matrix.js';
+import { dependencyGraphDefinition } from './dependency-graph.js';
+import { milestoneDefinition } from './milestone.js';
+import { honeycombDefinition } from './honeycomb.js';
+import { correlationMatrixDefinition } from './correlation-matrix.js';
+import { divergingBarDefinition } from './diverging-bar.js';
+import { goalBoardDefinition } from './goal-board.js';
+import { bulletChartDefinition } from './bullet-chart.js';
+import { dotPlotDefinition } from './dot-plot.js';
+import { marimekkoDefinition } from './marimekko.js';
+
+/**
+ * 图表类型的事实源。
+ * 类型清单、目录、AI 提示词、MCP/CLI 枚举全部从这里派生 —— 新增类型只需加一个文件。
+ */
+export const CHART_DEFINITIONS = [
+  processDefinition,
+  cycleDefinition,
+  pyramidDefinition,
+  timelineDefinition,
+  tableDefinition,
+  barDefinition,
+  lineDefinition,
+  areaDefinition,
+  scatterDefinition,
+  bubbleDefinition,
+  lollipopDefinition,
+  groupedBarDefinition,
+  waterfallDefinition,
+  histogramDefinition,
+  boxPlotDefinition,
+  radarDefinition,
+  funnelDefinition,
+  heatmapDefinition,
+  paretoDefinition,
+  stepLineDefinition,
+  gaugeDefinition,
+  slopeChartDefinition,
+  pieDefinition,
+  donutDefinition,
+  roseDefinition,
+  wheelDefinition,
+  flowerDefinition,
+  fanDefinition,
+  universalDefinition,
+  architectureDefinition,
+  orgChartDefinition,
+  treemapDefinition,
+  sunburstDefinition,
+  treeHorizontalDefinition,
+  mindMapDefinition,
+  dendrogramDefinition,
+  icicleDefinition,
+  bubbleHierarchyDefinition,
+  kanbanDefinition,
+  swimlaneDefinition,
+  swotDefinition,
+  arcDiagramDefinition,
+  sequenceDiagramDefinition,
+  sankeyDefinition,
+  violinDefinition,
+  dumbbellDefinition,
+  tornadoDefinition,
+  waffleDefinition,
+  kpiCardDefinition,
+  progressRingDefinition,
+  prosConsDefinition,
+  pestDefinition,
+  stateMachineDefinition,
+  erDiagramDefinition,
+  networkTopologyDefinition,
+  quoteCardDefinition,
+  decisionTreeDefinition,
+  featureGridDefinition,
+  businessModelCanvasDefinition,
+  radialBarDefinition,
+  chordDefinition,
+  stripPlotDefinition,
+  populationPyramidDefinition,
+  ganttDefinition,
+  roadmapDefinition,
+  networkMatrixDefinition,
+  stackAreaDefinition,
+  timelineVerticalDefinition,
+  multiLineDefinition,
+  multiRadarDefinition,
+  progressListDefinition,
+  sparklineDefinition,
+  quadrantDefinition,
+  bubbleScatterDefinition,
+  stackedBarDefinition,
+  stackedBarHorizontalDefinition,
+  calendarHeatmapDefinition,
+  dualAxisDefinition,
+  benchmarkDefinition,
+  fishboneDefinition,
+  vennDefinition,
+  bumpChartDefinition,
+  stackedBarPercentDefinition,
+  alluvialDefinition,
+  cumulativeAreaDefinition,
+  confusionMatrixDefinition,
+  burndownDefinition,
+  klineDefinition,
+  rangeBarDefinition,
+  compareCardsDefinition,
+  priorityMatrixDefinition,
+  dependencyGraphDefinition,
+  milestoneDefinition,
+  honeycombDefinition,
+  correlationMatrixDefinition,
+  divergingBarDefinition,
+  goalBoardDefinition,
+  bulletChartDefinition,
+  dotPlotDefinition,
+  marimekkoDefinition,
+] as const;
+
+export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
+
+export const DIAGRAM_TYPES = CHART_DEFINITIONS.map((definition) => definition.type) as DiagramType[];
+
+export const CHARTS: Record<DiagramType, ChartDefinition['render']> = Object.fromEntries(
+  CHART_DEFINITIONS.map((definition) => [definition.type, definition.render]),
+) as Record<DiagramType, ChartDefinition['render']>;
+
+export interface ChartCatalogEntry {
+  type: DiagramType;
+  name: string;
+  use: string;
+  fields: string;
+  dataShape: DataShape;
+}
+
+export const CHART_CATALOG: ChartCatalogEntry[] = CHART_DEFINITIONS.map((definition) => ({
+  type: definition.type,
+  name: definition.name,
+  use: definition.use,
+  fields: definition.fields,
+  dataShape: definition.dataShape,
+}));
+
+export function dataShapeOf(type: DiagramType): DataShape {
+  return CHART_CATALOG.find((entry) => entry.type === type)?.dataShape ?? 'items';
+}
+
+export function renderChart(ctx: ChartContext): string {
+  const renderer = CHARTS[ctx.options.type];
+  if (!renderer) {
+    throw new Error(`No renderer registered for type: ${ctx.options.type}`);
+  }
+  return renderer(ctx);
+}

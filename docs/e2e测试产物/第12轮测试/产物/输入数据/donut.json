@@ -1,0 +1,23 @@
+{
+  "type": "Donut",
+  "data": {
+    "title": "订单构成",
+    "items": [
+      {
+        "id": "d1",
+        "label": "订阅",
+        "value": 128
+      },
+      {
+        "id": "d2",
+        "label": "增值服务",
+        "value": 46
+      },
+      {
+        "id": "d3",
+        "label": "广告",
+        "value": 22
+      }
+    ]
+  }
+}

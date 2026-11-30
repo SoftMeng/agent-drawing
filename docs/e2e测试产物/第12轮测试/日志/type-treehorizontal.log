@@ -1,0 +1,56 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/tree-horizontal.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-treehorizontal.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "TreeHorizontal",
+  "title": "产品能力拆解",
+  "data": {
+    "title": "产品能力拆解",
+    "items": [
+      {
+        "id": "core",
+        "label": "核心能力"
+      },
+      {
+        "id": "onboard",
+        "label": "快速上手",
+        "parentId": "core"
+      },
+      {
+        "id": "template",
+        "label": "模板市场",
+        "parentId": "core"
+      },
+      {
+        "id": "collab",
+        "label": "多人协作",
+        "parentId": "core"
+      },
+      {
+        "id": "review",
+        "label": "代码评审",
+        "parentId": "collab"
+      },
+      {
+        "id": "branch",
+        "label": "分支管理",
+        "parentId": "collab"
+      },
+      {
+        "id": "audit",
+        "label": "操作审计",
+        "parentId": "collab"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-treehorizontal.png",
+      "format": "png",
+      "bytes": 25785
+    }
+  ]
+}
+--- stderr ---
+

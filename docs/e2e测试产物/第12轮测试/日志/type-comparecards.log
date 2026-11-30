@@ -1,0 +1,46 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/compare-cards.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-comparecards.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "CompareCards",
+  "title": "两种部署方案",
+  "data": {
+    "title": "两种部署方案",
+    "items": [
+      {
+        "id": "a",
+        "label": "上线快",
+        "group": "自研",
+        "description": "两周可见效果"
+      },
+      {
+        "id": "b",
+        "label": "成本高",
+        "group": "自研",
+        "description": "需长期维护"
+      },
+      {
+        "id": "c",
+        "label": "上线慢",
+        "group": "采购",
+        "description": "流程走完再上线"
+      },
+      {
+        "id": "d",
+        "label": "成本低",
+        "group": "采购",
+        "description": "按量付费"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-comparecards.png",
+      "format": "png",
+      "bytes": 22592
+    }
+  ]
+}
+--- stderr ---
+

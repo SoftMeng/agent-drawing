@@ -1,0 +1,42 @@
+{
+  "type": "Dendrogram",
+  "data": {
+    "title": "客户分群谱系",
+    "items": [
+      {
+        "id": "all",
+        "label": "全部客户"
+      },
+      {
+        "id": "b2b",
+        "label": "企业客户",
+        "parentId": "all"
+      },
+      {
+        "id": "b2c",
+        "label": "个人客户",
+        "parentId": "all"
+      },
+      {
+        "id": "large",
+        "label": "大型企业",
+        "parentId": "b2b"
+      },
+      {
+        "id": "small",
+        "label": "中小企业",
+        "parentId": "b2b"
+      },
+      {
+        "id": "vip",
+        "label": "高净值",
+        "parentId": "b2c"
+      },
+      {
+        "id": "normal",
+        "label": "普通",
+        "parentId": "b2c"
+      }
+    ]
+  }
+}

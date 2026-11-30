@@ -1,0 +1,43 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/kpi-card.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-kpicard.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "KpiCard",
+  "title": "季度核心指标",
+  "data": {
+    "title": "季度核心指标",
+    "items": [
+      {
+        "id": "a",
+        "label": "月活用户",
+        "value": 1280000,
+        "metric": "128万",
+        "description": "较上季增长 18%"
+      },
+      {
+        "id": "b",
+        "label": "付费转化",
+        "value": 6.4,
+        "metric": "6.4%",
+        "description": "高于目标 1.2pt"
+      },
+      {
+        "id": "c",
+        "label": "客单价",
+        "value": 268,
+        "metric": "￥268",
+        "description": "稳定"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-kpicard.png",
+      "format": "png",
+      "bytes": 31217
+    }
+  ]
+}
+--- stderr ---
+

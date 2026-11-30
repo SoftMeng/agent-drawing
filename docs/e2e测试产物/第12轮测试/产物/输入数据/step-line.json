@@ -1,0 +1,33 @@
+{
+  "type": "StepLine",
+  "data": {
+    "title": "累计部署次数",
+    "items": [
+      {
+        "id": "st1",
+        "label": "1月",
+        "value": 12
+      },
+      {
+        "id": "st2",
+        "label": "2月",
+        "value": 18
+      },
+      {
+        "id": "st3",
+        "label": "3月",
+        "value": 18
+      },
+      {
+        "id": "st4",
+        "label": "4月",
+        "value": 27
+      },
+      {
+        "id": "st5",
+        "label": "5月",
+        "value": 34
+      }
+    ]
+  }
+}

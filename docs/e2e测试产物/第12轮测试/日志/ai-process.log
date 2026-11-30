@@ -1,0 +1,53 @@
+$ node render 我们团队的交付流程分五步：先做需求澄清，再出交互稿，然后开发编码，接着测试验收，最后上线发布。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/AI抽取/ai-process.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Process",
+  "title": "团队交付流程五步走",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "团队交付流程五步走",
+    "items": [
+      {
+        "id": "s1",
+        "label": "需求澄清",
+        "description": "对齐目标与范围"
+      },
+      {
+        "id": "s2",
+        "label": "交互稿设计",
+        "description": "输出交互方案"
+      },
+      {
+        "id": "s3",
+        "label": "开发编码",
+        "description": "实现功能模块"
+      },
+      {
+        "id": "s4",
+        "label": "测试验收",
+        "description": "验证质量标准"
+      },
+      {
+        "id": "s5",
+        "label": "上线发布",
+        "description": "发布并交付"
+      }
+    ],
+    "layout": {
+      "density": "balanced",
+      "direction": "horizontal"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/AI抽取/ai-process.png",
+      "format": "png",
+      "bytes": 40327
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,221 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/architecture.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-architecture.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Architecture",
+  "title": "AI Agent 系统架构",
+  "data": {
+    "title": "AI Agent 系统架构",
+    "items": [],
+    "archData": {
+      "zones": [
+        {
+          "id": "z1",
+          "label": "用户 / 外部系统",
+          "groups": [
+            {
+              "id": "g1",
+              "label": "",
+              "items": [
+                {
+                  "id": "u1",
+                  "label": "用户",
+                  "description": "发起需求"
+                },
+                {
+                  "id": "u2",
+                  "label": "对话界面",
+                  "description": "Web / App"
+                },
+                {
+                  "id": "u3",
+                  "label": "命令行 / API"
+                },
+                {
+                  "id": "u4",
+                  "label": "Webhook 触发"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z2",
+          "label": "AI Agent 核心",
+          "groups": [
+            {
+              "id": "g2",
+              "label": "感知与理解",
+              "items": [
+                {
+                  "id": "p1",
+                  "label": "输入解析"
+                },
+                {
+                  "id": "p2",
+                  "label": "意图识别"
+                },
+                {
+                  "id": "p3",
+                  "label": "上下文理解"
+                },
+                {
+                  "id": "p4",
+                  "label": "信息抽取"
+                }
+              ]
+            },
+            {
+              "id": "g3",
+              "label": "决策与规划",
+              "items": [
+                {
+                  "id": "d1",
+                  "label": "目标理解"
+                },
+                {
+                  "id": "d2",
+                  "label": "任务分解"
+                },
+                {
+                  "id": "d3",
+                  "label": "计划生成"
+                },
+                {
+                  "id": "d4",
+                  "label": "自我反思"
+                }
+              ]
+            },
+            {
+              "id": "g4",
+              "label": "行动执行",
+              "items": [
+                {
+                  "id": "a1",
+                  "label": "工具调用"
+                },
+                {
+                  "id": "a2",
+                  "label": "代码执行"
+                },
+                {
+                  "id": "a3",
+                  "label": "检索查询"
+                },
+                {
+                  "id": "a4",
+                  "label": "生成回复"
+                }
+              ]
+            },
+            {
+              "id": "g5",
+              "label": "记忆系统",
+              "items": [
+                {
+                  "id": "m1",
+                  "label": "短期记忆"
+                },
+                {
+                  "id": "m2",
+                  "label": "长期记忆"
+                },
+                {
+                  "id": "m3",
+                  "label": "知识库"
+                },
+                {
+                  "id": "m4",
+                  "label": "经验记忆"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z3",
+          "label": "外部工具与服务",
+          "groups": [
+            {
+              "id": "g6",
+              "label": "",
+              "items": [
+                {
+                  "id": "t1",
+                  "label": "计算器"
+                },
+                {
+                  "id": "t2",
+                  "label": "文件读写"
+                },
+                {
+                  "id": "t3",
+                  "label": "搜索引擎"
+                },
+                {
+                  "id": "t4",
+                  "label": "代码沙箱"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "id": "b1",
+          "label": "基础设施",
+          "items": [
+            {
+              "id": "i1",
+              "label": "模型服务"
+            },
+            {
+              "id": "i2",
+              "label": "向量数据库"
+            },
+            {
+              "id": "i3",
+              "label": "可观测性"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "u2",
+          "to": "p1",
+          "label": "输入"
+        },
+        {
+          "from": "p4",
+          "to": "d1"
+        },
+        {
+          "from": "d3",
+          "to": "a3"
+        },
+        {
+          "from": "a1",
+          "to": "t1"
+        },
+        {
+          "from": "a4",
+          "to": "u4",
+          "label": "输出"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-architecture.png",
+      "format": "png",
+      "bytes": 96762
+    }
+  ]
+}
+--- stderr ---
+

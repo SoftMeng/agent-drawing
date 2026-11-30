@@ -1,0 +1,57 @@
+{
+  "type": "StateMachine",
+  "data": {
+    "title": "订单状态流转",
+    "items": [],
+    "graphData": {
+      "nodes": [
+        {
+          "id": "created",
+          "label": "待支付",
+          "type": "start"
+        },
+        {
+          "id": "paid",
+          "label": "已支付",
+          "type": "process"
+        },
+        {
+          "id": "check",
+          "label": "是否退款",
+          "type": "decision"
+        },
+        {
+          "id": "refund",
+          "label": "已退款",
+          "type": "end"
+        },
+        {
+          "id": "done",
+          "label": "已完成",
+          "type": "end"
+        }
+      ],
+      "edges": [
+        {
+          "from": "created",
+          "to": "paid",
+          "label": "支付"
+        },
+        {
+          "from": "paid",
+          "to": "check"
+        },
+        {
+          "from": "check",
+          "to": "refund",
+          "label": "申请退款"
+        },
+        {
+          "from": "check",
+          "to": "done",
+          "label": "确认收货"
+        }
+      ]
+    }
+  }
+}

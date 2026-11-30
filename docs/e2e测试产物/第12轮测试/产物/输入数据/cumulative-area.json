@@ -1,0 +1,28 @@
+{
+  "type": "CumulativeArea",
+  "data": {
+    "title": "累计交付量",
+    "items": [
+      {
+        "id": "a",
+        "label": "第1周",
+        "value": 18
+      },
+      {
+        "id": "b",
+        "label": "第2周",
+        "value": 26
+      },
+      {
+        "id": "c",
+        "label": "第3周",
+        "value": 34
+      },
+      {
+        "id": "d",
+        "label": "第4周",
+        "value": 42
+      }
+    ]
+  }
+}

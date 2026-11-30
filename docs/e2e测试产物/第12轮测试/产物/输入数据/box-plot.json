@@ -1,0 +1,56 @@
+{
+  "type": "BoxPlot",
+  "data": {
+    "title": "各版本交付时长（天）",
+    "items": [
+      {
+        "id": "x1",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 12
+      },
+      {
+        "id": "x2",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 15
+      },
+      {
+        "id": "x3",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 19
+      },
+      {
+        "id": "x4",
+        "label": "交付",
+        "group": "v1.0",
+        "value": 24
+      },
+      {
+        "id": "x5",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 8
+      },
+      {
+        "id": "x6",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 9
+      },
+      {
+        "id": "x7",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 11
+      },
+      {
+        "id": "x8",
+        "label": "交付",
+        "group": "v2.0",
+        "value": 13
+      }
+    ]
+  }
+}

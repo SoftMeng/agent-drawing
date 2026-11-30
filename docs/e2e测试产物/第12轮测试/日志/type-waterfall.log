@@ -1,0 +1,42 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/waterfall.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-waterfall.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Waterfall",
+  "title": "利润构成（万元）",
+  "data": {
+    "title": "利润构成（万元）",
+    "items": [
+      {
+        "id": "w1",
+        "label": "营收",
+        "value": 320
+      },
+      {
+        "id": "w2",
+        "label": "成本",
+        "value": -140
+      },
+      {
+        "id": "w3",
+        "label": "费用",
+        "value": -62
+      },
+      {
+        "id": "w4",
+        "label": "其他",
+        "value": 18
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-waterfall.png",
+      "format": "png",
+      "bytes": 21627
+    }
+  ]
+}
+--- stderr ---
+

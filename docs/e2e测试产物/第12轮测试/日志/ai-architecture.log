@@ -1,0 +1,301 @@
+$ node render 画一张 AI Agent 系统架构图：左边是用户与外部系统，中间是 AI Agent 核心（内含感知与理解、决策与规划、行动执行、记忆系统四个分组），右边是外部工具与服务，底部横跨一整条基础设施层。 -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/AI抽取/ai-architecture.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Architecture",
+  "title": "AI Agent 系统架构",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "AI Agent 系统架构",
+    "items": [],
+    "archData": {
+      "zones": [
+        {
+          "id": "z-user",
+          "label": "用户与外部系统",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "g-input",
+              "label": "用户接入",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-user",
+                  "label": "最终用户",
+                  "icon": "user"
+                },
+                {
+                  "id": "i-chat",
+                  "label": "对话入口",
+                  "icon": "message-square"
+                },
+                {
+                  "id": "i-ui",
+                  "label": "业务前端",
+                  "icon": "app-window"
+                }
+              ]
+            },
+            {
+              "id": "g-ext",
+              "label": "外部系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-erp",
+                  "label": "ERP 系统",
+                  "icon": "plug"
+                },
+                {
+                  "id": "i-pay",
+                  "label": "支付网关",
+                  "icon": "credit-card"
+                },
+                {
+                  "id": "i-email",
+                  "label": "邮件短信",
+                  "icon": "mail"
+                },
+                {
+                  "id": "i-crm",
+                  "label": "CRM 系统",
+                  "icon": "git-branch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z-agent",
+          "label": "AI Agent 核心",
+          "columns": 2,
+          "groups": [
+            {
+              "id": "g-perceive",
+              "label": "感知与理解",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-sense",
+                  "label": "多模态感知",
+                  "icon": "eye"
+                },
+                {
+                  "id": "i-understand",
+                  "label": "语义理解",
+                  "icon": "brain"
+                },
+                {
+                  "id": "i-retrieve",
+                  "label": "知识检索",
+                  "icon": "search"
+                }
+              ]
+            },
+            {
+              "id": "g-decide",
+              "label": "决策与规划",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-goal",
+                  "label": "目标设定",
+                  "icon": "target"
+                },
+                {
+                  "id": "i-plan",
+                  "label": "任务规划",
+                  "icon": "route"
+                },
+                {
+                  "id": "i-decide",
+                  "label": "推理决策",
+                  "icon": "git-branch"
+                }
+              ]
+            },
+            {
+              "id": "g-action",
+              "label": "行动执行",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-tool-call",
+                  "label": "工具调用",
+                  "icon": "wrench"
+                },
+                {
+                  "id": "i-exec",
+                  "label": "流程编排",
+                  "icon": "workflow"
+                },
+                {
+                  "id": "i-selfcheck",
+                  "label": "执行校验",
+                  "icon": "refresh-cw"
+                }
+              ]
+            },
+            {
+              "id": "g-memory",
+              "label": "记忆系统",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-short",
+                  "label": "短期记忆",
+                  "icon": "database"
+                },
+                {
+                  "id": "i-long",
+                  "label": "长期知识",
+                  "icon": "book-open"
+                },
+                {
+                  "id": "i-episode",
+                  "label": "经验反思",
+                  "icon": "history"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "z-tool",
+          "label": "外部工具与服务",
+          "columns": 1,
+          "groups": [
+            {
+              "id": "g-tools",
+              "label": "工具集",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-mcp",
+                  "label": "MCP 工具集",
+                  "icon": "wrench"
+                },
+                {
+                  "id": "i-web",
+                  "label": "网页搜索",
+                  "icon": "globe"
+                },
+                {
+                  "id": "i-code",
+                  "label": "代码执行器",
+                  "icon": "code-2"
+                }
+              ]
+            },
+            {
+              "id": "g-models",
+              "label": "模型服务",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-llm",
+                  "label": "大语言模型",
+                  "icon": "cpu"
+                },
+                {
+                  "id": "i-embed",
+                  "label": "向量模型",
+                  "icon": "box"
+                },
+                {
+                  "id": "i-multimodal",
+                  "label": "多模态模型",
+                  "icon": "brain-circuit"
+                }
+              ]
+            },
+            {
+              "id": "g-api",
+              "label": "知识与接口",
+              "columns": 1,
+              "items": [
+                {
+                  "id": "i-api",
+                  "label": "第三方 API",
+                  "icon": "plug-zap"
+                },
+                {
+                  "id": "i-rag",
+                  "label": "RAG 知识库",
+                  "icon": "database"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "id": "infra",
+          "label": "基础设施层",
+          "items": [
+            {
+              "id": "inf-compute",
+              "label": "算力资源",
+              "icon": "server"
+            },
+            {
+              "id": "inf-storage",
+              "label": "数据与存储",
+              "icon": "database"
+            },
+            {
+              "id": "inf-cloud",
+              "label": "云原生平台",
+              "icon": "cloud"
+            },
+            {
+              "id": "inf-sec",
+              "label": "安全与合规",
+              "icon": "shield-check"
+            },
+            {
+              "id": "inf-obs",
+              "label": "可观测性",
+              "icon": "activity"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "z-user",
+          "to": "z-agent",
+          "label": "请求接入"
+        },
+        {
+          "from": "z-agent",
+          "to": "z-user",
+          "label": "结果返回"
+        },
+        {
+          "from": "z-agent",
+          "to": "z-tool",
+          "label": "调用工具"
+        },
+        {
+          "from": "z-tool",
+          "to": "z-agent",
+          "label": "回传数据"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/AI抽取/ai-architecture.png",
+      "format": "png",
+      "bytes": 97649
+    }
+  ]
+}
+--- stderr ---
+

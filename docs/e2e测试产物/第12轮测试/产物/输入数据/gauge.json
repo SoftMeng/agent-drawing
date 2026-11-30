@@ -1,0 +1,13 @@
+{
+  "type": "Gauge",
+  "data": {
+    "title": "季度目标完成度",
+    "items": [
+      {
+        "id": "g1",
+        "label": "已完成",
+        "value": 78
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/edge-mixed-script.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/边界与错误/edge-mixed-script.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Process",
+  "title": "中英混排 Mixed Script Test",
+  "data": {
+    "title": "中英混排 Mixed Script Test",
+    "items": [
+      {
+        "id": "a",
+        "label": "需求澄清",
+        "description": "Requirement clarification"
+      },
+      {
+        "id": "b",
+        "label": "Design",
+        "description": "交互稿与视觉规范"
+      },
+      {
+        "id": "c",
+        "label": "开发编码",
+        "description": "Implementation"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/边界与错误/edge-mixed-script.png",
+      "format": "png",
+      "bytes": 28117
+    }
+  ]
+}
+--- stderr ---
+

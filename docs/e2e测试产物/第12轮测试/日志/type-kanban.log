@@ -1,0 +1,47 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/kanban.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-kanban.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Kanban",
+  "title": "迭代看板",
+  "data": {
+    "title": "迭代看板",
+    "items": [
+      {
+        "id": "a",
+        "label": "梳理需求",
+        "group": "待办"
+      },
+      {
+        "id": "b",
+        "label": "补充用例",
+        "group": "待办"
+      },
+      {
+        "id": "c",
+        "label": "接口联调",
+        "group": "进行中"
+      },
+      {
+        "id": "d",
+        "label": "回归测试",
+        "group": "已完成"
+      },
+      {
+        "id": "e",
+        "label": "发布上线",
+        "group": "已完成"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-kanban.png",
+      "format": "png",
+      "bytes": 29172
+    }
+  ]
+}
+--- stderr ---
+

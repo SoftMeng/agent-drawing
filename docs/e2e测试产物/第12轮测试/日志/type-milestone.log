@@ -1,0 +1,45 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/输入数据/milestone.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-milestone.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Milestone",
+  "title": "版本交付节奏",
+  "data": {
+    "title": "版本交付节奏",
+    "items": [
+      {
+        "id": "a",
+        "label": "需求冻结",
+        "group": "2026 Q1",
+        "value": 100
+      },
+      {
+        "id": "b",
+        "label": "灰度发布",
+        "group": "2026 Q2",
+        "value": 60
+      },
+      {
+        "id": "c",
+        "label": "全量上线",
+        "group": "2026 Q3",
+        "value": 20
+      },
+      {
+        "id": "d",
+        "label": "能力开放",
+        "group": "2026 Q4"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/图表类型/type-milestone.png",
+      "format": "png",
+      "bytes": 20476
+    }
+  ]
+}
+--- stderr ---
+

@@ -1,0 +1,1782 @@
+import type { DiagramData } from '../../src/core/types.js';
+import type { DiagramType } from '../../src/core/charts/registry.js';
+
+export interface Fixture {
+  file: string;
+  data: DiagramData;
+}
+
+export const TYPE_FIXTURES: Record<DiagramType, Fixture> = {
+  Process: {
+    file: 'process.json',
+    data: {
+      title: '产品开发生命周期',
+      items: [
+        { id: 'a', label: '构思', description: '梳理核心场景' },
+        { id: 'b', label: '设计', description: '产出交互原型' },
+        { id: 'c', label: '开发', description: '编写核心代码' },
+        { id: 'd', label: '测试', description: 'QA 与缺陷修复' },
+        { id: 'e', label: '部署', description: '灰度发布上线' },
+      ],
+    },
+  },
+  Cycle: {
+    file: 'cycle.json',
+    data: {
+      title: '持续迭代闭环',
+      items: [
+        { id: 'a', label: '计划' },
+        { id: 'b', label: '构建' },
+        { id: 'c', label: '测试' },
+        { id: 'd', label: '发布' },
+        { id: 'e', label: '回顾' },
+      ],
+    },
+  },
+  Pyramid: {
+    file: 'pyramid.json',
+    data: {
+      title: '用户价值金字塔',
+      items: [
+        { id: 'a', label: '品牌心智', description: '成为首选' },
+        { id: 'b', label: '核心功能', description: '解决关键问题' },
+        { id: 'c', label: '易用体验', description: '低门槛上手' },
+        { id: 'd', label: '基础能力', description: '稳定可用' },
+      ],
+    },
+  },
+  Timeline: {
+    file: 'timeline.json',
+    data: {
+      title: '2026 路线图',
+      items: [
+        { id: 'a', label: 'Q1', description: '基础平台上线' },
+        { id: 'b', label: 'Q2', description: '核心功能交付' },
+        { id: 'c', label: 'Q3', description: '生态伙伴接入' },
+        { id: 'd', label: 'Q4', description: '规模化增长' },
+      ],
+    },
+  },
+  Table: {
+    file: 'table.json',
+    data: {
+      title: '方案对比',
+      items: [],
+      tableData: {
+        headers: ['维度', '方案 A', '方案 B'],
+        rows: [
+          ['性能', '优秀', '一般'],
+          ['成本', '较高', '较低'],
+          ['落地周期', '6 周', '3 周'],
+        ],
+      },
+    },
+  },
+  Bar: {
+    file: 'bar.json',
+    data: {
+      title: '季度营收（万元）',
+      items: [
+        { id: 'a', label: 'Q1', value: 128 },
+        { id: 'b', label: 'Q2', value: 214 },
+        { id: 'c', label: 'Q3', value: 302 },
+        { id: 'd', label: 'Q4', value: 276 },
+      ],
+    },
+  },
+  Line: {
+    file: 'line.json',
+    data: {
+      title: '月度活跃用户（千）',
+      items: [
+        { id: 'm1', label: '1月', value: 128 },
+        { id: 'm2', label: '2月', value: 164 },
+        { id: 'm3', label: '3月', value: 151 },
+        { id: 'm4', label: '4月', value: 218 },
+        { id: 'm5', label: '5月', value: 246 },
+        { id: 'm6', label: '6月', value: 293 },
+      ],
+    },
+  },
+  Area: {
+    file: 'area.json',
+    data: {
+      title: '月度活跃用户（千）',
+      items: [
+        { id: 'm1', label: '1月', value: 128 },
+        { id: 'm2', label: '2月', value: 164 },
+        { id: 'm3', label: '3月', value: 151 },
+        { id: 'm4', label: '4月', value: 218 },
+        { id: 'm5', label: '5月', value: 246 },
+        { id: 'm6', label: '6月', value: 293 },
+      ],
+    },
+  },
+  Scatter: {
+    file: 'scatter.json',
+    data: {
+      title: '投放与转化',
+      items: [
+        { id: 's1', label: 'A', value: 12 },
+        { id: 's2', label: 'B', value: 28 },
+        { id: 's3', label: 'C', value: 19 },
+        { id: 's4', label: 'D', value: 41 },
+        { id: 's5', label: 'E', value: 33 },
+      ],
+    },
+  },
+  Bubble: {
+    file: 'bubble.json',
+    data: {
+      title: '渠道体量',
+      items: [
+        { id: 'b1', label: '搜索', value: 320 },
+        { id: 'b2', label: '信息流', value: 780 },
+        { id: 'b3', label: '社群', value: 140 },
+        { id: 'b4', label: '短视频', value: 560 },
+      ],
+    },
+  },
+  Lollipop: {
+    file: 'lollipop.json',
+    data: {
+      title: '满意度评分',
+      items: [
+        { id: 'l1', label: '交付', value: 86 },
+        { id: 'l2', label: '支持', value: 74 },
+        { id: 'l3', label: '价格', value: 68 },
+        { id: 'l4', label: '易用', value: 91 },
+      ],
+    },
+  },
+  GroupedBar: {
+    file: 'grouped-bar.json',
+    data: {
+      title: '各渠道季度营收（万元）',
+      items: [
+        { id: 'g1', label: '线上', group: 'Q1', value: 128 },
+        { id: 'g2', label: '门店', group: 'Q1', value: 86 },
+        { id: 'g3', label: '线上', group: 'Q2', value: 152 },
+        { id: 'g4', label: '门店', group: 'Q2', value: 94 },
+        { id: 'g5', label: '线上', group: 'Q3', value: 176 },
+        { id: 'g6', label: '门店', group: 'Q3', value: 103 },
+      ],
+    },
+  },
+  StackedBar: {
+    file: 'stacked-bar.json',
+    data: {
+      title: '收入构成（万元）',
+      items: [
+        { id: 's1', label: '订阅', group: 'Q1', value: 128 },
+        { id: 's2', label: '增值', group: 'Q1', value: 46 },
+        { id: 's3', label: '订阅', group: 'Q2', value: 152 },
+        { id: 's4', label: '增值', group: 'Q2', value: 58 },
+        { id: 's5', label: '订阅', group: 'Q3', value: 176 },
+        { id: 's6', label: '增值', group: 'Q3', value: 71 },
+      ],
+    },
+  },
+  Waterfall: {
+    file: 'waterfall.json',
+    data: {
+      title: '利润构成（万元）',
+      items: [
+        { id: 'w1', label: '营收', value: 320 },
+        { id: 'w2', label: '成本', value: -140 },
+        { id: 'w3', label: '费用', value: -62 },
+        { id: 'w4', label: '其他', value: 18 },
+      ],
+    },
+  },
+  Histogram: {
+    file: 'histogram.json',
+    data: {
+      title: '订单金额分布',
+      items: [
+        { id: 'h1', label: '订单', value: 23 },
+        { id: 'h2', label: '订单', value: 41 },
+        { id: 'h3', label: '订单', value: 58 },
+        { id: 'h4', label: '订单', value: 72 },
+        { id: 'h5', label: '订单', value: 96 },
+        { id: 'h6', label: '订单', value: 118 },
+      ],
+    },
+  },
+  BoxPlot: {
+    file: 'box-plot.json',
+    data: {
+      title: '各版本交付时长（天）',
+      items: [
+        { id: 'x1', label: '交付', group: 'v1.0', value: 12 },
+        { id: 'x2', label: '交付', group: 'v1.0', value: 15 },
+        { id: 'x3', label: '交付', group: 'v1.0', value: 19 },
+        { id: 'x4', label: '交付', group: 'v1.0', value: 24 },
+        { id: 'x5', label: '交付', group: 'v2.0', value: 8 },
+        { id: 'x6', label: '交付', group: 'v2.0', value: 9 },
+        { id: 'x7', label: '交付', group: 'v2.0', value: 11 },
+        { id: 'x8', label: '交付', group: 'v2.0', value: 13 },
+      ],
+    },
+  },
+  Radar: {
+    file: 'radar.json',
+    data: {
+      title: '平台能力画像',
+      items: [
+        { id: 'r1', label: '性能', value: 82 },
+        { id: 'r2', label: '稳定性', value: 91 },
+        { id: 'r3', label: '易用性', value: 74 },
+        { id: 'r4', label: '扩展性', value: 66 },
+        { id: 'r5', label: '生态', value: 78 },
+      ],
+    },
+  },
+  Funnel: {
+    file: 'funnel.json',
+    data: {
+      title: '注册转化',
+      items: [
+        { id: 'f1', label: '访问', value: 10000 },
+        { id: 'f2', label: '注册', value: 3200 },
+        { id: 'f3', label: '激活', value: 1480 },
+        { id: 'f4', label: '付费', value: 420 },
+      ],
+    },
+  },
+  Heatmap: {
+    file: 'heatmap.json',
+    data: {
+      title: '各环节活跃度',
+      items: [
+        { id: 'q1', label: '周一', group: '上午', value: 32 },
+        { id: 'q2', label: '周二', group: '上午', value: 48 },
+        { id: 'q3', label: '周三', group: '上午', value: 56 },
+        { id: 'q4', label: '周一', group: '下午', value: 41 },
+        { id: 'q5', label: '周二', group: '下午', value: 62 },
+        { id: 'q6', label: '周三', group: '下午', value: 74 },
+      ],
+    },
+  },
+  Pareto: {
+    file: 'pareto.json',
+    data: {
+      title: '故障原因分布',
+      items: [
+        { id: 'p1', label: '内存泄漏', value: 42 },
+        { id: 'p2', label: '配置错误', value: 26 },
+        { id: 'p3', label: '依赖超时', value: 14 },
+        { id: 'p4', label: '流量激增', value: 9 },
+        { id: 'p5', label: '其他', value: 5 },
+      ],
+    },
+  },
+  StepLine: {
+    file: 'step-line.json',
+    data: {
+      title: '累计部署次数',
+      items: [
+        { id: 'st1', label: '1月', value: 12 },
+        { id: 'st2', label: '2月', value: 18 },
+        { id: 'st3', label: '3月', value: 18 },
+        { id: 'st4', label: '4月', value: 27 },
+        { id: 'st5', label: '5月', value: 34 },
+      ],
+    },
+  },
+  Gauge: {
+    file: 'gauge.json',
+    data: {
+      title: '季度目标完成度',
+      items: [{ id: 'g1', label: '已完成', value: 78 }],
+    },
+  },
+  SlopeChart: {
+    file: 'slope-chart.json',
+    data: {
+      title: '渠道排名变化',
+      items: [
+        { id: 's1', label: '上半年', group: '搜索', value: 62 },
+        { id: 's2', label: '下半年', group: '搜索', value: 48 },
+        { id: 's3', label: '上半年', group: '信息流', value: 41 },
+        { id: 's4', label: '下半年', group: '信息流', value: 67 },
+        { id: 's5', label: '上半年', group: '社群', value: 28 },
+        { id: 's6', label: '下半年', group: '社群', value: 31 },
+      ],
+    },
+  },
+  Pie: {
+    file: 'pie.json',
+    data: {
+      title: '流量来源占比',
+      items: [
+        { id: 'p1', label: '自然搜索', value: 42 },
+        { id: 'p2', label: '付费广告', value: 26 },
+        { id: 'p3', label: '社交媒体', value: 18 },
+        { id: 'p4', label: '直接访问', value: 14 },
+      ],
+    },
+  },
+  Donut: {
+    file: 'donut.json',
+    data: {
+      title: '订单构成',
+      items: [
+        { id: 'd1', label: '订阅', value: 128 },
+        { id: 'd2', label: '增值服务', value: 46 },
+        { id: 'd3', label: '广告', value: 22 },
+      ],
+    },
+  },
+  Rose: {
+    file: 'rose.json',
+    data: {
+      title: '各业务线规模',
+      items: [
+        { id: 'r1', label: '云服务', value: 96 },
+        { id: 'r2', label: '数据服务', value: 54 },
+        { id: 'r3', label: '安全服务', value: 32 },
+        { id: 'r4', label: '咨询', value: 14 },
+      ],
+    },
+  },
+  Wheel: {
+    file: 'wheel.json',
+    data: {
+      title: '核心能力',
+      items: [
+        { id: 'w1', label: '接入', value: 30 },
+        { id: 'w2', label: '推理', value: 26 },
+        { id: 'w3', label: '工具', value: 22 },
+        { id: 'w4', label: '记忆', value: 12 },
+        { id: 'w5', label: '评估', value: 10 },
+      ],
+    },
+  },
+  Flower: {
+    file: 'flower.json',
+    data: {
+      title: '增长引擎',
+      items: [
+        { id: 'fl1', label: '内容', value: 88 },
+        { id: 'fl2', label: '渠道', value: 64 },
+        { id: 'fl3', label: '口碑', value: 42 },
+        { id: 'fl4', label: '合作', value: 26 },
+      ],
+    },
+  },
+  Fan: {
+    file: 'fan.json',
+    data: {
+      title: '核心能力拆解',
+      items: [
+        { id: 'a', label: '数据接入', description: '统一采集通道' },
+        { id: 'b', label: '模型推理', description: '低延迟推理' },
+        { id: 'c', label: '效果评估', description: '离线在线双轨' },
+        { id: 'd', label: '成本控制', description: '多级缓存降本' },
+        { id: 'e', label: '安全合规', description: '端到端加密' },
+      ],
+    },
+  },
+  Universal: {
+    file: 'universal.json',
+    data: {
+      title: '订单处理流程',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'n1', label: '用户下单', type: 'start' },
+          { id: 'n2', label: '库存校验' },
+          { id: 'n3', label: '库存充足?', type: 'decision' },
+          { id: 'n4', label: '扣减库存' },
+          { id: 'n5', label: '支付网关', type: 'process' },
+          { id: 'n6', label: '订单完成', type: 'end' },
+          { id: 'n7', label: '通知补货' },
+        ],
+        edges: [
+          { from: 'n1', to: 'n2' },
+          { from: 'n2', to: 'n3' },
+          { from: 'n3', to: 'n4', label: '是' },
+          { from: 'n3', to: 'n7', label: '否' },
+          { from: 'n4', to: 'n5' },
+          { from: 'n5', to: 'n6' },
+        ],
+      },
+    },
+  },
+  Architecture: {
+    file: 'architecture.json',
+    data: {
+      title: 'AI Agent 系统架构',
+      items: [],
+      archData: {
+        zones: [
+          {
+            id: 'z1',
+            label: '用户 / 外部系统',
+            groups: [
+              {
+                id: 'g1',
+                label: '',
+                items: [
+                  { id: 'u1', label: '用户', description: '发起需求' },
+                  { id: 'u2', label: '对话界面', description: 'Web / App' },
+                  { id: 'u3', label: '命令行 / API' },
+                  { id: 'u4', label: 'Webhook 触发' },
+                ],
+              },
+            ],
+          },
+          {
+            id: 'z2',
+            label: 'AI Agent 核心',
+            groups: [
+              {
+                id: 'g2',
+                label: '感知与理解',
+                items: [
+                  { id: 'p1', label: '输入解析' },
+                  { id: 'p2', label: '意图识别' },
+                  { id: 'p3', label: '上下文理解' },
+                  { id: 'p4', label: '信息抽取' },
+                ],
+              },
+              {
+                id: 'g3',
+                label: '决策与规划',
+                items: [
+                  { id: 'd1', label: '目标理解' },
+                  { id: 'd2', label: '任务分解' },
+                  { id: 'd3', label: '计划生成' },
+                  { id: 'd4', label: '自我反思' },
+                ],
+              },
+              {
+                id: 'g4',
+                label: '行动执行',
+                items: [
+                  { id: 'a1', label: '工具调用' },
+                  { id: 'a2', label: '代码执行' },
+                  { id: 'a3', label: '检索查询' },
+                  { id: 'a4', label: '生成回复' },
+                ],
+              },
+              {
+                id: 'g5',
+                label: '记忆系统',
+                items: [
+                  { id: 'm1', label: '短期记忆' },
+                  { id: 'm2', label: '长期记忆' },
+                  { id: 'm3', label: '知识库' },
+                  { id: 'm4', label: '经验记忆' },
+                ],
+              },
+            ],
+          },
+          {
+            id: 'z3',
+            label: '外部工具与服务',
+            groups: [
+              {
+                id: 'g6',
+                label: '',
+                items: [
+                  { id: 't1', label: '计算器' },
+                  { id: 't2', label: '文件读写' },
+                  { id: 't3', label: '搜索引擎' },
+                  { id: 't4', label: '代码沙箱' },
+                ],
+              },
+            ],
+          },
+        ],
+        bands: [
+          {
+            id: 'b1',
+            label: '基础设施',
+            items: [
+              { id: 'i1', label: '模型服务' },
+              { id: 'i2', label: '向量数据库' },
+              { id: 'i3', label: '可观测性' },
+            ],
+          },
+        ],
+        edges: [
+          { from: 'u2', to: 'p1', label: '输入' },
+          { from: 'p4', to: 'd1' },
+          { from: 'd3', to: 'a3' },
+          { from: 'a1', to: 't1' },
+          { from: 'a4', to: 'u4', label: '输出' },
+        ],
+      },
+    },
+  },
+  OrgChart: {
+    file: 'org-chart.json',
+    data: {
+      title: '组织架构',
+      items: [
+        { id: 'ceo', label: '首席执行官', description: '战略与组织' },
+        { id: 'cto', label: '技术负责人', parentId: 'ceo' },
+        { id: 'cfo', label: '财务负责人', parentId: 'ceo' },
+        { id: 'platform', label: '平台研发', parentId: 'cto' },
+        { id: 'ai', label: 'AI 研发', parentId: 'cto' },
+        { id: 'hr', label: '人力资源', parentId: 'cfo' },
+        { id: 'fin', label: '财务核算', parentId: 'cfo' },
+      ],
+    },
+  },
+  Treemap: {
+    file: 'treemap.json',
+    data: {
+      title: '研发投入构成',
+      items: [
+        { id: 'eng', label: '研发', value: 60 },
+        { id: 'platform', label: '平台', parentId: 'eng', value: 30 },
+        { id: 'ai', label: '算法', parentId: 'eng', value: 30 },
+        { id: 'ops', label: '运维', parentId: 'eng', value: 40 },
+        { id: 'product', label: '产品', value: 25 },
+        { id: 'design', label: '设计', parentId: 'product', value: 15 },
+        { id: 'pm', label: '产品经理', parentId: 'product', value: 10 },
+        { id: 'market', label: '市场', value: 15 },
+      ],
+    },
+  },
+  Sunburst: {
+    file: 'sunburst.json',
+    data: {
+      title: '知识体系分布',
+      items: [
+        { id: 'tech', label: '技术' },
+        { id: 'lang', label: '编程语言', parentId: 'tech' },
+        { id: 'ts', label: 'TypeScript', parentId: 'lang' },
+        { id: 'rust', label: 'Rust', parentId: 'lang' },
+        { id: 'arch', label: '架构', parentId: 'tech' },
+        { id: 'design', label: '架构设计', parentId: 'arch' },
+        { id: 'biz', label: '业务' },
+        { id: 'growth', label: '增长', parentId: 'biz' },
+        { id: 'product', label: '产品', parentId: 'biz' },
+      ],
+    },
+  },
+  TreeHorizontal: {
+    file: 'tree-horizontal.json',
+    data: {
+      title: '产品能力拆解',
+      items: [
+        { id: 'core', label: '核心能力' },
+        { id: 'onboard', label: '快速上手', parentId: 'core' },
+        { id: 'template', label: '模板市场', parentId: 'core' },
+        { id: 'collab', label: '多人协作', parentId: 'core' },
+        { id: 'review', label: '代码评审', parentId: 'collab' },
+        { id: 'branch', label: '分支管理', parentId: 'collab' },
+        { id: 'audit', label: '操作审计', parentId: 'collab' },
+      ],
+    },
+  },
+  MindMap: {
+    file: 'mind-map.json',
+    data: {
+      title: '新品上市思路',
+      items: [
+        { id: 'launch', label: '新品上市' },
+        { id: 'position', label: '定位', parentId: 'launch' },
+        { id: 'audience', label: '目标人群', parentId: 'launch' },
+        { id: 'channel', label: '渠道', parentId: 'launch' },
+        { id: 'price', label: '定价', parentId: 'launch' },
+        { id: 'young', label: '年轻用户', parentId: 'audience' },
+        { id: 'pro', label: '专业用户', parentId: 'audience' },
+        { id: 'online', label: '线上', parentId: 'channel' },
+        { id: 'offline', label: '线下', parentId: 'channel' },
+      ],
+    },
+  },
+  Dendrogram: {
+    file: 'dendrogram.json',
+    data: {
+      title: '客户分群谱系',
+      items: [
+        { id: 'all', label: '全部客户' },
+        { id: 'b2b', label: '企业客户', parentId: 'all' },
+        { id: 'b2c', label: '个人客户', parentId: 'all' },
+        { id: 'large', label: '大型企业', parentId: 'b2b' },
+        { id: 'small', label: '中小企业', parentId: 'b2b' },
+        { id: 'vip', label: '高净值', parentId: 'b2c' },
+        { id: 'normal', label: '普通', parentId: 'b2c' },
+      ],
+    },
+  },
+  Icicle: {
+    file: 'icicle.json',
+    data: {
+      title: '成本结构分解',
+      items: [
+        { id: 'cost', label: '总成本', value: 100 },
+        { id: 'rd', label: '研发', parentId: 'cost', value: 45 },
+        { id: 'sales', label: '销售', parentId: 'cost', value: 30 },
+        { id: 'ops', label: '运营', parentId: 'cost', value: 25 },
+        { id: 'salary', label: '人力', parentId: 'rd', value: 28 },
+        { id: 'tool', label: '工具', parentId: 'rd', value: 17 },
+        { id: 'ad', label: '广告', parentId: 'sales', value: 18 },
+        { id: 'agent', label: '渠道', parentId: 'sales', value: 12 },
+        { id: 'host', label: '托管', parentId: 'ops', value: 15 },
+        { id: 'other', label: '其他', parentId: 'ops', value: 10 },
+      ],
+    },
+  },
+  BubbleHierarchy: {
+    file: 'bubble-hierarchy.json',
+    data: {
+      title: '业务盘子构成',
+      items: [
+        { id: 'biz', label: '业务盘子', value: 100 },
+        { id: 'core', label: '核心业务', parentId: 'biz', value: 60 },
+        { id: 'growth', label: '增长业务', parentId: 'biz', value: 40 },
+        { id: 'cloud', label: '云服务', parentId: 'core', value: 34 },
+        { id: 'data', label: '数据服务', parentId: 'core', value: 26 },
+        { id: 'saas', label: 'SaaS 订阅', parentId: 'growth', value: 22 },
+        { id: 'market', label: '市场服务', parentId: 'growth', value: 18 },
+      ],
+    },
+  },
+  Kanban: {
+    file: 'kanban.json',
+    data: {
+      title: '迭代看板',
+      items: [
+        { id: 'a', label: '梳理需求', group: '待办' },
+        { id: 'b', label: '补充用例', group: '待办' },
+        { id: 'c', label: '接口联调', group: '进行中' },
+        { id: 'd', label: '回归测试', group: '已完成' },
+        { id: 'e', label: '发布上线', group: '已完成' },
+      ],
+    },
+  },
+  Swimlane: {
+    file: 'swimlane.json',
+    data: {
+      title: '报销审批流程',
+      items: [
+        { id: 'a', label: '提交申请', group: '员工' },
+        { id: 'b', label: '主管审批', group: '主管' },
+        { id: 'c', label: '财务复核', group: '财务' },
+        { id: 'd', label: '出纳付款', group: '财务' },
+        { id: 'e', label: '归档', group: '员工' },
+      ],
+    },
+  },
+  Swot: {
+    file: 'swot.json',
+    data: {
+      title: '产品 SWOT 分析',
+      items: [
+        { id: 's1', label: '上线快', group: '优势' },
+        { id: 's2', label: '体验轻', group: '优势' },
+        { id: 'w1', label: '生态少', group: '劣势' },
+        { id: 'o1', label: 'AI 需求旺', group: '机会' },
+        { id: 't1', label: '大厂入场', group: '威胁' },
+        { id: 't2', label: '获客成本高', group: '威胁' },
+      ],
+    },
+  },
+  ArcDiagram: {
+    file: 'arc-diagram.json',
+    data: {
+      title: '用户兴趣关联',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'a', label: '户外' },
+          { id: 'b', label: '摄影' },
+          { id: 'c', label: '露营' },
+          { id: 'd', label: '徒步' },
+        ],
+        edges: [
+          { from: 'a', to: 'b' },
+          { from: 'a', to: 'c' },
+          { from: 'b', to: 'd' },
+          { from: 'c', to: 'd' },
+          { from: 'd', to: 'a' },
+        ],
+      },
+    },
+  },
+  SequenceDiagram: {
+    file: 'sequence-diagram.json',
+    data: {
+      title: '下单时序',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'u', label: '用户' },
+          { id: 's', label: '商城' },
+          { id: 'p', label: '支付' },
+          { id: 'w', label: '仓库' },
+        ],
+        edges: [
+          { from: 'u', to: 's', label: '提交订单' },
+          { from: 's', to: 'p', label: '发起支付' },
+          { from: 'p', to: 's', label: '支付结果' },
+          { from: 's', to: 'w', label: '扣减库存' },
+          { from: 'w', to: 'u', label: '发货通知' },
+        ],
+      },
+    },
+  },
+  Sankey: {
+    file: 'sankey.json',
+    data: {
+      title: '用户流量去向',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'visit', label: '访问', value: 100 },
+          { id: 'trial', label: '试用', value: 60 },
+          { id: 'pay', label: '付费', value: 25 },
+          { id: 'churn', label: '流失', value: 40 },
+          { id: 'invite', label: '邀请', value: 12 },
+        ],
+        edges: [
+          { from: 'visit', to: 'trial', value: 60 },
+          { from: 'visit', to: 'churn', value: 40 },
+          { from: 'trial', to: 'pay', value: 25 },
+          { from: 'trial', to: 'churn', value: 15 },
+          { from: 'trial', to: 'invite', value: 12 },
+          { from: 'pay', to: 'invite', value: 8 },
+        ],
+      },
+    },
+  },
+  Violin: {
+    file: 'violin.json',
+    data: {
+      title: '各版本性能分布',
+      items: [
+        { id: 'a1', label: 'v1.0', group: 'v1.0', value: 42 },
+        { id: 'a2', label: 'v1.0', group: 'v1.0', value: 51 },
+        { id: 'a3', label: 'v1.0', group: 'v1.0', value: 47 },
+        { id: 'a4', label: 'v1.0', group: 'v1.0', value: 55 },
+        { id: 'b1', label: 'v2.0', group: 'v2.0', value: 68 },
+        { id: 'b2', label: 'v2.0', group: 'v2.0', value: 74 },
+        { id: 'b3', label: 'v2.0', group: 'v2.0', value: 81 },
+        { id: 'b4', label: 'v2.0', group: 'v2.0', value: 77 },
+      ],
+    },
+  },
+  Dumbbell: {
+    file: 'dumbbell.json',
+    data: {
+      title: '改造前后对比',
+      items: [
+        { id: 'a1', label: '首页', group: '首页', value: 42 },
+        { id: 'a2', label: '首页', group: '首页', value: 68 },
+        { id: 'b1', label: '搜索', group: '搜索', value: 55 },
+        { id: 'b2', label: '搜索', group: '搜索', value: 61 },
+        { id: 'c1', label: '详情', group: '详情', value: 30 },
+        { id: 'c2', label: '详情', group: '详情', value: 72 },
+      ],
+    },
+  },
+  Tornado: {
+    file: 'tornado.json',
+    data: {
+      title: '方案影响因素',
+      items: [
+        { id: 'a', label: '性能', group: '方案 A', value: 38 },
+        { id: 'b', label: '成本', group: '方案 A', value: -26 },
+        { id: 'c', label: '交付', group: '方案 A', value: 14 },
+        { id: 'd', label: '性能', group: '方案 B', value: 22 },
+        { id: 'e', label: '成本', group: '方案 B', value: -34 },
+        { id: 'f', label: '交付', group: '方案 B', value: 9 },
+      ],
+    },
+  },
+  Waffle: {
+    file: 'waffle.json',
+    data: {
+      title: '目标达成情况',
+      items: [
+        { id: 'a', label: '营收目标', value: 78 },
+        { id: 'b', label: '用户增长', value: 92 },
+        { id: 'c', label: '成本控制', value: 61 },
+      ],
+    },
+  },
+  KpiCard: {
+    file: 'kpi-card.json',
+    data: {
+      title: '季度核心指标',
+      items: [
+        { id: 'a', label: '月活用户', value: 1280000, metric: '128万', description: '较上季增长 18%' },
+        { id: 'b', label: '付费转化', value: 6.4, metric: '6.4%', description: '高于目标 1.2pt' },
+        { id: 'c', label: '客单价', value: 268, metric: '￥268', description: '稳定' },
+      ],
+    },
+  },
+  ProgressRing: {
+    file: 'progress-ring.json',
+    data: {
+      title: '交付进度',
+      items: [
+        { id: 'a', label: '需求评审', value: 100 },
+        { id: 'b', label: '设计交付', value: 72 },
+        { id: 'c', label: '开发联调', value: 45 },
+        { id: 'd', label: '验收上线', value: 20 },
+      ],
+    },
+  },
+  ProsCons: {
+    file: 'pros-cons.json',
+    data: {
+      title: '两种方案对比',
+      items: [
+        { id: 'a', label: '上线速度快', group: '优点' },
+        { id: 'b', label: '成本更低', group: '优点' },
+        { id: 'c', label: '维护成本高', group: '缺点' },
+        { id: 'd', label: '生态不完整', group: '缺点' },
+      ],
+    },
+  },
+  Pest: {
+    file: 'pest.json',
+    data: {
+      title: '宏观环境扫描',
+      items: [
+        { id: 'p1', label: '数据合规趋严', group: '政策' },
+        { id: 'e1', label: '算力成本下降', group: '经济' },
+        { id: 's1', label: '远程协作普及', group: '社会' },
+        { id: 't1', label: '大模型开源', group: '技术' },
+      ],
+    },
+  },
+  StateMachine: {
+    file: 'state-machine.json',
+    data: {
+      title: '订单状态流转',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'created', label: '待支付', type: 'start' },
+          { id: 'paid', label: '已支付', type: 'process' },
+          { id: 'check', label: '是否退款', type: 'decision' },
+          { id: 'refund', label: '已退款', type: 'end' },
+          { id: 'done', label: '已完成', type: 'end' },
+        ],
+        edges: [
+          { from: 'created', to: 'paid', label: '支付' },
+          { from: 'paid', to: 'check' },
+          { from: 'check', to: 'refund', label: '申请退款' },
+          { from: 'check', to: 'done', label: '确认收货' },
+        ],
+      },
+    },
+  },
+  ErDiagram: {
+    file: 'er-diagram.json',
+    data: {
+      title: '订单数据模型',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'user', label: '用户', description: 'id: uuid\nname: string\nemail: string' },
+          { id: 'order', label: '订单', description: 'id: uuid\nuser_id: uuid\namount: decimal' },
+          { id: 'item', label: '订单项', description: 'id: uuid\nsku_id: uuid\nqty: int' },
+        ],
+        edges: [
+          { from: 'user', to: 'order' },
+          { from: 'order', to: 'item' },
+        ],
+      },
+    },
+  },
+  NetworkTopology: {
+    file: 'network-topology.json',
+    data: {
+      title: '服务链路拓扑',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'gw', label: '网关' },
+          { id: 'api', label: '订单服务' },
+          { id: 'db', label: '主库' },
+          { id: 'cache', label: '缓存' },
+          { id: 'mq', label: '消息队列' },
+        ],
+        edges: [
+          { from: 'gw', to: 'api' },
+          { from: 'api', to: 'db' },
+          { from: 'api', to: 'cache' },
+          { from: 'api', to: 'mq' },
+        ],
+      },
+    },
+  },
+  QuoteCard: {
+    file: 'quote-card.json',
+    data: {
+      title: '产品信条',
+      items: [
+        { id: 'a', label: '把复杂留给自己，把简单交给用户。', description: '产品原则' },
+        { id: 'b', label: '每一次点击都该有回应，每一个等待都该有交代。', description: '交互原则' },
+      ],
+    },
+  },
+  DecisionTree: {
+    file: 'decision-tree.json',
+    data: {
+      title: '续费决策逻辑',
+      items: [
+        { id: 'root', label: '是否续费' },
+        { id: 'a', label: '月活跃高', parentId: 'root', description: '是' },
+        { id: 'b', label: '价格敏感', parentId: 'root', description: '否' },
+        { id: 'c', label: '推荐年包', parentId: 'a', description: '是' },
+        { id: 'd', label: '提供优惠', parentId: 'b', description: '是' },
+      ],
+    },
+  },
+  FeatureGrid: {
+    file: 'feature-grid.json',
+    data: {
+      title: '功能覆盖对照',
+      items: [
+        { id: 'a1', label: '实时协同', group: '编辑器' },
+        { id: 'a2', label: '版本回滚', group: '编辑器' },
+        { id: 'b1', label: '实时协同', group: '协作' },
+        { id: 'b2', label: '权限管理', group: '协作' },
+        { id: 'c1', label: '版本回滚', group: '运维' },
+      ],
+    },
+  },
+  BusinessModelCanvas: {
+    file: 'business-model-canvas.json',
+    data: {
+      title: '商业模式画布',
+      items: [
+        { id: 'a', label: '中小团队', group: '客户细分' },
+        { id: 'b', label: '协作平台', group: '核心资源' },
+        { id: 'c', label: '按席位订阅', group: '收入来源' },
+        { id: 'd', label: '渠道合作', group: '渠道通路' },
+      ],
+    },
+  },
+  RadialBar: {
+    file: 'radial-bar.json',
+    data: {
+      title: '五维能力评估',
+      items: [
+        { id: 'a', label: '性能', value: 82 },
+        { id: 'b', label: '易用', value: 64 },
+        { id: 'c', label: '扩展', value: 91 },
+        { id: 'd', label: '稳定', value: 73 },
+        { id: 'e', label: '成本', value: 58 },
+      ],
+    },
+  },
+  Chord: {
+    file: 'chord.json',
+    data: {
+      title: '用户迁移矩阵',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'a', label: '免费' },
+          { id: 'b', label: '基础版' },
+          { id: 'c', label: '专业版' },
+          { id: 'd', label: '企业版' },
+        ],
+        edges: [
+          { from: 'a', to: 'b', value: 30 },
+          { from: 'b', to: 'c', value: 18 },
+          { from: 'c', to: 'd', value: 9 },
+          { from: 'a', to: 'c', value: 6 },
+          { from: 'b', to: 'd', value: 4 },
+          { from: 'c', to: 'b', value: 5 },
+        ],
+      },
+    },
+  },
+  StripPlot: {
+    file: 'strip-plot.json',
+    data: {
+      title: '各渠道延迟分布',
+      items: [
+        { id: 'a1', label: '40', group: '直连', value: 42 },
+        { id: 'a2', label: '55', group: '直连', value: 55 },
+        { id: 'a3', label: '48', group: '直连', value: 48 },
+        { id: 'a4', label: '61', group: '直连', value: 61 },
+        { id: 'b1', label: '90', group: '代理', value: 90 },
+        { id: 'b2', label: '104', group: '代理', value: 104 },
+        { id: 'b3', label: '88', group: '代理', value: 88 },
+        { id: 'b4', label: '120', group: '代理', value: 120 },
+      ],
+    },
+  },
+  PopulationPyramid: {
+    file: 'population-pyramid.json',
+    data: {
+      title: '用户年龄结构',
+      items: [
+        { id: 'm1', label: '0-18', group: '男', value: 120 },
+        { id: 'm2', label: '19-30', group: '男', value: 260 },
+        { id: 'm3', label: '31-45', group: '男', value: 310 },
+        { id: 'm4', label: '46+', group: '男', value: 180 },
+        { id: 'f1', label: '0-18', group: '女', value: 110 },
+        { id: 'f2', label: '19-30', group: '女', value: 240 },
+        { id: 'f3', label: '31-45', group: '女', value: 285 },
+        { id: 'f4', label: '46+', group: '女', value: 210 },
+      ],
+    },
+  },
+  Gantt: {
+    file: 'gantt.json',
+    data: {
+      title: '版本迭代排期',
+      items: [
+        { id: 'a', label: '需求调研', group: '产品', value: 1, duration: 2 },
+        { id: 'b', label: '原型设计', group: '设计', value: 3, duration: 3 },
+        { id: 'c', label: '视觉稿', group: '设计', value: 5, duration: 2 },
+        { id: 'd', label: '前端开发', group: '研发', value: 4, duration: 4 },
+        { id: 'e', label: '服务端开发', group: '研发', value: 3, duration: 5 },
+        { id: 'f', label: '联调测试', group: '测试', value: 8, duration: 3 },
+      ],
+    },
+  },
+  Roadmap: {
+    file: 'roadmap.json',
+    data: {
+      title: '年度产品路线图',
+      items: [
+        { id: 'a', label: '需求定义', group: 'Q1 规划', value: 1, duration: 4 },
+        { id: 'b', label: 'MVP 上线', group: 'Q1 规划', value: 6, duration: 2 },
+        { id: 'c', label: '灰度发布', group: 'Q2 交付', value: 10, duration: 3 },
+        { id: 'd', label: '全量推广', group: 'Q2 交付', value: 14, duration: 2 },
+        { id: 'e', label: '能力开放', group: 'Q3 生态', value: 18, duration: 4 },
+      ],
+    },
+  },
+  NetworkMatrix: {
+    file: 'network-matrix.json',
+    data: {
+      title: '模块耦合度',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'core', label: '核心' },
+          { id: 'api', label: '接口' },
+          { id: 'web', label: '前端' },
+          { id: 'app', label: '客户端' },
+        ],
+        edges: [
+          { from: 'core', to: 'api', value: 9 },
+          { from: 'api', to: 'web', value: 6 },
+          { from: 'api', to: 'app', value: 5 },
+          { from: 'web', to: 'app', value: 2 },
+        ],
+      },
+    },
+  },
+  StackArea: {
+    file: 'stack-area.json',
+    data: {
+      title: '流量来源构成',
+      items: [
+        { id: 'a1', label: '1月', group: '自然', value: 120 },
+        { id: 'a2', label: '1月', group: '付费', value: 60 },
+        { id: 'a3', label: '1月', group: '推荐', value: 30 },
+        { id: 'b1', label: '2月', group: '自然', value: 150 },
+        { id: 'b2', label: '2月', group: '付费', value: 90 },
+        { id: 'b3', label: '2月', group: '推荐', value: 55 },
+        { id: 'c1', label: '3月', group: '自然', value: 180 },
+        { id: 'c2', label: '3月', group: '付费', value: 140 },
+        { id: 'c3', label: '3月', group: '推荐', value: 80 },
+      ],
+    },
+  },
+  TimelineVertical: {
+    file: 'timeline-vertical.json',
+    data: {
+      title: '版本发布记录',
+      items: [
+        { id: 'a', label: 'v1.0 首个公测版', description: '打通核心链路' },
+        { id: 'b', label: 'v1.2 协作能力', description: '多人实时编辑上线' },
+        { id: 'c', label: 'v1.5 开放平台', description: '插件生态启动' },
+        { id: 'd', label: 'v2.0 全新工作台', description: '界面与性能重构' },
+      ],
+    },
+  },
+  MultiLine: {
+    file: 'multi-line.json',
+    data: {
+      title: '各渠道月度走势',
+      items: [
+        { id: 'a1', label: '1月', group: '直营', value: 120 },
+        { id: 'a2', label: '2月', group: '直营', value: 138 },
+        { id: 'a3', label: '3月', group: '直营', value: 152 },
+        { id: 'b1', label: '1月', group: '渠道', value: 90 },
+        { id: 'b2', label: '2月', group: '渠道', value: 110 },
+        { id: 'b3', label: '3月', group: '渠道', value: 168 },
+      ],
+    },
+  },
+  MultiRadar: {
+    file: 'multi-radar.json',
+    data: {
+      title: '两个版本能力对比',
+      items: [
+        { id: 'a1', label: '性能', group: '旧版', value: 60 },
+        { id: 'a2', label: '稳定', group: '旧版', value: 80 },
+        { id: 'a3', label: '易用', group: '旧版', value: 55 },
+        { id: 'b1', label: '性能', group: '新版', value: 88 },
+        { id: 'b2', label: '稳定', group: '新版', value: 76 },
+        { id: 'b3', label: '易用', group: '新版', value: 92 },
+      ],
+    },
+  },
+  ProgressList: {
+    file: 'progress-list.json',
+    data: {
+      title: '季度目标完成度',
+      items: [
+        { id: 'a', label: '新签客户', value: 86 },
+        { id: 'b', label: '续约率', value: 64 },
+        { id: 'c', label: '回款', value: 92 },
+        { id: 'd', label: '品牌曝光', value: 45 },
+      ],
+    },
+  },
+  Sparkline: {
+    file: 'sparkline.json',
+    data: {
+      title: '核心指标走势',
+      items: [
+        { id: 'a1', label: '1月', group: '活跃用户', value: 120 },
+        { id: 'a2', label: '2月', group: '活跃用户', value: 145 },
+        { id: 'a3', label: '3月', group: '活跃用户', value: 168 },
+        { id: 'b1', label: '1月', group: '付费用户', value: 30 },
+        { id: 'b2', label: '2月', group: '付费用户', value: 42 },
+        { id: 'b3', label: '3月', group: '付费用户', value: 55 },
+      ],
+    },
+  },
+  Quadrant: {
+    file: 'quadrant.json',
+    data: {
+      title: '产品优先级矩阵',
+      items: [
+        { id: 'a', label: '核心功能', value: 82, secondary: 74 },
+        { id: 'b', label: '新模块', value: 64, secondary: 88 },
+        { id: 'c', label: '旧功能', value: 40, secondary: 30 },
+        { id: 'd', label: '试验项目', value: 22, secondary: 58 },
+      ],
+    },
+  },
+  BubbleScatter: {
+    file: 'bubble-scatter.json',
+    data: {
+      title: '市场规模与增速',
+      items: [
+        { id: 'a', label: '云服务', value: 62, secondary: 90 },
+        { id: 'b', label: '数据库', value: 48, secondary: 55 },
+        { id: 'c', label: '安全', value: 30, secondary: 78 },
+        { id: 'd', label: '监控', value: 22, secondary: 26 },
+      ],
+    },
+  },
+  StackedBarHorizontal: {
+    file: 'stacked-bar-horizontal.json',
+    data: {
+      title: '收入构成',
+      items: [
+        { id: 'a1', label: '华东', group: '订阅', value: 120 },
+        { id: 'a2', label: '华东', group: '服务', value: 40 },
+        { id: 'b1', label: '华北', group: '订阅', value: 90 },
+        { id: 'b2', label: '华北', group: '服务', value: 65 },
+        { id: 'c1', label: '华南', group: '订阅', value: 70 },
+        { id: 'c2', label: '华南', group: '服务', value: 30 },
+      ],
+    },
+  },
+  CalendarHeatmap: {
+    file: 'calendar-heatmap.json',
+    data: {
+      title: '团队每日提交',
+      items: [
+        { id: 'a', label: '1', value: 3 },
+        { id: 'b', label: '2', value: 5 },
+        { id: 'c', label: '3', value: 1 },
+        { id: 'd', label: '4', value: 8 },
+        { id: 'e', label: '5', value: 6 },
+        { id: 'f', label: '6', value: 2 },
+        { id: 'g', label: '7', value: 9 },
+        { id: 'h', label: '8', value: 4 },
+        { id: 'i', label: '9', value: 7 },
+      ],
+    },
+  },
+  DualAxis: {
+    file: 'dual-axis.json',
+    data: {
+      title: '量价走势',
+      items: [
+        { id: 'a', label: '1月', value: 120, secondary: 24 },
+        { id: 'b', label: '2月', value: 168, secondary: 26 },
+        { id: 'c', label: '3月', value: 210, secondary: 22 },
+        { id: 'd', label: '4月', value: 265, secondary: 25 },
+      ],
+    },
+  },
+  Benchmark: {
+    file: 'benchmark.json',
+    data: {
+      title: '门店业绩对标',
+      items: [
+        { id: 'a', label: '望京店', group: '华东', value: 182 },
+        { id: 'b', label: '陆家嘴店', group: '华东', value: 146 },
+        { id: 'c', label: '南山店', group: '华南', value: 205 },
+        { id: 'd', label: '天河店', group: '华南', value: 128 },
+      ],
+    },
+  },
+  Fishbone: {
+    file: 'fishbone.json',
+    data: {
+      title: '交付延迟根因分析',
+      items: [
+        { id: 'r', label: '交付延期' },
+        { id: 'a1', label: '需求不清晰', group: '流程' },
+        { id: 'a2', label: '排期冲突', group: '流程' },
+        { id: 'b1', label: '第三方延迟', group: '资源' },
+        { id: 'c1', label: '技术债累积', group: '技术' },
+        { id: 'c2', label: '测试不足', group: '技术' },
+      ],
+    },
+  },
+  Venn: {
+    file: 'venn.json',
+    data: {
+      title: '目标客群交集',
+      items: [
+        { id: 'a1', label: '中大型企业', group: '高客单,高频使用' },
+        { id: 'a2', label: '初创团队', group: '高客单' },
+        { id: 'b2', label: '开发者', group: '高频使用' },
+      ],
+    },
+  },
+  BumpChart: {
+    file: 'bump-chart.json',
+    data: {
+      title: '季度品牌声量排名',
+      items: [
+        { id: 'a1', label: '品牌 A', group: 'Q1', value: 92 },
+        { id: 'a2', label: '品牌 A', group: 'Q2', value: 78 },
+        { id: 'b1', label: '品牌 B', group: 'Q1', value: 88 },
+        { id: 'b2', label: '品牌 B', group: 'Q2', value: 95 },
+        { id: 'c1', label: '品牌 C', group: 'Q1', value: 70 },
+        { id: 'c2', label: '品牌 C', group: 'Q2', value: 84 },
+      ],
+    },
+  },
+  StackedBarPercent: {
+    file: 'stacked-bar-percent.json',
+    data: {
+      title: '各渠道结构占比',
+      items: [
+        { id: 'a1', label: '直营', group: '新客', value: 120 },
+        { id: 'a2', label: '直营', group: '老客', value: 80 },
+        { id: 'b1', label: '渠道', group: '新客', value: 60 },
+        { id: 'b2', label: '渠道', group: '老客', value: 140 },
+      ],
+    },
+  },
+  Alluvial: {
+    file: 'alluvial.json',
+    data: {
+      title: '用户分层随时间迁移',
+      items: [
+        { id: 'a1', label: '新客', group: '1月', value: 120 },
+        { id: 'a2', label: '活跃', group: '1月', value: 80 },
+        { id: 'b1', label: '新客', group: '2月', value: 60 },
+        { id: 'b2', label: '活跃', group: '2月', value: 110 },
+        { id: 'b3', label: '流失', group: '2月', value: 30 },
+        { id: 'c1', label: '新客', group: '3月', value: 40 },
+        { id: 'c2', label: '活跃', group: '3月', value: 130 },
+        { id: 'c3', label: '流失', group: '3月', value: 30 },
+      ],
+    },
+  },
+  CumulativeArea: {
+    file: 'cumulative-area.json',
+    data: {
+      title: '累计交付量',
+      items: [
+        { id: 'a', label: '第1周', value: 18 },
+        { id: 'b', label: '第2周', value: 26 },
+        { id: 'c', label: '第3周', value: 34 },
+        { id: 'd', label: '第4周', value: 42 },
+      ],
+    },
+  },
+  ConfusionMatrix: {
+    file: 'confusion-matrix.json',
+    data: {
+      title: '模型判别质量',
+      items: [
+        { id: 'a', label: '猫', group: '猫', value: 92 },
+        { id: 'b', label: '猫', group: '狗', value: 8 },
+        { id: 'c', label: '狗', group: '猫', value: 11 },
+        { id: 'd', label: '狗', group: '狗', value: 89 },
+      ],
+    },
+  },
+  Burndown: {
+    file: 'burndown.json',
+    data: {
+      title: '迭代剩余工作量',
+      items: [
+        { id: 'a', label: 'D1', value: 120 },
+        { id: 'b', label: 'D2', value: 104 },
+        { id: 'c', label: 'D3', value: 82 },
+        { id: 'd', label: 'D4', value: 61 },
+        { id: 'e', label: 'D5', value: 40 },
+      ],
+    },
+  },
+  Kline: {
+    file: 'kline.json',
+    data: {
+      title: '近四周收盘',
+      items: [
+        { id: 'a', label: '开', group: '第1周', value: 118 },
+        { id: 'b', label: '高', group: '第1周', value: 126 },
+        { id: 'c', label: '低', group: '第1周', value: 112 },
+        { id: 'd', label: '收', group: '第1周', value: 121 },
+        { id: 'e', label: '开', group: '第2周', value: 122 },
+        { id: 'f', label: '高', group: '第2周', value: 130 },
+        { id: 'g', label: '低', group: '第2周', value: 119 },
+        { id: 'h', label: '收', group: '第2周', value: 128 },
+      ],
+    },
+  },
+  RangeBar: {
+    file: 'range-bar.json',
+    data: {
+      title: '各环节响应耗时区间',
+      items: [
+        { id: 'a', label: '网关', value: 20, secondary: 60 },
+        { id: 'b', label: '应用', value: 45, secondary: 130 },
+        { id: 'c', label: '数据库', value: 90, secondary: 180 },
+      ],
+    },
+  },
+  CompareCards: {
+    file: 'compare-cards.json',
+    data: {
+      title: '两种部署方案',
+      items: [
+        { id: 'a', label: '上线快', group: '自研', description: '两周可见效果' },
+        { id: 'b', label: '成本高', group: '自研', description: '需长期维护' },
+        { id: 'c', label: '上线慢', group: '采购', description: '流程走完再上线' },
+        { id: 'd', label: '成本低', group: '采购', description: '按量付费' },
+      ],
+    },
+  },
+  PriorityMatrix: {
+    file: 'priority-matrix.json',
+    data: {
+      title: '需求优先级',
+      items: [
+        { id: 'a', label: '登录改造', value: 20, secondary: 80 },
+        { id: 'b', label: '报表导出', value: 70, secondary: 75 },
+        { id: 'c', label: '换肤', value: 25, secondary: 20 },
+        { id: 'd', label: '老系统重构', value: 90, secondary: 30 },
+      ],
+    },
+  },
+  DependencyGraph: {
+    file: 'dependency-graph.json',
+    data: {
+      title: '服务依赖关系',
+      items: [],
+      graphData: {
+        nodes: [
+          { id: 'web', label: '前端应用' },
+          { id: 'api', label: '接口服务' },
+          { id: 'auth', label: '鉴权服务' },
+          { id: 'order', label: '订单服务' },
+          { id: 'db', label: '数据库' },
+          { id: 'mq', label: '消息队列' },
+        ],
+        edges: [
+          { from: 'web', to: 'api' },
+          { from: 'web', to: 'auth' },
+          { from: 'api', to: 'auth' },
+          { from: 'api', to: 'order' },
+          { from: 'order', to: 'db' },
+          { from: 'order', to: 'mq' },
+        ],
+      },
+    },
+  },
+  Milestone: {
+    file: 'milestone.json',
+    data: {
+      title: '版本交付节奏',
+      items: [
+        { id: 'a', label: '需求冻结', group: '2026 Q1', value: 100 },
+        { id: 'b', label: '灰度发布', group: '2026 Q2', value: 60 },
+        { id: 'c', label: '全量上线', group: '2026 Q3', value: 20 },
+        { id: 'd', label: '能力开放', group: '2026 Q4' },
+      ],
+    },
+  },
+  Honeycomb: {
+    file: 'honeycomb.json',
+    data: {
+      title: '技术栈构成',
+      items: [
+        { id: 'a', label: 'TypeScript', group: '前端' },
+        { id: 'b', label: 'React', group: '前端' },
+        { id: 'c', label: 'Node.js', group: '服务端' },
+        { id: 'd', label: 'PostgreSQL', group: '存储' },
+        { id: 'e', label: 'Redis', group: '存储' },
+        { id: 'f', label: 'Docker', group: '运维' },
+        { id: 'g', label: 'Kubernetes', group: '运维' },
+        { id: 'h', label: 'CI 流水线', group: '运维' },
+      ],
+    },
+  },
+  CorrelationMatrix: {
+    file: 'correlation-matrix.json',
+    data: {
+      title: '指标相关性',
+      items: [
+        { id: 'a', label: '曝光', group: '点击', value: 0.82 },
+        { id: 'b', label: '点击', group: '转化', value: 0.61 },
+        { id: 'c', label: '曝光', group: '转化', value: 0.44 },
+        { id: 'd', label: '价格', group: '转化', value: -0.38 },
+        { id: 'e', label: '价格', group: '点击', value: -0.21 },
+      ],
+    },
+  },
+  DivergingBar: {
+    file: 'diverging-bar.json',
+    data: {
+      title: '客户满意度分布',
+      items: [
+        { id: 'a', label: '产品易用性', group: '非常满意', value: 18 },
+        { id: 'b', label: '产品易用性', group: '满意', value: 34 },
+        { id: 'c', label: '产品易用性', group: '一般', value: 26 },
+        { id: 'd', label: '产品易用性', group: '不满意', value: 14 },
+        { id: 'e', label: '产品易用性', group: '非常不满意', value: 8 },
+        { id: 'f', label: '售后响应', group: '非常满意', value: 12 },
+        { id: 'g', label: '售后响应', group: '满意', value: 28 },
+        { id: 'h', label: '售后响应', group: '一般', value: 32 },
+        { id: 'i', label: '售后响应', group: '不满意', value: 19 },
+        { id: 'j', label: '售后响应', group: '非常不满意', value: 9 },
+      ],
+    },
+  },
+  GoalBoard: {
+    file: 'goal-board.json',
+    data: {
+      title: '季度目标看板',
+      items: [
+        { id: 'a', label: '提升留存', description: '次月留存达 45%', group: '增长', value: 72 },
+        { id: 'b', label: '拉新渠道', description: '月新增 2 万', group: '增长', value: 54 },
+        { id: 'c', label: '接口性能', description: 'P95 降到 200ms', group: '体验', value: 88 },
+        { id: 'd', label: '设计系统', description: '组件覆盖 80%', group: '体验', value: 41 },
+        { id: 'e', label: '故障演练', description: '季度两次', group: '稳定性', value: 33 },
+      ],
+    },
+  },
+  BulletChart: {
+    file: 'bullet-chart.json',
+    data: {
+      title: '季度目标达成',
+      items: [
+        { id: 'a', label: '新增用户', value: 820, secondary: 900 },
+        { id: 'b', label: '付费转化', value: 64, secondary: 80 },
+        { id: 'c', label: '响应时长', value: 240, secondary: 300 },
+        { id: 'd', label: '客诉工单', value: 18, secondary: 20 },
+      ],
+    },
+  },
+  DotPlot: {
+    file: 'dot-plot.json',
+    data: {
+      title: '各版本评分对比',
+      items: [
+        { id: 'a', label: '性能', group: 'v1', value: 52 },
+        { id: 'b', label: '性能', group: 'v2', value: 71 },
+        { id: 'c', label: '性能', group: 'v3', value: 86 },
+        { id: 'd', label: '稳定性', group: 'v1', value: 78 },
+        { id: 'e', label: '稳定性', group: 'v2', value: 69 },
+        { id: 'f', label: '稳定性', group: 'v3', value: 84 },
+        { id: 'g', label: '易用性', group: 'v1', value: 41 },
+        { id: 'h', label: '易用性', group: 'v2', value: 58 },
+        { id: 'i', label: '易用性', group: 'v3', value: 74 },
+      ],
+    },
+  },
+  Marimekko: {
+    file: 'marimekko.json',
+    data: {
+      title: '渠道结构构成',
+      items: [
+        { id: 'a', label: '自营', group: '线上', value: 320 },
+        { id: 'b', label: '经销', group: '线上', value: 180 },
+        { id: 'c', label: '直营', group: '线下', value: 260 },
+        { id: 'd', label: '加盟', group: '线下', value: 140 },
+      ],
+    },
+  },
+};
+
+export const THEMES = ['clean', 'napkin', 'marker', 'editorial'] as const;
+export const PALETTES = [0, 1, 2, 3, 4] as const;
+
+export interface AiCase {
+  id: string;
+  name: string;
+  prompt: string;
+  expectedType: DiagramType;
+}
+
+/** 真实用户口吻的输入，检验 AI 选型与语义抽取质量。 */
+export const AI_CASES: AiCase[] = [
+  {
+    id: 'ai-process',
+    name: '线性流程 → Process',
+    prompt: '我们团队的交付流程分五步：先做需求澄清，再出交互稿，然后开发编码，接着测试验收，最后上线发布。',
+    expectedType: 'Process',
+  },
+  {
+    id: 'ai-timeline',
+    name: '时间推进 → Timeline',
+    prompt: '把今年的产品推进按季度排成一条时间线：Q1 完成基础平台，Q2 交付核心功能，Q3 接入生态伙伴，Q4 实现规模化增长。',
+    expectedType: 'Timeline',
+  },
+  {
+    id: 'ai-milestone',
+    name: '关键节点 → Milestone',
+    prompt: '把项目的关键交付节点列成里程碑，每个节点标注时间点：需求冻结、灰度上线、全量发布、能力开放。',
+    expectedType: 'Milestone',
+  },
+  {
+    id: 'ai-roadmap',
+    name: '版本规划 → Roadmap',
+    prompt: '2026 年的产品路线图：Q1 完成基础平台，Q2 交付核心功能，Q3 接入生态伙伴，Q4 实现规模化增长。',
+    expectedType: 'Roadmap',
+  },
+  {
+    id: 'ai-table',
+    name: '逐项对比 → Table',
+    prompt: '请做一张逐项对比表：自研方案和采购方案在性能、成本、落地周期、维护难度四个维度上分别是什么情况？',
+    expectedType: 'Table',
+  },
+  {
+    id: 'ai-cycle',
+    name: '循环闭环 → Cycle',
+    prompt: '数据团队的工作是一个持续循环：采集数据、清洗建模、训练评估、上线监控，然后回到采集环节。',
+    expectedType: 'Cycle',
+  },
+  {
+    id: 'ai-architecture',
+    name: '分层架构 → Architecture',
+    prompt:
+      '画一张 AI Agent 系统架构图：左边是用户与外部系统，中间是 AI Agent 核心（内含感知与理解、决策与规划、行动执行、记忆系统四个分组），右边是外部工具与服务，底部横跨一整条基础设施层。',
+    expectedType: 'Architecture',
+  },
+  {
+    id: 'ai-bullet',
+    name: '实际对目标 → BulletChart',
+    prompt: '用子弹图对比本季度几个指标的实际值和目标值：新增用户 820 对 900，付费转化 64% 对 80%，客诉工单 18 对 20。',
+    expectedType: 'BulletChart',
+  },
+  {
+    id: 'ai-diverging',
+    name: '正负倾向 → DivergingBar',
+    prompt: '把问卷各项的满意、一般、不满意人数做成发散条形图：以中立为中轴，满意的往右、不满意的往左。',
+    expectedType: 'DivergingBar',
+  },
+  {
+    id: 'ai-honeycomb',
+    name: '分类拼图 → Honeycomb',
+    prompt: '用蜂巢图展示技术栈的分类构成，每类下面放若干个技术条目。',
+    expectedType: 'Honeycomb',
+  },
+  {
+    id: 'ai-correlation',
+    name: '指标相关性 → CorrelationMatrix',
+    prompt: '用相关矩阵展示曝光、点击、转化、价格四个指标之间的相关系数，正相关和负相关要能区分。',
+    expectedType: 'CorrelationMatrix',
+  },
+];
+
+export interface EdgeCase {
+  id: string;
+  name: string;
+  data: DiagramData;
+  expectedType: DiagramType;
+}
+
+export const EDGE_CASES: EdgeCase[] = [
+  {
+    id: 'edge-single',
+    name: '单条目流程图',
+    expectedType: 'Process',
+    data: { title: '单步骤', items: [{ id: 'a', label: '一步' }] },
+  },
+  {
+    id: 'edge-twelve',
+    name: '12 条目流程图',
+    expectedType: 'Process',
+    data: {
+      title: '十二条目',
+      items: Array.from({ length: 12 }, (_, index) => ({
+        id: `i${index}`,
+        label: `步骤 ${index + 1}`,
+        description: `第 ${index + 1} 步的说明文字`,
+      })),
+    },
+  },
+  {
+    id: 'edge-long-text',
+    name: '超长标签与描述',
+    expectedType: 'Process',
+    data: {
+      title: '超长文本测试',
+      items: [
+        {
+          id: 'a',
+          label: '这是一个非常非常长的条目标题用来测试截断行为是否正常工作',
+          description: '这也是一段很长的描述文字用于验证换行与截断逻辑是否正确处理各种边界情况下的渲染表现',
+        },
+      ],
+    },
+  },
+  {
+    id: 'edge-mixed-script',
+    name: '中英混排',
+    expectedType: 'Process',
+    data: {
+      title: '中英混排 Mixed Script Test',
+      items: [
+        { id: 'a', label: '需求澄清', description: 'Requirement clarification' },
+        { id: 'b', label: 'Design', description: '交互稿与视觉规范' },
+        { id: 'c', label: '开发编码', description: 'Implementation' },
+      ],
+    },
+  },
+];
+
+/** 架构图参考结构：并列分区 + 2×2 分组 + 纵向清单 + 底部通栏。 */
+export const ARCHITECTURE_REFERENCE: Fixture = {
+  file: 'architecture-reference.json',
+  data: {
+    title: 'AI Agent 系统架构',
+    items: [],
+    archData: {
+      zones: [
+        {
+          id: 'z1',
+          label: '用户 / 外部系统',
+          groups: [
+            {
+              id: 'g1',
+              label: '',
+              items: [
+                { id: 'u1', label: '用户' },
+                { id: 'u2', label: '对话界面' },
+                { id: 'u3', label: '命令行 / API' },
+                { id: 'u4', label: 'Webhook' },
+              ],
+            },
+          ],
+        },
+        {
+          id: 'z2',
+          label: 'AI Agent 核心',
+          groups: [
+            {
+              id: 'g2',
+              label: '感知与理解',
+              items: [
+                { id: 'p1', label: '输入解析' },
+                { id: 'p2', label: '意图识别' },
+                { id: 'p3', label: '上下文理解' },
+                { id: 'p4', label: '信息抽取' },
+              ],
+            },
+            {
+              id: 'g3',
+              label: '决策与规划',
+              items: [
+                { id: 'd1', label: '目标理解' },
+                { id: 'd2', label: '任务分解' },
+                { id: 'd3', label: '计划生成' },
+                { id: 'd4', label: '自我反思' },
+              ],
+            },
+            {
+              id: 'g4',
+              label: '行动执行',
+              items: [
+                { id: 'a1', label: '工具调用' },
+                { id: 'a2', label: '代码执行' },
+                { id: 'a3', label: '检索查询' },
+                { id: 'a4', label: '生成回复' },
+              ],
+            },
+            {
+              id: 'g5',
+              label: '记忆系统',
+              items: [
+                { id: 'm1', label: '短期记忆' },
+                { id: 'm2', label: '长期记忆' },
+                { id: 'm3', label: '知识库' },
+                { id: 'm4', label: '经验记忆' },
+              ],
+            },
+          ],
+        },
+        {
+          id: 'z3',
+          label: '外部工具与服务',
+          groups: [
+            {
+              id: 'g6',
+              label: '',
+              items: [
+                { id: 't1', label: '计算器' },
+                { id: 't2', label: '文件读写' },
+                { id: 't3', label: '搜索引擎' },
+                { id: 't4', label: '代码沙箱' },
+              ],
+            },
+          ],
+        },
+      ],
+      bands: [
+        {
+          id: 'b1',
+          label: '基础设施',
+          items: [
+            { id: 'i1', label: '向量数据库' },
+            { id: 'i2', label: '模型网关' },
+            { id: 'i3', label: '缓存' },
+            { id: 'i4', label: '可观测性' },
+            { id: 'i5', label: '权限与审计' },
+          ],
+        },
+      ],
+      edges: [
+        { from: 'u2', to: 'p1', label: '输入 / 需求' },
+        { from: 'p4', to: 'd1' },
+        { from: 'd3', to: 'a3' },
+        { from: 'a1', to: 't1' },
+        { from: 'a4', to: 'u4', label: '输出 / 响应' },
+      ],
+    },
+  },
+};

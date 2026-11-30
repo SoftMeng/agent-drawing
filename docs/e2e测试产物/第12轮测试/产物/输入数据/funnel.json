@@ -1,0 +1,28 @@
+{
+  "type": "Funnel",
+  "data": {
+    "title": "注册转化",
+    "items": [
+      {
+        "id": "f1",
+        "label": "访问",
+        "value": 10000
+      },
+      {
+        "id": "f2",
+        "label": "注册",
+        "value": 3200
+      },
+      {
+        "id": "f3",
+        "label": "激活",
+        "value": 1480
+      },
+      {
+        "id": "f4",
+        "label": "付费",
+        "value": 420
+      }
+    ]
+  }
+}

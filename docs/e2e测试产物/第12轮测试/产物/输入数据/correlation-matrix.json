@@ -1,0 +1,38 @@
+{
+  "type": "CorrelationMatrix",
+  "data": {
+    "title": "指标相关性",
+    "items": [
+      {
+        "id": "a",
+        "label": "曝光",
+        "group": "点击",
+        "value": 0.82
+      },
+      {
+        "id": "b",
+        "label": "点击",
+        "group": "转化",
+        "value": 0.61
+      },
+      {
+        "id": "c",
+        "label": "曝光",
+        "group": "转化",
+        "value": 0.44
+      },
+      {
+        "id": "d",
+        "label": "价格",
+        "group": "转化",
+        "value": -0.38
+      },
+      {
+        "id": "e",
+        "label": "价格",
+        "group": "点击",
+        "value": -0.21
+      }
+    ]
+  }
+}

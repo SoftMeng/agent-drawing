@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "type": "Honeycomb",
+  "title": "技术栈分类构成",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "data": {
+    "title": "技术栈分类构成",
+    "items": [
+      {
+        "id": "h1",
+        "label": "前端框架",
+        "group": "前端"
+      },
+      {
+        "id": "h2",
+        "label": "构建工具",
+        "group": "前端"
+      },
+      {
+        "id": "h3",
+        "label": "样式方案",
+        "group": "前端"
+      },
+      {
+        "id": "h4",
+        "label": "服务端语言",
+        "group": "后端"
+      },
+      {
+        "id": "h5",
+        "label": "Web 框架",
+        "group": "后端"
+      },
+      {
+        "id": "h6",
+        "label": "服务治理",
+        "group": "后端"
+      },
+      {
+        "id": "h7",
+        "label": "关系数据库",
+        "group": "数据层"
+      },
+      {
+        "id": "h8",
+        "label": "缓存与队列",
+        "group": "数据层"
+      },
+      {
+        "id": "h9",
+        "label": "数据处理",
+        "group": "数据层"
+      },
+      {
+        "id": "h10",
+        "label": "容器编排",
+        "group": "基础设施"
+      },
+      {
+        "id": "h11",
+        "label": "云与存储",
+        "group": "基础设施"
+      },
+      {
+        "id": "h12",
+        "label": "监控告警",
+        "group": "基础设施"
+      },
+      {
+        "id": "h13",
+        "label": "测试框架",
+        "group": "质量保障"
+      },
+      {
+        "id": "h14",
+        "label": "持续集成",
+        "group": "质量保障"
+      },
+      {
+        "id": "h15",
+        "label": "代码规范",
+        "group": "质量保障"
+      }
+    ],
+    "layout": {
+      "density": "balanced"
+    }
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/第12轮测试/产物/AI抽取/ai-honeycomb.png",
+      "format": "png",
+      "bytes": 60676
+    }
+  ]
+}
