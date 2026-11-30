@@ -189,6 +189,16 @@ import { affinityMapDefinition } from './affinity-map.js';
 import { highlightCardDefinition } from './highlight-card.js';
 import { narrativeArcDefinition } from './narrative-arc.js';
 import { topicDriftDefinition } from './topic-drift.js';
+import { retentionCurveDefinition } from './retention-curve.js';
+import { cohortCurveDefinition } from './cohort-curve.js';
+import { revenueBridgeDefinition } from './revenue-bridge.js';
+import { funnelCompareDefinition } from './funnel-compare.js';
+import { unitEconomicsDefinition } from './unit-economics.js';
+import { pricingLadderDefinition } from './pricing-ladder.js';
+import { churnWaterfallDefinition } from './churn-waterfall.js';
+import { growthStageDefinition } from './growth-stage.js';
+import { marketShareDefinition } from './market-share.js';
+import { kpiScorecardDefinition } from './kpi-scorecard.js';
 
 /**
  * 图表类型的事实源。
@@ -385,6 +395,16 @@ export const CHART_DEFINITIONS = [
   highlightCardDefinition,
   narrativeArcDefinition,
   topicDriftDefinition,
+  retentionCurveDefinition,
+  cohortCurveDefinition,
+  revenueBridgeDefinition,
+  funnelCompareDefinition,
+  unitEconomicsDefinition,
+  pricingLadderDefinition,
+  churnWaterfallDefinition,
+  growthStageDefinition,
+  marketShareDefinition,
+  kpiScorecardDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];

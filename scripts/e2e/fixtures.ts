@@ -3243,6 +3243,158 @@ export const TYPE_FIXTURES: Record<DiagramType, Fixture> = {
   ],
     },
   },
+  RetentionCurve: {
+    file: 'retentionCurve.json',
+    data: {
+  title: '各队列留存衰减',
+  items: [
+    { id: 'r1', label: '第1周', group: '一月队列', value: 100 },
+    { id: 'r2', label: '第2周', group: '一月队列', value: 62 },
+    { id: 'r3', label: '第3周', group: '一月队列', value: 48 },
+    { id: 'r4', label: '第4周', group: '一月队列', value: 41 },
+    { id: 'r5', label: '第5周', group: '一月队列', value: 37 },
+    { id: 'r6', label: '第1周', group: '二月队列', value: 100 },
+    { id: 'r7', label: '第2周', group: '二月队列', value: 68 },
+    { id: 'r8', label: '第3周', group: '二月队列', value: 55 },
+    { id: 'r9', label: '第4周', group: '二月队列', value: 49 },
+    { id: 'r10', label: '第5周', group: '二月队列', value: 45 },
+    { id: 'r11', label: '第1周', group: '三月队列', value: 100 },
+    { id: 'r12', label: '第2周', group: '三月队列', value: 72 },
+    { id: 'r13', label: '第3周', group: '三月队列', value: 61 },
+    { id: 'r14', label: '第4周', group: '三月队列', value: 54 },
+    { id: 'r15', label: '第5周', group: '三月队列', value: 51 },
+  ],
+    },
+  },
+  CohortCurve: {
+    file: 'cohortCurve.json',
+    data: {
+  title: '同期群留存矩阵',
+  items: [],
+  tableData: {
+    headers: ['队列', '第0周', '第1周', '第2周', '第3周'],
+    rows: [
+      ['一月队列', '100', '62', '48', '41'],
+      ['二月队列', '100', '68', '55', '49'],
+      ['三月队列', '100', '72', '61', '54'],
+      ['四月队列', '100', '75', '66', '58'],
+    ],
+  },
+    },
+  },
+  RevenueBridge: {
+    file: 'revenueBridge.json',
+    data: {
+  title: '本期营收桥',
+  items: [
+    { id: 'b1', label: '期初', value: 1200 },
+    { id: 'b2', label: '新增客户', value: 380 },
+    { id: 'b3', label: '续费', value: 260 },
+    { id: 'b4', label: '涨价', value: 90 },
+    { id: 'b5', label: '退款', value: -70 },
+    { id: 'b6', label: '流失', value: -110 },
+    { id: 'b7', label: '期末', value: 1750 },
+  ],
+    },
+  },
+  FunnelCompare: {
+    file: 'funnelCompare.json',
+    data: {
+  title: '两版落地页转化对照',
+  items: [],
+  tableData: {
+    headers: ['环节', '版本 A', '版本 B'],
+    rows: [
+      ['访问', '12000', '12000'],
+      ['浏览商品', '7200', '8100'],
+      ['加入购物车', '3400', '4600'],
+      ['提交订单', '2100', '3200'],
+      ['完成支付', '1260', '2240'],
+    ],
+  },
+    },
+  },
+  UnitEconomics: {
+    file: 'unitEconomics.json',
+    data: {
+  title: '业务线单位经济',
+  items: [],
+  tableData: {
+    headers: ['指标', '订阅业务', '广告业务'],
+    rows: [
+      ['LTV', '2680', '640'],
+      ['CAC', '520', '180'],
+      ['毛利', '1860', '420'],
+      ['回本月数', '3.2', '1.8'],
+    ],
+  },
+    },
+  },
+  PricingLadder: {
+    file: 'pricingLadder.json',
+    data: {
+  title: '套餐价格梯度',
+  items: [
+    { id: 'p1', label: '免费版', value: 0 },
+    { id: 'p2', label: '基础版', value: 99 },
+    { id: 'p3', label: '专业版', value: 299 },
+    { id: 'p4', label: '旗舰版', value: 899 },
+  ],
+    },
+  },
+  ChurnWaterfall: {
+    file: 'churnWaterfall.json',
+    data: {
+  title: '用户流失拆解',
+  items: [
+    { id: 'c1', label: '期初用户', value: 10000 },
+    { id: 'c2', label: '价格过高', value: 420 },
+    { id: 'c3', label: '功能缺失', value: 310 },
+    { id: 'c4', label: '稳定性', value: 180 },
+    { id: 'c5', label: '竞品挖角', value: 260 },
+    { id: 'c6', label: '其他', value: 130 },
+    { id: 'c7', label: '留存用户', value: 8700 },
+  ],
+    },
+  },
+  GrowthStage: {
+    file: 'growthStage.json',
+    data: {
+  title: '增长阶段与规模',
+  items: [
+    { id: 'g1', label: '种子期', value: 120 },
+    { id: 'g2', label: '成长期', value: 860 },
+    { id: 'g3', label: '扩张期', value: 2400 },
+    { id: 'g4', label: '成熟期', value: 4600 },
+    { id: 'g5', label: '稳定期', value: 6100 },
+  ],
+    },
+  },
+  MarketShare: {
+    file: 'marketShare.json',
+    data: {
+  title: '市场份额格局',
+  items: [
+    { id: 'm1', label: '我们的品牌', value: 3200 },
+    { id: 'm2', label: '竞品 A', value: 2400 },
+    { id: 'm3', label: '竞品 B', value: 1500 },
+    { id: 'm4', label: '竞品 C', value: 800 },
+    { id: 'm5', label: '其他', value: 600 },
+  ],
+    },
+  },
+  KpiScorecard: {
+    file: 'kpiScorecard.json',
+    data: {
+  title: '季度经营计分卡',
+  items: [
+    { id: 'k1', label: '营收', value: 92, secondary: 100, description: '目标 100 万' },
+    { id: 'k2', label: '新签客户', value: 78, secondary: 100, description: '目标 120 家' },
+    { id: 'k3', label: '续约率', value: 104, secondary: 100, description: '目标 95%' },
+    { id: 'k4', label: '回款周期', value: 61, secondary: 100, description: '目标 60 天' },
+  ],
+    },
+  },
 
 };
 

@@ -5,13 +5,13 @@
 **把一段话，变成一张结构清晰的图表。**
 
 ![](https://img.shields.io/npm/v/agent-draw?style=flat-square&color=0969DA)
-![](https://img.shields.io/badge/charts-100%20%E7%A7%8D-FF6E54?style=flat-square)
+![](https://img.shields.io/badge/charts-200%20%E7%A7%8D-FF6E54?style=flat-square)
 ![](https://img.shields.io/node/v/agent-draw?style=flat-square&color=339933)
 ![](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![](https://img.shields.io/npm/l/agent-draw?style=flat-square)
 ![](https://img.shields.io/github/stars/SoftMeng/agent-drawing?style=flat-square&color=F9C842)
 
-🗣️ 一句话 · 🎨 100 种图表 · ⚡ PNG / SVG · 🔌 CLI / MCP / Skill
+🗣️ 一句话 · 🎨 200 种图表 · ⚡ PNG / SVG · 🔌 CLI / MCP / Skill
 
 <br/>
 
@@ -56,7 +56,7 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | | |
 | --- | --- |
 | 🗣️ **自然语言驱动** | 一句话描述，AI 抽取为结构化数据，图表类型自动判断 |
-| 📊 **100 种图表类型** | 流程、层次、矩阵、统计、环形、关系、卡片、时间线九大家族 |
+| 📊 **200 种图表类型** | 流程、层次、矩阵、统计、环形、关系、卡片、时间线、分布、网络、极坐标、流向、文本、商业十四大家族 |
 | 🎨 **4 套主题 × 5 组配色** | `clean` 极简 / `napkin` 手绘 / `marker` 马克笔 / `editorial` 衬线 |
 | 🔌 **三种接入形态** | CLI · MCP Server · Claude Code Skill，共用同一份核心 |
 | 📐 **文字感知排版** | 随包 OFL 字体真实字宽度量 + 原生 SVG 文本，中英混排不溢出、不截断 |
@@ -65,7 +65,7 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | 🏗️ **成熟生态底座** | Graphviz · d3-hierarchy · resvg · Vercel AI SDK，不造轮子 |
 
 <details>
-<summary><b>📋 完整图表类型清单（100 种）</b></summary>
+<summary><b>📋 完整图表类型清单（200 种）</b></summary>
 
 | 家族 | 类型 |
 | --- | --- |
@@ -79,6 +79,16 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | 质量与诊断 | `ConfusionMatrix` |
 | 文本与卡片 | `QuoteCard` `KpiCard` `ProgressRing` `ProgressList` `Sparkline` `CompareCards` |
 | 计划与时间 | `Timeline` `TimelineVertical` `Gantt` `Roadmap` `Milestone` |
+| 分布与统计 | `Beeswarm` `ECDF` `Ridgeline` `Raincloud` `BoxPlotHorizontal` `ViolinHorizontal` `HexBin` `RugPlot` `ConfidenceInterval` `AreaRange` |
+| 关系与网络 | `ForceGraph` `BipartiteGraph` `MetroMap` `RadialTree` `ClusterGraph` `InfluenceMap` `TopicMap` `ValueNetwork` `LinkStrength` `NeighborhoodGraph` |
+| 时间与节奏 | `Burnup` `CumulativeFlow` `LeadTimeChart` `CycleTimeScatter` `DurationChart` `ActivityStrip` `SeasonalityHeatmap` `ReleaseTimeline` `TimeBudget` `WaitTimeChart` |
+| 层级与树（扩展） | `CirclePacking` `CollapsibleTree` `NestedSet` `ConeTree` `LayeredTree` `TreeCompare` `SunburstCompare` `IcicleCompare` `TreemapCompare` `TreeTable` |
+| 矩阵与网格 | `MosaicPlot` `CohortMatrix` `HeatTable` `ContingencyTable` `MatrixDiff` `BubbleMatrix` `PairMatrix` `CalendarCompare` `DensityMatrix` `GridMap` |
+| 卡片与信息 | `StatTiles` `Checklist` `StepCards` `TeamRoster` `ContactCard` `QuoteWall` `PricingTable` `FeatureCompare` `SpecSheet` `VersionMatrix` |
+| 极坐标与径向 | `PolarArea` `RadialStackedBar` `RadialLine` `Windmill` `Pinwheel` `SpiralChart` `ClockChart` `RadialProgress` `GaugeMulti` `SemiGauge` |
+| 流向与桑基 | `SankeyCircular` `FlowStream` `StageFlow` `RiverFlow` `GradientFlow` `SankeyCompare` `FlowRibbon` `ArcFlow` `StreamGraph` `TransitFlow` |
+| 文本与语义 | `WordCloud` `TagCloud` `KeywordMap` `SentimentStrip` `TermCompare` `ConceptMap` `AffinityMap` `HighlightCard` `NarrativeArc` `TopicDrift` |
+| 商业与增长 | `RetentionCurve` `CohortCurve` `RevenueBridge` `FunnelCompare` `UnitEconomics` `PricingLadder` `ChurnWaterfall` `GrowthStage` `MarketShare` `KpiScorecard` |
 
 </details>
 
@@ -246,7 +256,7 @@ agent-draw render --from data.json -o out.png --density compact --emphasis b
 ```
 自然语言 ──► AI 结构化抽取 ──► 布局解析 ──► SVG 渲染 ──► PNG 光栅化
                 core/ai/        core/layout/   core/charts/    core/export/
-                (多 provider)    (语义 → 几何)   (100 类型)      (resvg)
+                (多 provider)    (语义 → 几何)   (200 类型)      (resvg)
 ```
 
 ```
