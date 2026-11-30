@@ -139,6 +139,16 @@ import { depthHistogramDefinition } from './depth-histogram.js';
 import { branchBalanceDefinition } from './branch-balance.js';
 import { hierarchicalFlowDefinition } from './hierarchical-flow.js';
 import { ancestorPathDefinition } from './ancestor-path.js';
+import { mosaicPlotDefinition } from './mosaic-plot.js';
+import { cohortMatrixDefinition } from './cohort-matrix.js';
+import { heatTableDefinition } from './heat-table.js';
+import { contingencyTableDefinition } from './contingency-table.js';
+import { matrixDiffDefinition } from './matrix-diff.js';
+import { bubbleMatrixDefinition } from './bubble-matrix.js';
+import { pairMatrixDefinition } from './pair-matrix.js';
+import { calendarCompareDefinition } from './calendar-compare.js';
+import { densityMatrixDefinition } from './density-matrix.js';
+import { gridMapDefinition } from './grid-map.js';
 
 /**
  * 图表类型的事实源。
@@ -285,6 +295,16 @@ export const CHART_DEFINITIONS = [
   branchBalanceDefinition,
   hierarchicalFlowDefinition,
   ancestorPathDefinition,
+  mosaicPlotDefinition,
+  cohortMatrixDefinition,
+  heatTableDefinition,
+  contingencyTableDefinition,
+  matrixDiffDefinition,
+  bubbleMatrixDefinition,
+  pairMatrixDefinition,
+  calendarCompareDefinition,
+  densityMatrixDefinition,
+  gridMapDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
