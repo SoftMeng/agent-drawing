@@ -119,6 +119,16 @@ import { topicMapDefinition } from './topic-map.js';
 import { valueNetworkDefinition } from './value-network.js';
 import { linkStrengthDefinition } from './link-strength.js';
 import { neighborhoodGraphDefinition } from './neighborhood-graph.js';
+import { burnupDefinition } from './burnup.js';
+import { cumulativeFlowDefinition } from './cumulative-flow.js';
+import { throughputChartDefinition } from './throughput-chart.js';
+import { cycleTimeScatterDefinition } from './cycle-time-scatter.js';
+import { durationChartDefinition } from './duration-chart.js';
+import { activityStripDefinition } from './activity-strip.js';
+import { seasonalityHeatmapDefinition } from './seasonality-heatmap.js';
+import { releaseTimelineDefinition } from './release-timeline.js';
+import { timeBudgetDefinition } from './time-budget.js';
+import { waitTimeChartDefinition } from './wait-time-chart.js';
 
 /**
  * 图表类型的事实源。
@@ -245,6 +255,16 @@ export const CHART_DEFINITIONS = [
   valueNetworkDefinition,
   linkStrengthDefinition,
   neighborhoodGraphDefinition,
+  burnupDefinition,
+  cumulativeFlowDefinition,
+  throughputChartDefinition,
+  cycleTimeScatterDefinition,
+  durationChartDefinition,
+  activityStripDefinition,
+  seasonalityHeatmapDefinition,
+  releaseTimelineDefinition,
+  timeBudgetDefinition,
+  waitTimeChartDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
