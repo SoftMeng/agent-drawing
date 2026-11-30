@@ -3,7 +3,6 @@ import { layoutPack } from '../layout/engines/pack.js';
 import { densityFactor } from '../layout/resolve.js';
 import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
@@ -57,7 +56,7 @@ function render(ctx: ChartContext): string {
     const item = byId.get(node.id);
     if (!item) return;
     const fontSize = FONT.archItem;
-    const textWidth = measureText(item.label, fontSize);
+    const textWidth = ctx.metrics.width(item.label, fontSize);
 
     if (container) {
       // 容器名字贴在圆的上沿，内部留给子圆

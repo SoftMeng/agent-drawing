@@ -2,7 +2,6 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import {
   niceScale,
   plotFrame,
@@ -34,7 +33,7 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...rows.map((row) => measureText(row.group, FONT.axisLabel))) + SPACE.md;
+    Math.max(...rows.map((row) => ctx.metrics.width(row.group, FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const slot = plot.height / Math.max(1, rows.length);
   const span = scale.max - scale.min || 1;
@@ -70,7 +69,7 @@ function render(ctx: ChartContext): string {
           }),
         );
 
-        const textWidth = measureText(item.label, FONT.archItem);
+        const textWidth = ctx.metrics.width(item.label, FONT.archItem);
         const inside = width > textWidth + 16;
         parts.push(
           renderTextBlock({

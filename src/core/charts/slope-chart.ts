@@ -2,7 +2,6 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { niceScale } from './axis-kit.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -21,7 +20,7 @@ function render(ctx: ChartContext): string {
   const scale = niceScale(Math.min(...values), Math.max(...values));
   const span = scale.max - scale.min || 1;
 
-  const labelWidth = Math.max(...groups.map((group) => measureText(group, FONT.axisLabel))) + SPACE.md;
+  const labelWidth = Math.max(...groups.map((group) => ctx.metrics.width(group, FONT.axisLabel))) + SPACE.md;
   const plotWidth = ctx.area.width - labelWidth - SPACE.xl;
   const columnX = periods.map((_, index) => ctx.area.x + labelWidth + (plotWidth * (index + 0.5)) / periods.length);
   const yOf = (value: number) =>

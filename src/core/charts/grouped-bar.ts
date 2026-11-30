@@ -1,7 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import {
   formatTick,
   niceScale,
@@ -33,7 +32,7 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...scale.ticks.map((tick) => measureText(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+    Math.max(...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
 
   const categoryWidth = plot.width / categories.length;
@@ -77,7 +76,7 @@ function render(ctx: ChartContext): string {
   parts.push(
     renderLegend(
       series.map((name, index) => ({ label: name, color: ctx.color(index % 5) })),
-      { x: plot.x, y: plot.y - 9, font, ink: theme.mutedColor },
+      { x: plot.x, y: plot.y - 9, font, ink: theme.mutedColor, metrics: ctx.metrics },
     ),
   );
 

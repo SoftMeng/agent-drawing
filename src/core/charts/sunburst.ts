@@ -1,7 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderBand, renderSector } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { arcMidPoint } from '../shape/arc.js';
 import { tint } from '../util/color.js';
 import { FONT } from '../design/tokens.js';
@@ -65,7 +64,7 @@ function render(ctx: ChartContext): string {
     const mid = arcMidPoint(node.arc);
     const band = node.arc.r1 - node.arc.r0;
     const arcWidth = (node.arc.a1 - node.arc.a0) * ((node.arc.r0 + node.arc.r1) / 2);
-    const em = measureText(item.label, 100) / 100;
+    const em = ctx.metrics.width(item.label, 100) / 100;
     const fontSize = Math.max(
       10,
       Math.min(FONT.archItem, band * 0.42, em > 0 ? (arcWidth - 10) / em : FONT.archItem),

@@ -3,7 +3,6 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { renderLegend } from './legend-kit.js';
 import { formatTick, niceScale } from './axis-kit.js';
-import { measureText } from '../text/metrics.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
@@ -52,7 +51,7 @@ function render(ctx: ChartContext): string {
 
   const labelWidth = Math.min(
     200,
-    Math.max(...categories.map((category) => measureText(category, FONT.archItem))) + SPACE.lg,
+    Math.max(...categories.map((category) => ctx.metrics.width(category, FONT.archItem))) + SPACE.lg,
   );
   const plotX = ctx.area.x + labelWidth;
   const plotWidth = ctx.area.width - labelWidth;
@@ -70,7 +69,7 @@ function render(ctx: ChartContext): string {
     ctx.title(),
     renderLegend(
       levels.map((level) => ({ label: level, color: colorOf.get(level)! })),
-      { x: ctx.area.x, y: ctx.area.y - 30, font, ink: theme.mutedColor },
+      { x: ctx.area.x, y: ctx.area.y - 30, font, ink: theme.mutedColor, metrics: ctx.metrics },
     ),
   ];
 

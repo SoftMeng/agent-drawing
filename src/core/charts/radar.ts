@@ -1,7 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPolygon } from '../primitives/polygon.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { niceScale } from './axis-kit.js';
 import { FONT, SPACE } from '../design/tokens.js';
 

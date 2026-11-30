@@ -2,7 +2,8 @@ import type { FontPair } from '../types.js';
 
 /**
  * 字体栈以「拉丁 / CJK」分列。
- * 顺序原则：先列目标平台最可能存在的字体，再列跨平台兜底，最后列通用族。
+ * 拉丁首位是随包字体（assets/fonts/），度量表由它生成，渲染与度量同源；
+ * 其余名字留作浏览器端与系统环境的兜底。中文走系统字体，全角 1em，度量天然精确。
  */
 export const FONT_PAIRS: FontPair[] = [
   {
@@ -14,19 +15,19 @@ export const FONT_PAIRS: FontPair[] = [
   {
     id: 'sketch',
     name: 'Hand Drawn',
-    latin: '"Bradley Hand","Segoe Print","Ink Free","Comic Sans MS","Chalkboard SE","Marker Felt",cursive',
+    latin: '"Caveat","Bradley Hand","Segoe Print","Ink Free","Comic Sans MS","Chalkboard SE","Marker Felt",cursive',
     cjk: '"HanziPen SC","Xingkai SC","Kaiti SC","STKaiti","KaiTi","Yuanti SC","Hannotate SC","Hiragino Sans GB","PingFang SC",sans-serif',
   },
   {
     id: 'marker',
     name: 'Bold Marker',
-    latin: '"Marker Felt","Chalkboard SE","Comic Sans MS","Arial Black","Helvetica Neue",sans-serif',
+    latin: '"Permanent Marker","Marker Felt","Chalkboard SE","Comic Sans MS","Arial Black","Helvetica Neue",sans-serif',
     cjk: '"HanziPen SC","Yuanti SC","Hannotate SC","Hiragino Sans GB","PingFang SC",sans-serif',
   },
   {
     id: 'serif',
     name: 'Editorial Serif',
-    latin: '"Georgia","Charter","Iowan Old Style","Times New Roman",serif',
+    latin: '"Source Serif 4","Georgia","Charter","Iowan Old Style","Times New Roman",serif',
     cjk: '"Songti SC","STSong","SimSun","Source Han Serif SC","Noto Serif SC",serif',
   },
 ];

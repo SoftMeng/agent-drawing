@@ -4,7 +4,6 @@ import { densityFactor } from '../layout/resolve.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
@@ -86,7 +85,7 @@ function render(ctx: ChartContext): string {
         opacity: 0.9,
       }),
     );
-    const inside = measureText(item.label, FONT.archItem) < node.box.width - 16;
+    const inside = ctx.metrics.width(item.label, FONT.archItem) < node.box.width - 16;
     parts.push(
       renderTextBlock({
         lines: [truncateText(item.label, inside ? node.box.width - 16 : 160, FONT.archItem)],

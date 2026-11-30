@@ -4,7 +4,6 @@ import { renderPolyline } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { layoutTree } from '../layout/engines/index.js';
 import { densityFactor } from '../layout/resolve.js';
-import { measureText } from '../text/metrics.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -66,7 +65,7 @@ function render(ctx: ChartContext): string {
   layout.nodes.forEach((node, index) => {
     const item = byId.get(node.id);
     if (!item) return;
-    const width = Math.max(110, Math.min(200, measureText(item.label, FONT.archItem) + SPACE.xl * 2));
+    const width = Math.max(110, Math.min(200, ctx.metrics.width(item.label, FONT.archItem) + SPACE.xl * 2));
     body.push(
       renderNode({
         x: node.box.x + (node.box.width - width) / 2,

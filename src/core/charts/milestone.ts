@@ -4,7 +4,6 @@ import { renderLine } from '../primitives/connector.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
@@ -100,7 +99,7 @@ function render(ctx: ChartContext): string {
     const time = item.group?.trim();
     let below = axisY + MARKER / 2 + 14;
     if (time) {
-      const chipWidth = measureText(time, CHIP_SIZE) + CHIP_PAD * 2;
+      const chipWidth = ctx.metrics.width(time, CHIP_SIZE) + CHIP_PAD * 2;
       parts.push(
         renderPanel({
           x: cx - chipWidth / 2,

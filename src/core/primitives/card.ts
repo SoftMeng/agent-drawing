@@ -2,6 +2,7 @@ import type { FontPair } from '../types.js';
 import { shapePath, type NodeShape } from '../shape/paths.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
+import { metricsFor } from '../text/metrics.js';
 import { el } from './attrs.js';
 
 export interface CardIcon {
@@ -112,7 +113,8 @@ export function renderCard(options: CardOptions): string {
   const textWidth = Math.max(0, width - textX - padding);
   const descSize = description ? fontSize * 0.72 : 0;
   const maxLines = description ? 1 : Math.max(1, Math.floor((height - padding * 2) / (fontSize * 1.2)));
-  const lines = fitText(label, { maxWidth: textWidth, fontSize, maxLines, behavior: 'wrap' }).lines;
+  const metrics = metricsFor(options.font.id);
+  const lines = fitText(label, { maxWidth: textWidth, fontSize, maxLines, behavior: 'wrap', metrics }).lines;
   const blockH = lines.length * fontSize * 1.2 + (description ? descSize * 1.25 : 0);
   const top = (height - blockH) / 2;
 

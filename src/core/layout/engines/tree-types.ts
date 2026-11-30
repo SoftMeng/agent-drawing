@@ -19,4 +19,6 @@ export interface TreeRequest {
   spacing: number;
   /** 展开方向：竖向（组织架构树）/ 横向（思维导图、横向树） */
   direction?: 'vertical' | 'horizontal';
+  /** 文字宽度实测：节点尺寸按真实字体算，缺省用经验表 */
+  measure?: (text: string, fontSize: number) => number;
 }

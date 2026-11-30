@@ -10,7 +10,6 @@ import {
   renderValueAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /** 双轴折线图：左轴读 value，右轴读 secondary。 */
@@ -33,9 +32,9 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...leftScale.ticks.map((tick) => measureText(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+    Math.max(...leftScale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
   const rightWidth =
-    Math.max(...rightScale.ticks.map((tick) => measureText(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+    Math.max(...rightScale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const plotWidth = plot.width - rightWidth;
   const step = items.length > 1 ? plotWidth / (items.length - 1) : 0;

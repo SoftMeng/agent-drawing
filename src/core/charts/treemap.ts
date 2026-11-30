@@ -2,7 +2,6 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderNode } from '../primitives/node.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { tint } from '../util/color.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 import { layoutTreemap } from '../layout/engines/index.js';
@@ -64,7 +63,7 @@ function render(ctx: ChartContext): string {
   for (const [index, node] of layout.nodes.entries()) {
     const item = byId.get(node.id);
     if (!item) continue;
-    const em = measureText(item.label, 100) / 100;
+    const em = ctx.metrics.width(item.label, 100) / 100;
     const fontSize = Math.max(
       10,
       Math.min(

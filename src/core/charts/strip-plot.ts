@@ -8,7 +8,6 @@ import {
   renderBottomAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /** 散点带：同一分类的样本铺在一条数轴上，位置即取值。 */
@@ -29,8 +28,8 @@ function render(ctx: ChartContext): string {
   const groups = [...new Set(items.map((item) => item.group ?? item.label))];
   const labelWidth =
     Math.max(
-      ...scale.ticks.map((tick) => measureText(formatTick(tick), FONT.axisLabel)),
-      ...groups.map((group) => measureText(group, FONT.axisLabel)),
+      ...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel)),
+      ...groups.map((group) => ctx.metrics.width(group, FONT.axisLabel)),
     ) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const span = scale.max - scale.min || 1;

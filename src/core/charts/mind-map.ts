@@ -21,6 +21,7 @@ function render(ctx: ChartContext): string {
     })),
     area: ctx.area,
     spacing: densityFactor(hints),
+    measure: (text, fontSize) => ctx.metrics.width(text, fontSize),
   });
 
   const rootId = rootOf(layout);

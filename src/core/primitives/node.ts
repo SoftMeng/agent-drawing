@@ -1,6 +1,7 @@
 import type { FontPair, TextBehavior, Theme } from '../types.js';
 import { readableText } from '../util/color.js';
 import { fitText } from '../text/layout.js';
+import { metricsFor } from '../text/metrics.js';
 import { renderTextBlock } from '../text/render.js';
 import { shapePath, type NodeShape } from '../shape/paths.js';
 import { el } from './attrs.js';
@@ -94,11 +95,13 @@ export function renderNode(options: NodeOptions): string {
   const baseSize = Math.max(10, Math.min(fontSize, 24)) * (diamond ? 0.75 : 1);
   const descSize = Math.max(10, baseSize * 0.62);
 
+  const metrics = metricsFor(options.font.id);
   const labelFit = fitText(label, {
     maxWidth: contentW,
     fontSize: baseSize,
     behavior: textBehavior,
     maxLines: 2,
+    metrics,
   });
   const descFit = description
     ? fitText(description, {
@@ -106,6 +109,7 @@ export function renderNode(options: NodeOptions): string {
         fontSize: descSize,
         behavior: textBehavior === 'wrap' ? 'wrap' : 'truncate',
         maxLines: 2,
+        metrics,
       })
     : null;
 

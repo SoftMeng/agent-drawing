@@ -1,5 +1,6 @@
 import type { FontPair, Theme } from '../types.js';
 import { fitText } from '../text/layout.js';
+import { metricsFor } from '../text/metrics.js';
 import { renderTextBlock } from '../text/render.js';
 import { el } from './attrs.js';
 
@@ -20,7 +21,14 @@ export function renderTitle(options: TitleOptions): string {
   if (!title) return '';
 
   const fontSize = handDrawn ? 32 : 28;
-  const fit = fitText(title, { maxWidth: width * 0.86, fontSize, behavior: 'shrink', minFontSize: 18, maxLines: 2 });
+  const fit = fitText(title, {
+    maxWidth: width * 0.86,
+    fontSize,
+    behavior: 'shrink',
+    minFontSize: 18,
+    maxLines: 2,
+    metrics: metricsFor(options.font.id),
+  });
 
   const block = renderTextBlock({
     lines: fit.lines,

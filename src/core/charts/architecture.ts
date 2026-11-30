@@ -5,7 +5,6 @@ import { renderCard } from '../primitives/card.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { renderTitle } from '../primitives/title.js';
-import { measureText } from '../text/metrics.js';
 import { tint } from '../util/color.js';
 import { FONT, RADIUS, clamp } from '../design/tokens.js';
 import { DIAGRAM, PANEL_ACCENTS, ICON_ACCENTS, CARD_PADDING, ICON_SIZE, ICON_GAP } from '../theme/diagram.js';
@@ -124,7 +123,7 @@ function render(ctx: ChartContext): string {
   for (const group of layout.groups) {
     if (!group.label || !group.labelPoint) continue;
     const size = zoneIds.has(group.id) ? FONT.archZone : FONT.archGroup;
-    const width = measureText(group.label, size);
+    const width = ctx.metrics.width(group.label, size);
     const centered = zoneIds.has(group.id);
     titleBoxes.push({
       x: centered ? group.labelPoint.x - width / 2 : group.labelPoint.x - 4,
@@ -139,6 +138,7 @@ function render(ctx: ChartContext): string {
     cards: cardBoxes,
     titles: titleBoxes,
     font,
+    metrics: ctx.metrics,
     handDrawn: isHandDrawn,
     seed,
   });

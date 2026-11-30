@@ -6,7 +6,6 @@ import { pickRankdir } from '../layout/direction.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
 import { densityFactor } from '../layout/resolve.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /** 状态机：状态与迁移条件，流转方向恒为从左到右。 */
@@ -22,7 +21,7 @@ function render(ctx: ChartContext): string {
 
   const layout = layoutWithEngine({
     nodes: nodes.map((node) => {
-      const width = Math.max(120, Math.min(220, measureText(node.label, FONT.nodeLabel) + SPACE.xxl * 2));
+      const width = Math.max(120, Math.min(220, ctx.metrics.width(node.label, FONT.nodeLabel) + SPACE.xxl * 2));
       return {
         id: node.id,
         width,

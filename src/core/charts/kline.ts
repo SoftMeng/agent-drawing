@@ -10,7 +10,6 @@ import {
   renderValueAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /** K 线图：每期四个数依次是开、高、低、收。 */
@@ -43,7 +42,7 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...scale.ticks.map((tick) => measureText(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+    Math.max(...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const slot = plot.width / Math.max(1, candles.length);
   const span = scale.max - scale.min || 1;

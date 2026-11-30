@@ -2,7 +2,7 @@ import type { FontPair } from '../types.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
+import { measureText, type TextMetrics } from '../text/metrics.js';
 import { pointAtPath, type Point, type Rect } from '../util/geometry.js';
 import { FONT } from '../design/tokens.js';
 import { DIAGRAM } from '../theme/diagram.js';
@@ -51,6 +51,8 @@ export interface EdgeLayerInput {
   /** 各级标题占位：标签不许压 */
   titles: Rect[];
   font: FontPair;
+  /** 真实字体度量：边标签宽度按它算 */
+  metrics?: TextMetrics;
   handDrawn: boolean;
   seed: number;
 }
@@ -85,7 +87,8 @@ export function renderEdgeLayer(input: EdgeLayerInput): {
     );
 
     if (!edge.label) continue;
-    const labelWidth = measureText(edge.label, FONT.edgeLabel) + 12;
+    const labelWidth =
+      (input.metrics ? input.metrics.width(edge.label, FONT.edgeLabel) : measureText(edge.label, FONT.edgeLabel)) + 12;
     const spot = labelSpot(edge.points, labelWidth, input.cards, input.titles);
     occupied.push({
       x: spot.x - labelWidth / 2,

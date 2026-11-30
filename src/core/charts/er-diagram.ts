@@ -5,7 +5,6 @@ import { renderPolyline } from '../primitives/connector.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
 import { densityFactor } from '../layout/resolve.js';
-import { measureText } from '../text/metrics.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -24,8 +23,8 @@ function render(ctx: ChartContext): string {
     nodes: nodes.map((node) => {
       const attributes = (node.description ?? '').split('\n').filter(Boolean);
       const contentWidth = Math.max(
-        measureText(node.label, FONT.nodeLabel),
-        ...attributes.map((line) => measureText(line, FONT.archItem)),
+        ctx.metrics.width(node.label, FONT.nodeLabel),
+        ...attributes.map((line) => ctx.metrics.width(line, FONT.archItem)),
       );
       const width = Math.max(150, Math.min(260, contentWidth + SPACE.xl * 2));
       const height = 52 + attributes.length * 24;

@@ -4,7 +4,6 @@ import { densityFactor } from '../layout/resolve.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS, clamp } from '../design/tokens.js';
 
@@ -72,7 +71,7 @@ function render(ctx: ChartContext): string {
     );
 
     // 大数字：按卡宽定字号，保证一行放得下
-    const em = value ? measureText(value, 100) / 100 : 0;
+    const em = value ? ctx.metrics.width(value, 100) / 100 : 0;
     const valueSize = clamp(
       value && em > 0 ? (node.box.width - 40) / em : FONT.nodeLabel,
       26,

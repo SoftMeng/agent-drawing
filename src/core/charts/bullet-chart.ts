@@ -3,7 +3,6 @@ import { renderPanel } from '../primitives/band.js';
 import { renderLine } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { formatTick } from './axis-kit.js';
-import { measureText } from '../text/metrics.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
@@ -24,7 +23,7 @@ function render(ctx: ChartContext): string {
 
   const labelWidth = Math.min(
     220,
-    Math.max(...items.map((item) => measureText(item.label, FONT.archItem))) + SPACE.lg,
+    Math.max(...items.map((item) => ctx.metrics.width(item.label, FONT.archItem))) + SPACE.lg,
   );
   const valueWidth = 72;
   const plotX = ctx.area.x + labelWidth;

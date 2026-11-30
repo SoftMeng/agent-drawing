@@ -3,7 +3,6 @@ import { renderPanel } from '../primitives/band.js';
 import { renderLine } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import {
   centeredRowTop,
   niceScale,
@@ -37,7 +36,7 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...items.map((item) => measureText(item.label, FONT.axisLabel))) + SPACE.md;
+    Math.max(...items.map((item) => ctx.metrics.width(item.label, FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const barHeight = Math.min(22, plot.height / Math.max(1, items.length) * 0.42);
   const slot = Math.min(plot.height / Math.max(1, items.length), barHeight * 2.2);

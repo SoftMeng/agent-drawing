@@ -4,6 +4,7 @@ import type { ResolvedRenderOptions } from '../render-options.js';
 import type { Rng } from '../util/rng.js';
 import type { Point, Rect } from '../util/geometry.js';
 import type { ArrowMarker } from '../primitives/connector.js';
+import type { TextMetrics } from '../text/metrics.js';
 
 export type { Point, Rect };
 
@@ -19,6 +20,8 @@ export interface ChartContext {
   /** 内容区中心 */
   center: Point;
   marker: ArrowMarker;
+  /** 当前主题的真实字体度量：排版按它算，渲染按随包字体走 */
+  metrics: TextMetrics;
   color(index: number): string;
   /** 依填充亮度返回可读的前景/描边色 */
   ink(fill: string): string;

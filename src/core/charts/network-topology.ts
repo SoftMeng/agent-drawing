@@ -4,7 +4,6 @@ import { renderPolyline } from '../primitives/connector.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
 import { densityFactor } from '../layout/resolve.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /** 网络拓扑：节点是圆形端点，连线表达链路。 */
@@ -22,7 +21,7 @@ function render(ctx: ChartContext): string {
     nodes: nodes.map((node) => {
       const size = Math.max(
         84,
-        Math.min(150, measureText(node.label, FONT.archItem) + SPACE.xl * 2),
+        Math.min(150, ctx.metrics.width(node.label, FONT.archItem) + SPACE.xl * 2),
       );
       return { id: node.id, width: size, height: size, minWidth: 70, minHeight: 70 } satisfies EngineNodeSpec;
     }),

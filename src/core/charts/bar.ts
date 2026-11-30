@@ -3,7 +3,6 @@ import { renderPanel } from '../primitives/band.js';
 import { renderLine } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE, clamp } from '../design/tokens.js';
 import { densityFactor, isEmphasized } from '../layout/resolve.js';
 
@@ -25,7 +24,7 @@ function render(ctx: ChartContext): string {
   const maxValue = Math.max(...values, 0) || 1;
 
   const labelWidth = clamp(
-    Math.max(...items.map((item) => measureText(item.label, FONT.axisLabel)), MIN_LABEL_W),
+    Math.max(...items.map((item) => ctx.metrics.width(item.label, FONT.axisLabel)), MIN_LABEL_W),
     MIN_LABEL_W,
     area.width * 0.24,
   );

@@ -1,7 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPolygon } from '../primitives/polygon.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { niceScale } from './axis-kit.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -22,7 +21,7 @@ function render(ctx: ChartContext): string {
   const scale = niceScale(Math.min(...values, 0), Math.max(...values));
   const center = { x: ctx.area.x + ctx.area.width / 2, y: ctx.area.y + ctx.area.height / 2 };
   const labelRoom = Math.max(
-    ...dimensions.map((dimension) => measureText(dimension, FONT.axisLabel)),
+    ...dimensions.map((dimension) => ctx.metrics.width(dimension, FONT.axisLabel)),
   );
   const radius = Math.min(ctx.area.width / 2 - labelRoom - SPACE.md, ctx.area.height / 2 - FONT.axisLabel * 3);
   const span = scale.max - scale.min || 1;

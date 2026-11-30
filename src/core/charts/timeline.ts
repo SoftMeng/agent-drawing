@@ -2,7 +2,6 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderNode, renderFocusFrame } from '../primitives/node.js';
 import { renderChevron, renderLine } from '../primitives/connector.js';
 import { renderDot } from '../primitives/mark.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE, clamp } from '../design/tokens.js';
 import { densityFactor, widthWeight, EMPHASIS_STROKE } from '../layout/resolve.js';
 
@@ -24,7 +23,7 @@ function render(ctx: ChartContext): string {
   const parts: string[] = [ctx.title()];
 
   const cardWidth = clamp(
-    Math.max(...items.map((item) => Math.max(measureText(item.label, FONT.nodeLabel), measureText(item.description ?? '', FONT.nodeDesc)))) + SPACE.xxl,
+    Math.max(...items.map((item) => Math.max(ctx.metrics.width(item.label, FONT.nodeLabel), ctx.metrics.width(item.description ?? '', FONT.nodeDesc)))) + SPACE.xxl,
     MIN_CARD_W,
     MAX_CARD_W,
   );

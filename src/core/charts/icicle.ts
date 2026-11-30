@@ -4,7 +4,6 @@ import { densityFactor } from '../layout/resolve.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
@@ -93,7 +92,7 @@ function render(ctx: ChartContext): string {
       }),
     );
 
-    const em = measureText(item.label, 100) / 100;
+    const em = ctx.metrics.width(item.label, 100) / 100;
     const room = Math.max(8, node.box.width - 12);
     const fontSize = Math.max(
       FONT.archItemMin,

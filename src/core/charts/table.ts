@@ -2,7 +2,6 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, RADIUS, clamp } from '../design/tokens.js';
 import { densityFactor, isEmphasized } from '../layout/resolve.js';
 
@@ -25,7 +24,7 @@ function render(ctx: ChartContext): string {
   const firstWidth =
     columnCount === 1
       ? area.width
-      : clamp(measureText(model.headers[0] ?? '', FONT.tableHead) + CELL_PAD * 2, MIN_FIRST_COL, area.width * 0.35);
+      : clamp(ctx.metrics.width(model.headers[0] ?? '', FONT.tableHead) + CELL_PAD * 2, MIN_FIRST_COL, area.width * 0.35);
   const otherWidth = columnCount === 1 ? 0 : (area.width - firstWidth) / (columnCount - 1);
   const widths = model.headers.map((_, column) => (column === 0 ? firstWidth : otherWidth));
 

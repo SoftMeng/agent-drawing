@@ -2,7 +2,6 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { niceScale, plotFrame, renderBottomAxis, type AxisStyle } from './axis-kit.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -24,12 +23,12 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...rows.map((row) => measureText(row, FONT.axisLabel))) + SPACE.md;
+    Math.max(...rows.map((row) => ctx.metrics.width(row, FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const half = plot.width / 2;
   const zero = plot.x + half;
   // 中缝留给年龄标签，两侧条形不压字
-  const centerGap = Math.max(56, measureText('31-45', FONT.axisLabel) + 16);
+  const centerGap = Math.max(56, ctx.metrics.width('31-45', FONT.axisLabel) + 16);
   const span = scale.max - scale.min || 1;
   const barHeight = Math.min(22, (plot.height / Math.max(1, rows.length)) * 0.6);
 

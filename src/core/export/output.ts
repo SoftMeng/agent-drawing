@@ -1,6 +1,7 @@
 import { writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { mkdir } from 'node:fs/promises';
+import { bundledFontFiles, DEFAULT_FONT_FAMILY } from './fonts.js';
 
 export interface RasterOptions {
   /** 目标宽度（px）。缺省按 SVG 原始尺寸。 */
@@ -32,11 +33,8 @@ export async function rasterize(svg: string, options: RasterOptions = {}): Promi
   const resvg = new Resvg(svg, {
     font: {
       loadSystemFonts: true,
-      defaultFontFamily: 'Arial',
-      sansSerifFamily: 'Arial',
-      serifFamily: 'Times New Roman',
-      cursiveFamily: 'Bradley Hand',
-      monospaceFamily: 'Menlo',
+      defaultFontFamily: DEFAULT_FONT_FAMILY,
+      fontFiles: bundledFontFiles(),
       fontDirs: options.fontDirs,
     },
     fitTo: options.width ? { mode: 'width', value: options.width } : { mode: 'original' },

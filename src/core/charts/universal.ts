@@ -3,7 +3,6 @@ import { renderNode, renderFocusFrame } from '../primitives/node.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { renderBand } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { semanticColor } from '../theme/semantic.js';
 import { FONT, RADIUS, SPACE, clamp } from '../design/tokens.js';
 import { pickRankdir } from '../layout/direction.js';
@@ -25,8 +24,8 @@ interface NodeSpec {
 }
 
 function nodeSize(ctx: ChartContext, node: NodeSpec): Omit<EngineNodeSpec, 'id'> {
-  const labelWidth = measureText(node.label, FONT.nodeLabel);
-  const descWidth = node.description ? measureText(node.description, FONT.nodeDesc) : 0;
+  const labelWidth = ctx.metrics.width(node.label, FONT.nodeLabel);
+  const descWidth = node.description ? ctx.metrics.width(node.description, FONT.nodeDesc) : 0;
   const contentWidth = Math.max(labelWidth, descWidth);
   const decision = node.type === 'decision';
 
@@ -96,7 +95,7 @@ function render(ctx: ChartContext): string {
 
     if (!edge.label) continue;
     const anchor = edge.labelPoint ?? edge.points[Math.floor(edge.points.length / 2)]!;
-    const labelWidth = measureText(edge.label, FONT.edgeLabel) + SPACE.lg;
+    const labelWidth = ctx.metrics.width(edge.label, FONT.edgeLabel) + SPACE.lg;
     body.push(
       renderBand({
         x: anchor.x - labelWidth / 2,

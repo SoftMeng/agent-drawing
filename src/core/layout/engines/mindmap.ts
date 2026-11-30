@@ -35,9 +35,10 @@ export function layoutMindMap(request: TreeRequest): EngineLayout {
   const rawWidth = new Map<string, number>();
   for (const node of layout.descendants()) {
     const label = node.data.label.trim();
+    const width = request.measure ? request.measure(label, FONT_SIZE) : measureText(label, FONT_SIZE);
     rawWidth.set(
       node.data.id,
-      label ? clamp(measureText(label, FONT_SIZE) + H_PAD * 2, MIN_NODE_W, MAX_NODE_W) : JUNCTION_W,
+      label ? clamp(width + H_PAD * 2, MIN_NODE_W, MAX_NODE_W) : JUNCTION_W,
     );
   }
 

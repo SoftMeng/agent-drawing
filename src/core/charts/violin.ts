@@ -9,7 +9,6 @@ import {
   renderValueAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /** 小提琴图：每个分类的分布形状，宽度即该处的密度。 */
@@ -37,7 +36,7 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...scale.ticks.map((tick) => measureText(formatTick(tick), FONT.axisLabel))) + SPACE.md;
+    Math.max(...scale.ticks.map((tick) => ctx.metrics.width(formatTick(tick), FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const slot = plot.width / series.length;
   const span = scale.max - scale.min || 1;

@@ -2,7 +2,6 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { measureText } from '../text/metrics.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
@@ -18,7 +17,7 @@ function render(ctx: ChartContext): string {
   const listTop = ctx.area.y + (ctx.area.height - rowHeight * items.length) / 2;
   const labelWidth = Math.min(
     220,
-    Math.max(...items.map((item) => measureText(item.label, FONT.archItem))) + 16,
+    Math.max(...items.map((item) => ctx.metrics.width(item.label, FONT.archItem))) + 16,
   );
   const barArea = ctx.area.width - labelWidth - 72;
 

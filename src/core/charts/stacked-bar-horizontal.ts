@@ -1,7 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import {
   centeredRowTop,
   niceScale,
@@ -37,7 +36,7 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...categories.map((category) => measureText(category, FONT.axisLabel))) + SPACE.md;
+    Math.max(...categories.map((category) => ctx.metrics.width(category, FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const barHeight = Math.min(46, plot.height / Math.max(1, categories.length) * 0.56);
   // 行距有上限：条目少时不该拉成稀疏长条

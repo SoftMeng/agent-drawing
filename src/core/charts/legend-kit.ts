@@ -1,7 +1,7 @@
 import type { FontPair } from '../types.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
+import { measureText, type TextMetrics } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /**
@@ -20,6 +20,8 @@ export interface LegendOptions {
   font: FontPair;
   ink: string;
   fontSize?: number;
+  /** 真实字体度量：没给就用经验表 */
+  metrics?: TextMetrics;
 }
 
 /** 横向图例：从 x 起依次排布色块与名称。 */
@@ -51,7 +53,10 @@ export function renderLegend(entries: LegendEntry[], options: LegendOptions): st
         anchor: 'start',
       }),
     );
-    cursor += 16 + measureText(entry.label, fontSize) + SPACE.xl;
+    const labelWidth = options.metrics
+      ? options.metrics.width(entry.label, fontSize)
+      : measureText(entry.label, fontSize);
+    cursor += 16 + labelWidth + SPACE.xl;
   }
 
   return parts.join('');

@@ -5,7 +5,6 @@ import { renderPolyline } from '../primitives/connector.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
 import { densityFactor } from '../layout/resolve.js';
-import { measureText } from '../text/metrics.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
@@ -34,7 +33,7 @@ function render(ctx: ChartContext): string {
     nodes: nodes.map<EngineNodeSpec>((node) => {
       const width = Math.max(
         120,
-        Math.min(240, measureText(node.label, FONT.archItem) + CARD_CHROME + BADGE_SPACE),
+        Math.min(240, ctx.metrics.width(node.label, FONT.archItem) + CARD_CHROME + BADGE_SPACE),
       );
       return { id: node.id, width, height: 54, minWidth: 112, minHeight: 48 };
     }),

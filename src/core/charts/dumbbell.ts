@@ -9,7 +9,6 @@ import {
   renderRowAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { measureText } from '../text/metrics.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /** 哑铃图：每个分类两个端点之间的差距。 */
@@ -39,7 +38,7 @@ function render(ctx: ChartContext): string {
     labelSize: FONT.axisLabel,
   };
   const labelWidth =
-    Math.max(...rows.map((row) => measureText(row.group, FONT.axisLabel))) + SPACE.md;
+    Math.max(...rows.map((row) => ctx.metrics.width(row.group, FONT.axisLabel))) + SPACE.md;
   const plot = plotFrame(ctx.area, labelWidth, FONT.axisLabel * 2.6);
   const slot = plot.height / Math.max(1, rows.length);
   const span = scale.max - scale.min || 1;

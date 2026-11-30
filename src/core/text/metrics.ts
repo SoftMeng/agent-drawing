@@ -1,8 +1,13 @@
+import { FONT_METRICS } from '../theme/font-metrics.js';
+
 /**
- * 字宽度量：用脚本感知的经验宽度表估算文本宽度（单位：em）。
- * 不引入字体解析库 —— 图表标签长度有限，±5% 的精度足够，避免为一个度量问题背上 opentype/fontkit。
+ * 字宽度量。
+ *
+ * 首选真实字体表（开发期由 `scripts/generate-font-metrics.ts` 从随包字体生成），
+ * 表里没有的字符才回退到脚本感知的经验宽度表 —— 经验表只对中文准确，拉丁误差可达 20%。
  */
 
+/** 经验表：按字符类别给宽度（单位 em）。只作未知字体的兜底。 */
 const NARROW = new Set([...'ijltfrI.,;:!|\'"`()[]{}·']);
 const WIDE = new Set([...'mwMW@%&']);
 
@@ -14,7 +19,7 @@ export function isCjk(ch: string): boolean {
   if (code >= 0x3040 && code <= 0x30ff) return true; // 假名
   if (code >= 0x3100 && code <= 0x312f) return true; // 注音
   if (code >= 0x3130 && code <= 0x318f) return true; // Hangul 兼容
-  if (code >= 0x31c0 && code <= 0x31ef) return true; // 中日韩笔画
+  if (code >= 0x31c0 && code <= 0x31ef) return true; // Hangul 笔画
   if (code >= 0x3200 && code <= 0x32ff) return true; // 带圈字符
   if (code >= 0x3400 && code <= 0x4dbf) return true; // 扩展 A
   if (code >= 0x4e00 && code <= 0x9fff) return true; // 基本区
@@ -27,7 +32,7 @@ export function isCjk(ch: string): boolean {
   return false;
 }
 
-/** 单字符宽度（em 比例） */
+/** 经验单字符宽度（em）。 */
 export function charWidth(ch: string): number {
   if (isCjk(ch)) return 1;
   if (ch === ' ') return 0.27;
@@ -40,14 +45,61 @@ export function charWidth(ch: string): number {
   return 0.55;
 }
 
-/** 文本宽度（em 比例，不含字号） */
+/** 经验文本宽度（em，不含字号）。 */
 export function measureEm(text: string): number {
   let total = 0;
   for (const ch of text) total += charWidth(ch);
   return total;
 }
 
-/** 文本宽度（像素） */
+/** 经验文本宽度（px）。未知字体时的兜底。 */
 export function measureText(text: string, fontSize: number): number {
   return measureEm(text) * fontSize;
+}
+
+/** 文字度量：给出真实渲染宽度。 */
+export interface TextMetrics {
+  /** 文本宽度（px） */
+  width(text: string, fontSize: number): number;
+}
+
+const tables = new Map<string, Map<number, number>>();
+
+/** 解析生成物里的宽度表：码位 → em 宽度。 */
+function tableOf(fontId: string): Map<number, number> | undefined {
+  const cached = tables.get(fontId);
+  if (cached) return cached;
+  const raw = FONT_METRICS[fontId];
+  if (!raw) return undefined;
+
+  const table = new Map<number, number>();
+  for (const entry of raw.split(' ')) {
+    const [code, width] = entry.split(':');
+    table.set(Number(code), Number(width));
+  }
+  tables.set(fontId, table);
+  return table;
+}
+
+/**
+ * 取某个主题字体的度量。
+ * 拉丁字宽来自真实字体；中文按全角 1em（任何中文字体都是全角，精确）。
+ */
+export function metricsFor(fontId: string): TextMetrics {
+  const table = tableOf(fontId);
+  if (!table) {
+    return { width: (text, fontSize) => measureText(text, fontSize) };
+  }
+
+  return {
+    width(text, fontSize) {
+      let em = 0;
+      for (const ch of text) {
+        const code = ch.codePointAt(0) ?? 0;
+        const exact = isCjk(ch) ? 1 : table.get(code);
+        em += exact ?? charWidth(ch);
+      }
+      return em * fontSize;
+    },
+  };
 }

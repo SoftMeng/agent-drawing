@@ -1,7 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { measureText } from '../text/metrics.js';
 import { tint } from '../util/color.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -16,7 +15,7 @@ function render(ctx: ChartContext): string {
   const columns = [...new Set(items.map((item) => item.label))];
   const maxValue = Math.max(...items.map((item) => item.value!), 0) || 1;
 
-  const labelWidth = Math.max(...rows.map((row) => measureText(row, FONT.axisLabel))) + SPACE.md;
+  const labelWidth = Math.max(...rows.map((row) => ctx.metrics.width(row, FONT.axisLabel))) + SPACE.md;
   const columnWidth = ctx.area.width - labelWidth;
   const cellWidth = columnWidth / columns.length;
   const cellHeight = Math.min(
