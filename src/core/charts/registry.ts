@@ -159,6 +159,16 @@ import { pricingTableDefinition } from './pricing-table.js';
 import { featureCompareDefinition } from './feature-compare.js';
 import { specSheetDefinition } from './spec-sheet.js';
 import { versionMatrixDefinition } from './version-matrix.js';
+import { polarAreaDefinition } from './polar-area.js';
+import { radialStackedBarDefinition } from './radial-stacked-bar.js';
+import { radialLineDefinition } from './radial-line.js';
+import { windmillDefinition } from './windmill.js';
+import { pinwheelDefinition } from './pinwheel.js';
+import { spiralChartDefinition } from './spiral-chart.js';
+import { clockChartDefinition } from './clock-chart.js';
+import { radialProgressDefinition } from './radial-progress.js';
+import { gaugeMultiDefinition } from './gauge-multi.js';
+import { semiGaugeDefinition } from './semi-gauge.js';
 
 /**
  * 图表类型的事实源。
@@ -325,6 +335,16 @@ export const CHART_DEFINITIONS = [
   featureCompareDefinition,
   specSheetDefinition,
   versionMatrixDefinition,
+  polarAreaDefinition,
+  radialStackedBarDefinition,
+  radialLineDefinition,
+  windmillDefinition,
+  pinwheelDefinition,
+  spiralChartDefinition,
+  clockChartDefinition,
+  radialProgressDefinition,
+  gaugeMultiDefinition,
+  semiGaugeDefinition,
 ] as const;
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];

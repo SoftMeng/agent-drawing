@@ -2743,6 +2743,134 @@ export const TYPE_FIXTURES: Record<DiagramType, Fixture> = {
       },
     },
   },
+  PolarArea: {
+    file: 'polarArea.json',
+    data: {
+  title: '各渠道订单构成',
+  items: [
+    { id: 'pa1', label: '搜索', value: 320 },
+    { id: 'pa2', label: '社交', value: 240 },
+    { id: 'pa3', label: '直播', value: 180 },
+    { id: 'pa4', label: '门店', value: 120 },
+    { id: 'pa5', label: '邮件', value: 60 },
+  ],
+    },
+  },
+  RadialStackedBar: {
+    file: 'radialStackedBar.json',
+    data: {
+  title: '各分类构成',
+  items: [
+    { id: 'rs1', label: '华东', group: '线上', value: 320 },
+    { id: 'rs2', label: '华东', group: '线下', value: 180 },
+    { id: 'rs3', label: '华北', group: '线上', value: 260 },
+    { id: 'rs4', label: '华北', group: '线下', value: 140 },
+    { id: 'rs5', label: '华南', group: '线上', value: 210 },
+    { id: 'rs6', label: '华南', group: '线下', value: 220 },
+  ],
+    },
+  },
+  RadialLine: {
+    file: 'radialLine.json',
+    data: {
+  title: '一周节律',
+  items: [
+    { id: 'rl1', label: '周一', value: 42 },
+    { id: 'rl2', label: '周二', value: 58 },
+    { id: 'rl3', label: '周三', value: 71 },
+    { id: 'rl4', label: '周四', value: 66 },
+    { id: 'rl5', label: '周五', value: 88 },
+    { id: 'rl6', label: '周六', value: 54 },
+    { id: 'rl7', label: '周日', value: 37 },
+  ],
+    },
+  },
+  Windmill: {
+    file: 'windmill.json',
+    data: {
+  title: '流量来源构成',
+  items: [
+    { id: 'wm1', label: '自然', value: 40 },
+    { id: 'wm2', label: '推荐', value: 28 },
+    { id: 'wm3', label: '投放', value: 18 },
+    { id: 'wm4', label: '私域', value: 14 },
+  ],
+    },
+  },
+  Pinwheel: {
+    file: 'pinwheel.json',
+    data: {
+  title: '转化来源构成',
+  items: [
+    { id: 'pw1', label: '直达', value: 46 },
+    { id: 'pw2', label: '跳转', value: 24 },
+    { id: 'pw3', label: '分享', value: 18 },
+    { id: 'pw4', label: '搜索', value: 12 },
+  ],
+    },
+  },
+  SpiralChart: {
+    file: 'spiralChart.json',
+    data: {
+  title: '逐轮推进',
+  items: [
+    { id: 'sc1', label: '第一轮', value: 12 },
+    { id: 'sc2', label: '第二轮', value: 24 },
+    { id: 'sc3', label: '第三轮', value: 33 },
+    { id: 'sc4', label: '第四轮', value: 48 },
+    { id: 'sc5', label: '第五轮', value: 56 },
+    { id: 'sc6', label: '第六轮', value: 72 },
+  ],
+    },
+  },
+  ClockChart: {
+    file: 'clockChart.json',
+    data: {
+  title: '一天各时段活跃',
+  items: [
+    { id: 'ck1', label: '6点', value: 12 },
+    { id: 'ck2', label: '9点', value: 46 },
+    { id: 'ck3', label: '12点', value: 68 },
+    { id: 'ck4', label: '15点', value: 54 },
+    { id: 'ck5', label: '18点', value: 82 },
+    { id: 'ck6', label: '21点', value: 96 },
+    { id: 'ck7', label: '24点', value: 38 },
+  ],
+    },
+  },
+  RadialProgress: {
+    file: 'radialProgress.json',
+    data: {
+  title: '季度目标达成',
+  items: [
+    { id: 'rp1', label: '新增用户', value: 82 },
+    { id: 'rp2', label: '付费转化', value: 64 },
+    { id: 'rp3', label: '复购率', value: 91 },
+    { id: 'rp4', label: '口碑推荐', value: 47 },
+  ],
+    },
+  },
+  GaugeMulti: {
+    file: 'gaugeMulti.json',
+    data: {
+  title: '服务健康度',
+  items: [
+    { id: 'gm1', label: '可用性', value: 99.2, description: '过去 30 天' },
+    { id: 'gm2', label: '响应时间', value: 76, description: '目标 80ms' },
+    { id: 'gm3', label: '错误率', value: 92, description: '越低越好' },
+    { id: 'gm4', label: '满意度', value: 84, description: '回收 1200 份' },
+  ],
+    },
+  },
+  SemiGauge: {
+    file: 'semiGauge.json',
+    data: {
+  title: '本月目标完成度',
+  items: [
+    { id: 'sg1', label: '营收目标', value: 78, description: '已完成 78%，距离目标还差 22%' },
+  ],
+    },
+  },
 
 };
 
