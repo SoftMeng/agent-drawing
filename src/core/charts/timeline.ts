@@ -3,7 +3,8 @@ import { renderNode, renderFocusFrame } from '../primitives/node.js';
 import { renderChevron, renderLine } from '../primitives/connector.js';
 import { renderDot } from '../primitives/mark.js';
 import { FONT, SPACE, clamp } from '../design/tokens.js';
-import { densityFactor, widthWeight, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { widthWeight, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
 
 const CARD_H = 88;
 const CARD_H_PLAIN = 68;
@@ -19,7 +20,7 @@ function render(ctx: ChartContext): string {
 
   const { theme, font, textBehavior, isHandDrawn, seed } = ctx.options;
   const { area } = ctx;
-  const gap = densityFactor(ctx.hints);
+  const gap = spacingFor(ctx.hints).node;
   const parts: string[] = [ctx.title()];
 
   const cardWidth = clamp(

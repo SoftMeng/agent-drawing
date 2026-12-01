@@ -5,8 +5,9 @@ import { renderTextBlock } from '../text/render.js';
 import { pickRankdir } from '../layout/direction.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { FONT, SPACE } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 状态机：状态与迁移条件，流转方向恒为从左到右。 */
 function render(ctx: ChartContext): string {
@@ -33,7 +34,7 @@ function render(ctx: ChartContext): string {
     edges: edges.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to, label: edge.label })),
     groups: [],
     rankdir: 'LR',
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     area: ctx.area,
   });
 

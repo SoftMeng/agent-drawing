@@ -3,7 +3,8 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText } from '../text/layout.js';
 import { FONT, RADIUS, clamp } from '../design/tokens.js';
-import { densityFactor, isEmphasized } from '../layout/resolve.js';
+import { isEmphasized } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
 
 const HEADER_H = 60;
 const ROW_H = 64;
@@ -18,7 +19,7 @@ function render(ctx: ChartContext): string {
 
   const { theme, font, textBehavior } = options;
   const { area } = ctx;
-  const factor = densityFactor(hints);
+  const spacing = spacingFor(hints);
 
   const columnCount = model.headers.length;
   const firstWidth =
@@ -28,7 +29,7 @@ function render(ctx: ChartContext): string {
   const otherWidth = columnCount === 1 ? 0 : (area.width - firstWidth) / (columnCount - 1);
   const widths = model.headers.map((_, column) => (column === 0 ? firstWidth : otherWidth));
 
-  const rowHeight = clamp(ROW_H * factor, 40, 96);
+  const rowHeight = clamp(ROW_H * spacing.layer, 40, 96);
   const tableHeight = HEADER_H + model.rows.length * rowHeight;
   const top = area.y + Math.max(0, (area.height - tableHeight) / 2);
   const left = area.x;

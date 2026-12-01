@@ -1,6 +1,5 @@
-import type { Density, LayoutSpec, SizeClass, HeightClass } from './types.js';
+import type { LayoutSpec, SizeClass, HeightClass } from './types.js';
 
-const DENSITY_FACTOR: Record<Density, number> = { compact: 0.75, balanced: 1, spacious: 1.3 };
 const WIDTH_FACTOR: Record<SizeClass, number> = { narrow: 0.75, normal: 1, wide: 1.3 };
 const HEIGHT_FACTOR: Record<HeightClass, number> = { short: 0.78, normal: 1, tall: 1.22 };
 
@@ -17,11 +16,6 @@ export function mergeLayout(base?: LayoutSpec, override?: LayoutSpec): LayoutSpe
     emphasis: override.emphasis ?? base.emphasis,
     nodeSizes: override.nodeSizes ?? base.nodeSizes,
   };
-}
-
-/** 密度 → 间距/间隙缩放系数。缺省 balanced = 1，保证与历史输出一致。 */
-export function densityFactor(hints: LayoutSpec | undefined): number {
-  return DENSITY_FACTOR[hints?.density ?? 'balanced'];
 }
 
 export function isEmphasized(hints: LayoutSpec | undefined, id: string): boolean {

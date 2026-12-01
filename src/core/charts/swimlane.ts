@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutBoard } from '../layout/engines/board.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { lanesFromItems, renderBoardCards, renderLaneTitle } from './board-kit.js';
 import { renderArrow } from '../primitives/connector.js';
 import { renderPanel } from '../primitives/band.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 泳道图：每条泳道一行，步骤自左向右推进。 */
 function render(ctx: ChartContext): string {
@@ -28,7 +29,7 @@ function render(ctx: ChartContext): string {
       })),
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     cardsAlong: 'row',
   });
 

@@ -1,5 +1,6 @@
 import type { Point, Rect } from '../../util/geometry.js';
 import type { ArcGeometry } from '../../shape/arc.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export type { Point, Rect, ArcGeometry };
 
@@ -86,7 +87,7 @@ export interface EngineRequest {
   groups: EngineGroupSpec[];
   rankdir: 'LR' | 'TB';
   /** 间距系数：密度档位映射而来 */
-  spacing: number;
+  spacing: SpacingRoles;
   /** 目标内容区，引擎据此调整间距把图撑开 */
   area: Rect;
 }

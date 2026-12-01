@@ -4,10 +4,11 @@ import { renderBadge } from '../primitives/mark.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 卡片右上角留给徽标的空间。 */
 const BADGE_SPACE = 26;
@@ -40,7 +41,7 @@ function render(ctx: ChartContext): string {
     edges: edges.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to })),
     groups: [],
     rankdir: 'LR',
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     area: ctx.area,
   });
 

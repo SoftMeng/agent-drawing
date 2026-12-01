@@ -6,6 +6,7 @@ import { truncateText } from '../text/layout.js';
 import { readableText } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 interface TreeNode {
   id: string;
@@ -73,7 +74,7 @@ function render(ctx: ChartContext): string {
         value: item.value,
       })),
       area: { x, y: ctx.area.y + titleBand, width: panelWidth, height: panelHeight - titleBand },
-      spacing: 1,
+      spacing: spacingFor(ctx.hints),
       direction: 'vertical',
     });
 

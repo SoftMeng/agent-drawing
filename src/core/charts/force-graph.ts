@@ -1,9 +1,10 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutForce } from '../layout/engines/force.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { degreeMap, edgeEnds, renderNetworkDot, renderNetworkEdge } from './network-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /**
  * 力导向图：斥力把节点推开，连力把相连的节点拉近。
@@ -27,7 +28,7 @@ function render(ctx: ChartContext): string {
     })),
     groups: [],
     rankdir: 'LR',
-    spacing: densityFactor(ctx.hints),
+    spacing: spacingFor(ctx.hints),
     area: ctx.area,
   });
 

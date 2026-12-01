@@ -4,6 +4,7 @@ import { layoutTreemap } from '../../../src/core/layout/engines/treemap.js';
 import { layoutSunburst } from '../../../src/core/layout/engines/sunburst.js';
 import { buildHierarchy } from '../../../src/core/layout/engines/hierarchy.js';
 import type { TreeRequest } from '../../../src/core/layout/engines/tree-types.js';
+import { spacingFor } from '../../../src/core/layout/spacing.js';
 
 const request: TreeRequest = {
   nodes: [
@@ -15,7 +16,7 @@ const request: TreeRequest = {
     { id: 'y', label: 'Y', parentId: 'x' },
   ],
   area: { x: 0, y: 0, width: 900, height: 500 },
-  spacing: 1,
+  spacing: spacingFor(undefined),
 };
 
 describe('层级构造', () => {

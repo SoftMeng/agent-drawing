@@ -3,8 +3,9 @@ import { renderNode } from '../primitives/node.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { FONT } from '../design/tokens.js';
 import { layoutTree } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import type { DiagramItem } from '../types.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 节点在树中的深度：用于配色分层。 */
 function depthOf(id: string, items: Map<string, DiagramItem>): number {
@@ -33,7 +34,7 @@ function render(ctx: ChartContext): string {
       parentId: item.parentId,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const offsetX = ctx.area.x + (ctx.area.width - layout.width) / 2;

@@ -8,7 +8,8 @@ import { FONT, RADIUS, SPACE, clamp } from '../design/tokens.js';
 import { pickRankdir } from '../layout/direction.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
-import { densityFactor, widthFor, heightFor, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { widthFor, heightFor, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
 
 const MIN_NODE_W = 168;
 const MAX_NODE_W = 280;
@@ -70,7 +71,7 @@ function render(ctx: ChartContext): string {
     edges: edges.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to, label: edge.label })),
     groups: [],
     rankdir: pickRankdir(hints.direction, ctx.area),
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     area: ctx.area,
   });
 

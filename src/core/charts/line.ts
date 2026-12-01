@@ -13,6 +13,7 @@ import {
 import { FONT } from '../design/tokens.js';
 import { isEmphasized } from '../layout/resolve.js';
 import { valueGutter } from './plot-kit.js';
+import { SURFACE_INK } from '../theme/family.js';
 
 /** 折线图：横轴为条目，纵轴为数值。 */
 function render(ctx: ChartContext): string {
@@ -88,7 +89,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.axisLabel,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: color,
+        fill: SURFACE_INK,
         anchor: 'middle',
         weight: 600,
       }),

@@ -1,10 +1,11 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutTree } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderTreeCards, renderTreeLinks } from './tree-kit.js';
 import { renderTextBlock } from '../text/render.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /**
  * 双树对比：根的一级分支切成左右两组，各画一棵独立的横向树。
@@ -62,7 +63,7 @@ function render(ctx: ChartContext): string {
         parentId: subtreeIds.has(item.parentId ?? '') ? item.parentId : undefined,
       })),
       area: { x, y: ctx.area.y + titleBand, width: panelWidth, height: ctx.area.height - titleBand },
-      spacing: densityFactor(ctx.hints),
+      spacing: spacingFor(ctx.hints),
       direction: 'horizontal',
     });
     // 引擎给出的是自身坐标系：平移进本组的半区并垂直居中

@@ -4,7 +4,8 @@ import { renderLine } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText } from '../text/layout.js';
 import { FONT, SPACE, clamp } from '../design/tokens.js';
-import { densityFactor, isEmphasized } from '../layout/resolve.js';
+import { isEmphasized } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
 
 const VALUE_COL = 76;
 const MIN_LABEL_W = 96;
@@ -31,8 +32,8 @@ function render(ctx: ChartContext): string {
   const trackLeft = area.x + labelWidth + SPACE.xl;
   const trackWidth = Math.max(120, area.width - labelWidth - VALUE_COL - SPACE.xl * 2);
 
-  const factor = densityFactor(hints);
-  const rowGap = clamp(((area.height / items.length) * 0.32) * factor, 12, 96);
+  const spacing = spacingFor(hints);
+  const rowGap = clamp(((area.height / items.length) * 0.32) * spacing.layer, 12, 96);
   const barHeight = clamp(((area.height - rowGap * (items.length - 1)) / items.length) * 0.62, 18, 84);
   const blockHeight = items.length * barHeight + (items.length - 1) * rowGap;
   const blockTop = area.y + Math.max(0, (area.height - blockHeight) / 2);

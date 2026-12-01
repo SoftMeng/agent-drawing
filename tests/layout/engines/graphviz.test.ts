@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { layoutWithEngine } from '../../../src/core/layout/engines/index.js';
 import { parseGraphviz } from '../../../src/core/layout/engines/graphviz-json.js';
 import type { EngineRequest } from '../../../src/core/layout/engines/types.js';
+import { spacingFor } from '../../../src/core/layout/spacing.js';
 
 const request: EngineRequest = {
   nodes: [
@@ -15,7 +16,7 @@ const request: EngineRequest = {
   ],
   groups: [{ id: 'g1', label: '核心', childIds: ['a', 'b'] }],
   rankdir: 'LR',
-  spacing: 1,
+  spacing: spacingFor(undefined),
   area: { x: 0, y: 0, width: 1136, height: 560 },
 };
 

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildDot } from '../../../src/core/layout/engines/dot.js';
 import type { EngineRequest } from '../../../src/core/layout/engines/types.js';
+import { spacingFor } from '../../../src/core/layout/spacing.js';
 
 const base: EngineRequest = {
   nodes: [
@@ -10,7 +11,7 @@ const base: EngineRequest = {
   edges: [{ id: 'e1', from: 'a', to: 'b', label: '下一步' }],
   groups: [],
   rankdir: 'LR',
-  spacing: 1,
+  spacing: spacingFor(undefined),
   area: { x: 0, y: 0, width: 1000, height: 600 },
 };
 

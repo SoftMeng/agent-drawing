@@ -1,5 +1,6 @@
 import type { EngineGroup, EngineLayout, EngineNode } from './types.js';
 import { clamp } from '../../design/tokens.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface MatrixItemSpec {
   id: string;
@@ -17,7 +18,7 @@ export interface MatrixRequest {
   /** 先行后列：rows[r][c] */
   rows: MatrixCellSpec[][];
   area: { x: number; y: number; width: number; height: number };
-  spacing: number;
+  spacing: SpacingRoles;
   /** 顶部表头行高：列名写在这一行 */
   headerHeight?: number;
   /** 左侧行名列宽 */
@@ -41,7 +42,7 @@ export function layoutMatrix(request: MatrixRequest): EngineLayout {
   const { area, rows } = request;
   const rowCount = Math.max(1, rows.length);
   const colCount = Math.max(1, ...rows.map((row) => row.length));
-  const gap = Math.max(10, Math.round(20 * request.spacing));
+  const gap = Math.max(10, Math.round(20 * request.spacing.node));
 
   const headerHeight = request.headerHeight ?? 0;
   const labelColumn = request.labelColumn ?? 0;

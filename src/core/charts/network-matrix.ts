@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutMatrix } from '../layout/engines/matrix.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 关联矩阵：行列都是节点，格子里是关系强度。 */
 function render(ctx: ChartContext): string {
@@ -40,7 +41,7 @@ function render(ctx: ChartContext): string {
       })),
     ),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     headerHeight: 96,
     labelColumn: 96,
   });

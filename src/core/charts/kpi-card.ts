@@ -1,11 +1,12 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutBoard } from '../layout/engines/board.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS, clamp } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** KPI 卡：一个大数字撑住版面，说明文字压底。 */
 function render(ctx: ChartContext): string {
@@ -29,7 +30,7 @@ function render(ctx: ChartContext): string {
       },
     ],
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     cardsAlong: 'row',
     laneLabelWidth: 0,
     maxCardHeight: Math.min(ctx.area.height, 240),

@@ -1,5 +1,6 @@
 import type { EngineEdge, EngineLayout, EngineNode } from './types.js';
 import type { Rect } from './types.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface AlluvialCategorySpec {
   id: string;
@@ -18,7 +19,7 @@ export interface AlluvialRequest {
   /** 每个阶段每个分类的量 */
   cells: { stage: string; category: string; value: number }[];
   area: Rect;
-  spacing: number;
+  spacing: SpacingRoles;
 }
 
 /** 分类之间的竖直间隙。 */

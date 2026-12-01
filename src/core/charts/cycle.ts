@@ -3,7 +3,8 @@ import { renderNode, renderFocusFrame } from '../primitives/node.js';
 import { renderArc } from '../primitives/connector.js';
 import { ellipsePoint, ringExitOffset } from '../util/geometry.js';
 import { FONT, SPACE, clamp } from '../design/tokens.js';
-import { densityFactor, widthWeight, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { widthWeight, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
 
 const NODE_H = 88;
 const MAX_NODE_W = 260;
@@ -20,7 +21,7 @@ function render(ctx: ChartContext): string {
   const { area } = ctx;
   const cx = area.x + area.width / 2;
   const cy = area.y + area.height / 2;
-  const gap = SPACE.xl * densityFactor(ctx.hints);
+  const gap = SPACE.xl * spacingFor(ctx.hints).node;
 
   const step = 360 / items.length;
   const rx = area.width / 2 - MAX_NODE_W / 2 - gap;

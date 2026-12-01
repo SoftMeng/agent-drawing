@@ -4,7 +4,8 @@ import { renderArrow, renderElbow } from '../primitives/connector.js';
 import { renderBadge } from '../primitives/mark.js';
 import { distributeRows, distributeWidths } from '../layout/distribute.js';
 import { FONT, SPACE } from '../design/tokens.js';
-import { densityFactor, widthWeight, heightFor, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { widthWeight, heightFor, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
 
 const MIN_NODE_W = 210;
 const MAX_NODE_W = 320;
@@ -33,9 +34,9 @@ function layout(ctx: ChartContext): Placed[] {
   const items = ctx.data.items;
   const { area } = ctx;
   const vertical = ctx.hints.direction === 'vertical';
-  const factor = densityFactor(ctx.hints);
-  const gapX = GAP_X * factor;
-  const gapY = GAP_Y * factor;
+  const spacing = spacingFor(ctx.hints);
+  const gapX = GAP_X * spacing.node;
+  const gapY = GAP_Y * spacing.layer;
 
   const maxCols = vertical ? 1 : Math.max(1, Math.floor((area.width + gapX) / (MIN_NODE_W + gapX)));
   const counts = distributeRows(items.length, maxCols);

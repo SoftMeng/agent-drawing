@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutDendrogram } from '../layout/engines/dendrogram.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { branchIndex, childrenOf, renderTreeLinks, rootOf } from './tree-kit.js';
 import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 树状图：叶子对齐成一行，内部节点是竖线上的结点。 */
 function render(ctx: ChartContext): string {
@@ -21,7 +22,7 @@ function render(ctx: ChartContext): string {
       parentId: item.parentId,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const rootId = rootOf(layout);

@@ -4,9 +4,10 @@ import { renderTextBlock } from '../text/render.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** ER 图：实体是带表头的卡片，关系连线落在卡片之间。 */
 function render(ctx: ChartContext): string {
@@ -33,7 +34,7 @@ function render(ctx: ChartContext): string {
     edges: edges.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to, label: edge.label })),
     groups: [],
     rankdir: 'LR',
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     area: ctx.area,
   });
 

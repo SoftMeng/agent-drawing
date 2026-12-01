@@ -42,12 +42,12 @@ export function layoutForce(request: EngineRequest): EngineLayout {
   const centerX = request.area.x + request.area.width / 2;
   const centerY = request.area.y + request.area.height / 2;
   const simulation = forceSimulation<ForceNode>(nodes)
-    .force('charge', forceManyBody<ForceNode>().strength(-340 * request.spacing))
+    .force('charge', forceManyBody<ForceNode>().strength(-340 * request.spacing.node))
     .force(
       'link',
       forceLink<ForceNode, SimulationLinkDatum<ForceNode>>(links)
         .id((node) => node.id)
-        .distance(104 * request.spacing)
+        .distance(104 * request.spacing.node)
         .strength(0.32),
     )
     .force(

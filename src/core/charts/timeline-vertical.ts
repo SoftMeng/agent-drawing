@@ -1,11 +1,12 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutVTimeline } from '../layout/engines/vtimeline.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderLine } from '../primitives/connector.js';
 import { renderDot } from '../primitives/mark.js';
 import { renderCard } from '../primitives/card.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 纵向时间线：事件沿竖轴排开。 */
 function render(ctx: ChartContext): string {
@@ -18,7 +19,7 @@ function render(ctx: ChartContext): string {
   const layout = layoutVTimeline({
     items: items.map((item) => ({ id: item.id, label: item.label, description: item.description })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const parts: string[] = [ctx.title()];

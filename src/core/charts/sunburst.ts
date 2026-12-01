@@ -5,7 +5,8 @@ import { arcMidPoint } from '../shape/arc.js';
 import { tint } from '../util/color.js';
 import { FONT } from '../design/tokens.js';
 import { layoutSunburst } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
+
 
 /** 旭日图：中心是根，每一圈是一层子级。 */
 function render(ctx: ChartContext): string {
@@ -23,7 +24,7 @@ function render(ctx: ChartContext): string {
       value: item.value,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const body: string[] = [];

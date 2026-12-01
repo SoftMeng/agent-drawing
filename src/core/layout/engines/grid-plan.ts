@@ -1,5 +1,6 @@
 import type { GridGroupSpec, GridRequest, GridZoneSpec } from './grid-types.js';
 import { clamp } from '../../design/tokens.js';
+import type { SpacingRoles } from '../spacing.js';
 
 /**
  * 矩阵布局的度量与尺寸求解。
@@ -61,14 +62,14 @@ export interface ZonePlan {
   heightRatio: number;
 }
 
-export function ratios(spacing: number): Ratios {
+export function ratios(spacing: SpacingRoles): Ratios {
   return {
     ...RATIO,
-    itemGapX: RATIO.itemGapX * spacing,
-    itemGapY: RATIO.itemGapY * spacing,
-    groupGap: RATIO.groupGap * spacing,
-    zoneGap: RATIO.zoneGap * spacing,
-    bandGap: RATIO.bandGap * spacing,
+    itemGapX: RATIO.itemGapX * spacing.node,
+    itemGapY: RATIO.itemGapY * spacing.node,
+    groupGap: RATIO.groupGap * spacing.group,
+    zoneGap: RATIO.zoneGap * spacing.group,
+    bandGap: RATIO.bandGap * spacing.group,
   };
 }
 

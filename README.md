@@ -301,6 +301,7 @@ npm test                                      # vitest 单测
 npm run build                                 # 编译到 dist/
 npm run preview:charts                        # 渲染全部类型到 /tmp 供看图
 npx tsx scripts/preview-types.ts Bar Sankey  # 只渲染指定类型（省 CPU）
+npx tsx scripts/preview-types.ts --density compact Bar  # 同一批类型按密度档位出图
 npm run baseline -- --check                   # 像素基线比对，重构后确认渲染未漂移
 npx tsx scripts/baseline-patch.ts Bar Sankey # 只刷新指定类型的基线指纹（视觉改动后秒级收口）
 npm run test:e2e -- --round "第N轮测试"        # 黑盒 E2E（259 场景），产物归档

@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutMatrix } from '../layout/engines/matrix.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderBoardCards } from './board-kit.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 商业模式画布：九宫格固定版位。 */
 const BLOCKS = [
@@ -56,7 +57,7 @@ function render(ctx: ChartContext): string {
       })),
     ),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const colorOf = new Map(BLOCKS.map((name, index) => [name, ctx.color(index % 6)]));

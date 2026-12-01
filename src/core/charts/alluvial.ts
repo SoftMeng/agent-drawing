@@ -1,6 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutAlluvial } from '../layout/engines/alluvial.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderPolygon } from '../primitives/polygon.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
@@ -8,6 +8,7 @@ import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 冲积图：时间从左到右，各分类的流量在阶段之间流动。 */
 function render(ctx: ChartContext): string {
@@ -28,7 +29,7 @@ function render(ctx: ChartContext): string {
       value: item.value!,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const colorOf = new Map(categories.map((category, index) => [category, ctx.color(index % 6)]));

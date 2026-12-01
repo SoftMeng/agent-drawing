@@ -1,6 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutPack } from '../layout/engines/pack.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
@@ -8,6 +8,7 @@ import { tint } from '../util/color.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 气泡层级图：圆面积表示占比，父级圆是子级圆的容器。 */
 function render(ctx: ChartContext): string {
@@ -23,7 +24,7 @@ function render(ctx: ChartContext): string {
       value: item.value,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const byId = new Map(items.map((item) => [item.id, item]));

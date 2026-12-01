@@ -3,9 +3,10 @@ import { renderNode } from '../primitives/node.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { layoutTree } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 决策树：从左到右的判断链，分支写清条件。 */
 function render(ctx: ChartContext): string {
@@ -24,7 +25,7 @@ function render(ctx: ChartContext): string {
       edgeLabel: item.description,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     direction: 'horizontal',
   });
 

@@ -7,6 +7,7 @@ import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 interface Component {
   nodes: { id: string; label: string; value?: number }[];
@@ -76,7 +77,7 @@ function render(ctx: ChartContext): string {
         value: edge.value,
       })),
       area: { x: panelX, y: ctx.area.y + headerBand, width: panelWidth, height: ctx.area.height - headerBand },
-      spacing: 1,
+      spacing: spacingFor(ctx.hints),
     });
 
     const colorOf = new Map(component.nodes.map((node, index) => [node.id, ctx.color(index)]));

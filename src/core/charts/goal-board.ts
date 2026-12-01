@@ -1,13 +1,15 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutBoard } from '../layout/engines/board.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderCard } from '../primitives/card.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
+import { SURFACE_INK } from '../theme/family.js';
 import { FONT, RADIUS } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 进度条厚度与卡片内边距。 */
 const BAR_H = 4;
@@ -47,7 +49,7 @@ function render(ctx: ChartContext): string {
       })),
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     cardsAlong: 'column',
     maxCardHeight: 104,
     maxCardWidth: 320,
@@ -83,7 +85,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archGroup,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: color,
+        fill: SURFACE_INK,
         anchor: 'start',
         weight: 700,
       }),
@@ -155,7 +157,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.archItem,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: color,
+          fill: SURFACE_INK,
           anchor: 'end',
           weight: 700,
         }),

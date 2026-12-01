@@ -1,5 +1,6 @@
 import type { EngineLayout, EngineNode } from './types.js';
 import type { Rect } from './types.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface VTimelineItemSpec {
   id: string;
@@ -10,7 +11,7 @@ export interface VTimelineItemSpec {
 export interface VTimelineRequest {
   items: VTimelineItemSpec[];
   area: Rect;
-  spacing: number;
+  spacing: SpacingRoles;
 }
 
 /** 轴线与卡片之间的距离。 */

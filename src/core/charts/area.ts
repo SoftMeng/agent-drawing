@@ -12,6 +12,7 @@ import {
 } from './axis-kit.js';
 import { FONT } from '../design/tokens.js';
 import { valueGutter } from './plot-kit.js';
+import { SURFACE_INK } from '../theme/family.js';
 
 /** 面积图：折线与基线围成的色块，强调量级随顺序的变化。 */
 function render(ctx: ChartContext): string {
@@ -76,7 +77,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.axisLabel,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: color,
+        fill: SURFACE_INK,
         anchor: 'middle',
         weight: 600,
       }),

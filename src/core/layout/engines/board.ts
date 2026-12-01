@@ -1,5 +1,6 @@
 import type { EngineGroup, EngineLayout, EngineNode, Rect } from './types.js';
 import { clamp } from '../../design/tokens.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface BoardItemSpec {
   id: string;
@@ -20,7 +21,7 @@ export interface BoardRequest {
   lanes: BoardLaneSpec[];
   area: Rect;
   /** 间距系数：密度档位映射而来 */
-  spacing: number;
+  spacing: SpacingRoles;
   /** 卡片沿车道横向排布（泳道）还是纵向堆叠（看板列） */
   cardsAlong: 'row' | 'column';
   /** 泳道标题列宽；缺省按设计度量，单车道可传 0 */
@@ -47,7 +48,8 @@ const LABEL_W = 116;
 export function layoutBoard(request: BoardRequest): EngineLayout {
   const { area, lanes } = request;
   const laneCount = Math.max(1, lanes.length);
-  const gap = Math.max(8, Math.round(24 * request.spacing));
+  const gap = Math.max(8, Math.round(24 * request.spacing.group));
+  const cardGap = Math.max(6, Math.round(CARD_GAP * request.spacing.node));
   const maxItems = Math.max(1, ...lanes.map((lane) => lane.items.length));
 
   const nodes: EngineNode[] = [];
@@ -59,7 +61,7 @@ export function layoutBoard(request: BoardRequest): EngineLayout {
     const cardWidth = Math.max(60, laneWidth - LANE_PAD * 2);
     // 卡片高度封顶：看板里卡片是任务条，不是填满整列的色块
     const cardHeight = clamp(
-      (area.height - HEADER_H - LANE_PAD * 2 - (maxItems - 1) * CARD_GAP) / maxItems,
+      (area.height - HEADER_H - LANE_PAD * 2 - (maxItems - 1) * cardGap) / maxItems,
       40,
       request.maxCardHeight ?? 96,
     );
@@ -80,7 +82,7 @@ export function layoutBoard(request: BoardRequest): EngineLayout {
           groupId: lane.id,
           box: {
             x: laneX + LANE_PAD,
-            y: area.y + HEADER_H + index * (cardHeight + CARD_GAP),
+            y: area.y + HEADER_H + index * (cardHeight + cardGap),
             width: cardWidth,
             height: cardHeight,
           },
@@ -93,7 +95,7 @@ export function layoutBoard(request: BoardRequest): EngineLayout {
     const labelWidth = request.laneLabelWidth ?? LABEL_W;
     const available = area.width - labelWidth - LANE_PAD * 2;
     const cardWidth = clamp(
-      (available - (maxItems - 1) * CARD_GAP) / maxItems,
+      (available - (maxItems - 1) * cardGap) / maxItems,
       80,
       request.maxCardWidth ?? 240,
     );
@@ -104,7 +106,7 @@ export function layoutBoard(request: BoardRequest): EngineLayout {
     // 余量摊进卡片间隙，步骤铺满整条泳道
     const step =
       maxItems > 1
-        ? cardWidth + CARD_GAP + Math.max(0, available - cardWidth * maxItems - CARD_GAP * (maxItems - 1)) / (maxItems - 1)
+        ? cardWidth + cardGap + Math.max(0, available - cardWidth * maxItems - cardGap * (maxItems - 1)) / (maxItems - 1)
         : cardWidth;
 
     lanes.forEach((lane, laneIndex) => {

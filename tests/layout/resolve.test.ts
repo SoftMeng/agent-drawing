@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import {
-  densityFactor,
   heightFor,
   isEmphasized,
   mergeLayout,
   widthFor,
 } from '../../src/core/layout/resolve.js';
 import { distributeRows } from '../../src/core/layout/distribute.js';
+import { spacingFor } from '../../src/core/layout/spacing.js';
 import type { LayoutSpec } from '../../src/core/layout/types.js';
 
 describe('mergeLayout', () => {
@@ -29,16 +29,23 @@ describe('mergeLayout', () => {
   });
 });
 
-describe('densityFactor', () => {
-  it('缺省 balanced 系数为 1', () => {
-    expect(densityFactor(undefined)).toBe(1);
-    expect(densityFactor({})).toBe(1);
-    expect(densityFactor({ density: 'balanced' })).toBe(1);
+describe('spacingFor', () => {
+  it('缺省 balanced 各角色倍率均为 1', () => {
+    expect(spacingFor(undefined)).toEqual({ node: 1, layer: 1, group: 1, edge: 1 });
+    expect(spacingFor({})).toEqual({ node: 1, layer: 1, group: 1, edge: 1 });
+    expect(spacingFor({ density: 'balanced' })).toEqual({ node: 1, layer: 1, group: 1, edge: 1 });
   });
 
-  it('档位单调：compact < balanced < spacious', () => {
-    expect(densityFactor({ density: 'compact' })).toBeLessThan(1);
-    expect(densityFactor({ density: 'spacious' })).toBeGreaterThan(1);
+  it('compact 挤的是层内，层间基本不动', () => {
+    const compact = spacingFor({ density: 'compact' });
+    expect(compact.node).toBeLessThan(0.8);
+    expect(compact.layer).toBeGreaterThan(0.85);
+  });
+
+  it('spacious 层内涨得最多', () => {
+    const spacious = spacingFor({ density: 'spacious' });
+    expect(spacious.node).toBeGreaterThan(spacious.layer);
+    expect(spacious.layer).toBeGreaterThan(1);
   });
 });
 

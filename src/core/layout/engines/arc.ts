@@ -1,5 +1,6 @@
 import type { EngineEdge, EngineLayout, EngineNode } from './types.js';
 import type { Rect } from './types.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface ArcNodeSpec {
   id: string;
@@ -17,7 +18,7 @@ export interface ArcRequest {
   nodes: ArcNodeSpec[];
   edges: ArcEdgeSpec[];
   area: Rect;
-  spacing: number;
+  spacing: SpacingRoles;
 }
 
 /** 弧线采样点数。 */

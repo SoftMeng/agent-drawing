@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutMatrix } from '../layout/engines/matrix.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderBoardCards } from './board-kit.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 象限顺序：左上优势、右上劣势、左下机会、右下威胁。 */
 const QUADRANTS = ['优势', '劣势', '机会', '威胁'];
@@ -52,7 +53,7 @@ function render(ctx: ChartContext): string {
   const layout = layoutMatrix({
     rows: [groupsOf(['优势', '劣势']), groupsOf(['机会', '威胁'])],
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const colorOf = new Map(QUADRANTS.map((name, index) => [name, ctx.color(index)]));

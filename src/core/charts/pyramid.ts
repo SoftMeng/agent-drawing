@@ -4,7 +4,8 @@ import { renderLine } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText } from '../text/layout.js';
 import { FONT, SPACE } from '../design/tokens.js';
-import { densityFactor, EMPHASIS_STROKE } from '../layout/resolve.js';
+import { EMPHASIS_STROKE } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 顶层宽度相对底层的比例 */
 const TOP_RATIO = 0.3;
@@ -18,7 +19,7 @@ function render(ctx: ChartContext): string {
 
   const { theme, font, textBehavior, isHandDrawn, seed } = ctx.options;
   const { area } = ctx;
-  const gap = 2 * densityFactor(ctx.hints);
+  const gap = 2 * spacingFor(ctx.hints).layer;
 
   const pyramidWidth = area.width * PYRAMID_RATIO;
   const centerX = area.x + pyramidWidth / 2;

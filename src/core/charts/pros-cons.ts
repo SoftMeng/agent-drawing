@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutBoard } from '../layout/engines/board.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { SURFACE_INK, familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 左右两栏：正反对照。 */
 function render(ctx: ChartContext): string {
@@ -34,7 +35,7 @@ function render(ctx: ChartContext): string {
       })),
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     cardsAlong: 'column',
     maxCardHeight: 46,
   });

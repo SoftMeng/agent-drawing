@@ -10,8 +10,9 @@ import { DIAGRAM, PANEL_ACCENTS, ICON_ACCENTS, CARD_PADDING, ICON_SIZE, ICON_GAP
 import { iconFragment } from '../theme/icon-fragment.js';
 import { inferIcon } from '../theme/icon-rules.js';
 import { layoutGrid } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import type { ArchItem } from '../types.js';
+import { spacingFor } from '../layout/spacing.js';
 
 const CARD_MIN_H = 34;
 /** 有副文的卡片要多放一行字的高度。 */
@@ -75,7 +76,7 @@ function render(ctx: ChartContext): string {
     })),
     edges: arch.edges.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to, label: edge.label })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const offsetX = ctx.area.x + (ctx.area.width - layout.width) / 2;

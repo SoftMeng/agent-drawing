@@ -1,4 +1,5 @@
 import type { Rect } from './types.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface TreeNodeSpec {
   id: string;
@@ -16,7 +17,7 @@ export interface TreeRequest {
   nodes: TreeNodeSpec[];
   area: Rect;
   /** 间距系数：密度档位映射而来 */
-  spacing: number;
+  spacing: SpacingRoles;
   /** 展开方向：竖向（组织架构树）/ 横向（思维导图、横向树） */
   direction?: 'vertical' | 'horizontal';
   /** 文字宽度实测：节点尺寸按真实字体算，缺省用经验表 */

@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutMatrix } from '../layout/engines/matrix.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 混淆矩阵：行是实际、列是预测，对角线是判对的量。 */
 function render(ctx: ChartContext): string {
@@ -33,7 +34,7 @@ function render(ctx: ChartContext): string {
       }),
     ),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     headerHeight: 46,
     labelColumn: 96,
   });

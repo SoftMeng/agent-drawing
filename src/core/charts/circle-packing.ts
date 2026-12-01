@@ -2,11 +2,12 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
 import { layoutPack } from '../layout/engines/pack.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { truncateText } from '../text/layout.js';
 import { readableText } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /**
  * 圆打包图：圆面积表示数值，父圆是子圆的容器。
@@ -25,7 +26,7 @@ function render(ctx: ChartContext): string {
       value: item.value,
     })),
     area: { x: 0, y: 0, width: ctx.area.width, height: ctx.area.height },
-    spacing: densityFactor(ctx.hints),
+    spacing: spacingFor(ctx.hints),
     direction: 'vertical',
   });
 

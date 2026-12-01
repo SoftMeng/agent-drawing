@@ -1,12 +1,13 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutIcicle } from '../layout/engines/icicle.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 冰锥图：根在最上一条横带，每向下一层按占比纵向切分。 */
 function render(ctx: ChartContext): string {
@@ -22,7 +23,7 @@ function render(ctx: ChartContext): string {
       value: item.value,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const byId = new Map(items.map((item) => [item.id, item]));

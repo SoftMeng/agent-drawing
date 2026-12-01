@@ -1,4 +1,5 @@
 import type { Rect } from './types.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface GridItemSpec {
   id: string;
@@ -46,5 +47,5 @@ export interface GridRequest {
   edges: GridEdgeSpec[];
   area: Rect;
   /** 间距系数：密度档位映射而来 */
-  spacing: number;
+  spacing: SpacingRoles;
 }

@@ -7,6 +7,7 @@ import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /**
  * 阶段流：按列分段的流向图，列头标出阶段序号与该段总量。
@@ -27,7 +28,7 @@ function render(ctx: ChartContext): string {
     nodes: nodes.map((node) => ({ id: node.id, label: node.label, value: node.value })),
     links: links.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to, value: edge.value })),
     area,
-    spacing: 1,
+    spacing: spacingFor(ctx.hints),
   });
 
   const colorOf = new Map(nodes.map((node, index) => [node.id, ctx.color(index)]));

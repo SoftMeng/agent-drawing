@@ -7,6 +7,7 @@ import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 桑基图：流量在节点之间流动，缎带宽度即流量大小。 */
 function render(ctx: ChartContext): string {
@@ -26,7 +27,7 @@ function render(ctx: ChartContext): string {
       value: edge.value,
     })),
     area: ctx.area,
-    spacing: 1,
+    spacing: spacingFor(ctx.hints),
   });
 
   const colorOf = new Map(nodes.map((node, index) => [node.id, ctx.color(index)]));

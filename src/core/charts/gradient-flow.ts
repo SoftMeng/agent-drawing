@@ -7,6 +7,7 @@ import { layoutSankey } from '../layout/engines/sankey.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /**
  * 渐变流：缎带从源头色渐变到去向色。
@@ -25,7 +26,7 @@ function render(ctx: ChartContext): string {
     nodes: nodes.map((node) => ({ id: node.id, label: node.label, value: node.value })),
     links: links.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to, value: edge.value })),
     area: ctx.area,
-    spacing: 1,
+    spacing: spacingFor(ctx.hints),
   });
 
   const colorOf = new Map(nodes.map((node, index) => [node.id, ctx.color(index)]));

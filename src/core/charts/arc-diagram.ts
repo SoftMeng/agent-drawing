@@ -5,6 +5,7 @@ import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 弧图：节点排在横轴上，关系画成半圆弧。 */
 function render(ctx: ChartContext): string {
@@ -23,7 +24,7 @@ function render(ctx: ChartContext): string {
       label: edge.label,
     })),
     area: ctx.area,
-    spacing: 1,
+    spacing: spacingFor(ctx.hints),
   });
 
   const colorOf = new Map(nodes.map((node, index) => [node.id, ctx.color(index)]));

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { layoutGrid } from '../../../src/core/layout/engines/grid.js';
 import { zoneColumns } from '../../../src/core/layout/engines/grid-plan.js';
 import type { GridRequest } from '../../../src/core/layout/engines/grid-types.js';
+import { spacingFor } from '../../../src/core/layout/spacing.js';
 
 const item = (id: string, label: string) => ({ id, label, minWidth: 90, minHeight: 24 });
 
@@ -28,7 +29,7 @@ const request: GridRequest = {
   bands: [{ id: 'b1', label: '底座', items: [item('i', '模型'), item('j', '存储')] }],
   edges: [{ id: 'e1', from: 'b', to: 'c', label: '输入' }],
   area: { x: 0, y: 0, width: 1000, height: 600 },
-  spacing: 1,
+  spacing: spacingFor(undefined),
 };
 
 describe('grid 引擎', () => {

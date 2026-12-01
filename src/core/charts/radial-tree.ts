@@ -3,10 +3,11 @@ import { renderDot } from '../primitives/mark.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { layoutTree } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /**
  * 径向树：根在圆心，叶子沿圆周铺开，层级用半径表示。
@@ -25,7 +26,7 @@ function render(ctx: ChartContext): string {
       parentId: item.parentId,
     })),
     area: ctx.area,
-    spacing: densityFactor(ctx.hints),
+    spacing: spacingFor(ctx.hints),
     direction: 'vertical',
   });
 

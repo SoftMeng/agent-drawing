@@ -5,7 +5,8 @@ import { renderTextBlock } from '../text/render.js';
 import { familyOf } from '../theme/family.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 import { layoutTreemap } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+import { spacingFor } from '../layout/spacing.js';
+
 
 /** 矩形树图：面积即占比。 */
 function render(ctx: ChartContext): string {
@@ -24,7 +25,7 @@ function render(ctx: ChartContext): string {
       value: item.value,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
   });
 
   const family = familyOf(ctx.color(0));

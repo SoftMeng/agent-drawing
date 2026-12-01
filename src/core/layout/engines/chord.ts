@@ -1,5 +1,6 @@
 import type { EngineEdge, EngineLayout, EngineNode } from './types.js';
 import type { Rect } from './types.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface ChordNodeSpec {
   id: string;
@@ -17,7 +18,7 @@ export interface ChordRequest {
   nodes: ChordNodeSpec[];
   links: ChordLinkSpec[];
   area: Rect;
-  spacing: number;
+  spacing: SpacingRoles;
 }
 
 /** 节点之间的角度留白（度）。 */

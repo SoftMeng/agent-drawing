@@ -1,6 +1,6 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutTree } from '../layout/engines/index.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import {
   branchIndex,
   childrenOf,
@@ -10,6 +10,7 @@ import {
 } from './tree-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 横向树：根在左，层级向右推进，连线走直角折线。 */
 function render(ctx: ChartContext): string {
@@ -25,7 +26,7 @@ function render(ctx: ChartContext): string {
       parentId: item.parentId,
     })),
     area: ctx.area,
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     direction: 'horizontal',
   });
 

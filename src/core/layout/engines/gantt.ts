@@ -1,5 +1,6 @@
 import type { EngineEdge, EngineLayout, EngineNode } from './types.js';
 import type { Rect } from './types.js';
+import type { SpacingRoles } from '../spacing.js';
 
 export interface GanttTaskSpec {
   id: string;
@@ -19,7 +20,7 @@ export interface GanttLaneSpec {
 export interface GanttRequest {
   lanes: GanttLaneSpec[];
   area: Rect;
-  spacing: number;
+  spacing: SpacingRoles;
   /** 额外输出每条泳道的阶段条（覆盖整条泳道的时间跨度） */
   phaseBars?: boolean;
 }

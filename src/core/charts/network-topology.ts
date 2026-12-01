@@ -3,8 +3,9 @@ import { renderNode } from '../primitives/node.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
-import { densityFactor } from '../layout/resolve.js';
+
 import { FONT, SPACE } from '../design/tokens.js';
+import { spacingFor } from '../layout/spacing.js';
 
 /** 网络拓扑：节点是圆形端点，连线表达链路。 */
 function render(ctx: ChartContext): string {
@@ -28,7 +29,7 @@ function render(ctx: ChartContext): string {
     edges: edges.map((edge, index) => ({ id: `e${index}`, from: edge.from, to: edge.to, label: edge.label })),
     groups: [],
     rankdir: 'LR',
-    spacing: densityFactor(hints),
+    spacing: spacingFor(hints),
     area: ctx.area,
   });
 

@@ -79,8 +79,8 @@ function layoutWithGraphviz(request: EngineRequest): EngineLayout {
   const engine = instance;
 
   let spacing: Spacing = {
-    nodesep: BASE_NODESEP * request.spacing,
-    ranksep: BASE_RANKSEP * request.spacing,
+    nodesep: BASE_NODESEP * request.spacing.node,
+    ranksep: BASE_RANKSEP * request.spacing.layer,
   };
   let sizes: NodeSize[] = request.nodes.map((node) => ({
     width: node.width,
