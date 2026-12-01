@@ -3,7 +3,7 @@ import { layoutBoard } from '../layout/engines/board.js';
 import { densityFactor } from '../layout/resolve.js';
 import { lanesFromItems, renderBoardCards, renderLaneTitle } from './board-kit.js';
 import { renderPanel } from '../primitives/band.js';
-import { tint } from '../util/color.js';
+import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 
@@ -36,6 +36,7 @@ function render(ctx: ChartContext): string {
 
   for (const group of layout.groups) {
     const color = colorOf.get(group.id) ?? ctx.color(0);
+    const family = familyOf(color);
     parts.push(
       renderPanel({
         x: group.box.x,
@@ -43,8 +44,8 @@ function render(ctx: ChartContext): string {
         width: group.box.width,
         height: group.box.height,
         radius: RADIUS.panel,
-        fill: tint(color, 0.95),
-        stroke: tint(color, 0.72),
+        fill: family.fill,
+        stroke: family.stroke,
         strokeWidth: 1,
         handDrawn: options.isHandDrawn,
         seed: options.seed + group.id.length,

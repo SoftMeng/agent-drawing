@@ -4,6 +4,7 @@ import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
+import { SURFACE_INK } from '../theme/family.js';
 import { FONT } from '../design/tokens.js';
 
 /** 维恩图：group 可写 "A" 或 "A,B"，多组即落在交叠区。 */
@@ -91,7 +92,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archGroup,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: color,
+        fill: SURFACE_INK,
         anchor: 'middle',
         weight: 700,
       }),

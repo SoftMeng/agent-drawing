@@ -5,6 +5,7 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
+import { SURFACE_INK, familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
 
@@ -38,7 +39,7 @@ function render(ctx: ChartContext): string {
       width: ctx.area.width,
       height: RAIL_H,
       radius: 16,
-      fill: tint(theme.primaryColor, 0.96),
+      fill: familyOf(theme.primaryColor).fill,
       stroke: 'none',
     }),
     renderLine({
@@ -135,7 +136,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.axisLabel,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: color,
+          fill: SURFACE_INK,
           anchor: 'middle',
           weight: 700,
         }),

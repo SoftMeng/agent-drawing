@@ -5,6 +5,7 @@ import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
+import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
 
@@ -40,6 +41,7 @@ function render(ctx: ChartContext): string {
     const cx = node.box.x + radius;
     const cy = node.box.y + radius;
     const color = ctx.color(index % 6);
+    const family = familyOf(color);
     const container = hasChild.has(node.id);
 
     parts.push(
@@ -47,8 +49,8 @@ function render(ctx: ChartContext): string {
         cx,
         cy,
         r: radius,
-        fill: container ? tint(color, 0.93) : tint(color, 0.55),
-        stroke: container ? tint(color, 0.6) : tint(color, 0.45),
+        fill: container ? family.fill : tint(color, 0.55),
+        stroke: container ? family.stroke : tint(color, 0.45),
         strokeWidth: container ? 1.2 : 1.4,
       }),
     );

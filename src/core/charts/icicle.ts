@@ -4,7 +4,7 @@ import { densityFactor } from '../layout/resolve.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
-import { tint } from '../util/color.js';
+import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 
@@ -32,6 +32,7 @@ function render(ctx: ChartContext): string {
   const groupColor = new Map<string, string>();
   layout.groups.forEach((group, index) => {
     const color = ctx.color(index);
+    const family = familyOf(color);
     groupColor.set(group.id, color);
     parts.push(
       renderPanel({
@@ -40,8 +41,8 @@ function render(ctx: ChartContext): string {
         width: group.box.width,
         height: group.box.height,
         radius: RADIUS.panel,
-        fill: tint(color, 0.86),
-        stroke: tint(color, 0.55),
+        fill: family.fill,
+        stroke: family.stroke,
         strokeWidth: 1,
       }),
     );
@@ -79,6 +80,7 @@ function render(ctx: ChartContext): string {
     const item = byId.get(node.id);
     if (!item) return;
     const color = colorOf.get(node.id) ?? ctx.color(index % 6);
+    const family = familyOf(color);
     parts.push(
       renderPanel({
         x: node.box.x + 2,
@@ -86,8 +88,8 @@ function render(ctx: ChartContext): string {
         width: Math.max(4, node.box.width - 4),
         height: Math.max(4, node.box.height - 4),
         radius: 8,
-        fill: tint(color, 0.76),
-        stroke: tint(color, 0.5),
+        fill: family.fill,
+        stroke: family.stroke,
         strokeWidth: 1,
       }),
     );

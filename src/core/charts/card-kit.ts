@@ -8,7 +8,7 @@ import { renderLine, renderPolyline } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { familyOf } from '../theme/family.js';
+import { familyOf, SURFACE_INK } from '../theme/family.js';
 import { FONT, RADIUS, SHADOW, SPACE, radiusFor } from '../design/tokens.js';
 
 /**
@@ -52,7 +52,7 @@ export function renderTile(spec: TileSpec): string {
       y: box.y,
       width: box.width,
       height: 5,
-      fill: accent,
+      fill: familyOf(accent).accent,
       topRadius: radius,
     }),
   ];
@@ -182,7 +182,7 @@ export function renderAvatar(
       fontSize: FONT.archItem,
       fontFamily: font.latin,
       fontFamilyCjk: font.cjk,
-      fill: family.accent,
+      fill: SURFACE_INK,
       anchor: 'middle',
       weight: 700,
     })

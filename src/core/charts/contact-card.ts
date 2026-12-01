@@ -5,7 +5,7 @@ import { renderAvatar } from './card-kit.js';
 import { tileGrid } from './card-kit.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { familyOf } from '../theme/family.js';
+import { SURFACE_INK } from '../theme/family.js';
 import { FONT, RADIUS, SPACE } from '../design/tokens.js';
 
 /**
@@ -71,7 +71,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.archItem,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: familyOf(color).accent,
+          fill: SURFACE_INK,
           anchor: 'start',
           weight: 600,
         }),

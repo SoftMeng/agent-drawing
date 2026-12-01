@@ -2,7 +2,7 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderNode } from '../primitives/node.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { tint } from '../util/color.js';
+import { familyOf } from '../theme/family.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 import { layoutTreemap } from '../layout/engines/index.js';
 import { densityFactor } from '../layout/resolve.js';
@@ -27,6 +27,7 @@ function render(ctx: ChartContext): string {
     spacing: densityFactor(hints),
   });
 
+  const family = familyOf(ctx.color(0));
   const body: string[] = [];
   const labels: string[] = [];
 
@@ -39,8 +40,8 @@ function render(ctx: ChartContext): string {
         width: group.box.width,
         height: group.box.height,
         radius: RADIUS.panel,
-        fill: tint(ctx.color(0), 0.72),
-        stroke: tint(ctx.color(0), 0.35),
+        fill: family.fill,
+        stroke: family.stroke,
         strokeWidth: 1.25,
       }),
     );

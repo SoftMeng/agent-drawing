@@ -3,7 +3,7 @@ import { layoutMatrix } from '../layout/engines/matrix.js';
 import { densityFactor } from '../layout/resolve.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { tint } from '../util/color.js';
+import { SURFACE_INK, familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
 
@@ -60,6 +60,7 @@ function render(ctx: ChartContext): string {
     const [feature = '', capability = ''] = group.id.split('-');
     const hit = group.childIds.length > 0;
     const color = ctx.color(Math.abs(capability.length * 7 + feature.length) % 6);
+    const family = familyOf(color);
     parts.push(
       renderPanel({
         x: group.box.x,
@@ -67,8 +68,8 @@ function render(ctx: ChartContext): string {
         width: group.box.width,
         height: group.box.height,
         radius: 6,
-        fill: hit ? tint(color, 0.9) : DIAGRAM.groupFill,
-        stroke: hit ? tint(color, 0.6) : DIAGRAM.groupStroke,
+        fill: hit ? family.fill : DIAGRAM.groupFill,
+        stroke: hit ? family.stroke : DIAGRAM.groupStroke,
         strokeWidth: 1,
       }),
     );
@@ -81,7 +82,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.nodeLabel,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: color,
+          fill: SURFACE_INK,
           anchor: 'middle',
           weight: 700,
         }),

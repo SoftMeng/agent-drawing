@@ -4,7 +4,7 @@ import { densityFactor } from '../layout/resolve.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { tint } from '../util/color.js';
+import { SURFACE_INK, familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 
@@ -56,6 +56,7 @@ function render(ctx: ChartContext): string {
 
   layout.groups.forEach((group, index) => {
     const color = ctx.color(index % 6);
+    const family = familyOf(color);
     parts.push(
       renderPanel({
         x: group.box.x,
@@ -63,8 +64,8 @@ function render(ctx: ChartContext): string {
         width: group.box.width,
         height: laneHeight.get(group.id) ?? group.box.height,
         radius: RADIUS.panel,
-        fill: tint(color, 0.95),
-        stroke: tint(color, 0.72),
+        fill: family.fill,
+        stroke: family.stroke,
         strokeWidth: 1,
       }),
     );
@@ -111,7 +112,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: color,
+        fill: SURFACE_INK,
         anchor: 'start',
         weight: 700,
       }),

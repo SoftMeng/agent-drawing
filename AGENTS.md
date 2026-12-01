@@ -68,6 +68,7 @@ npm run build              # 编译到 dist/
 npm run typecheck          # tsc --noEmit（含 tests/ 与 scripts/）
 npm test                   # vitest 单测
 npm run baseline -- --check  # 像素基线比对（重构后确认渲染未漂移）
+npx tsx scripts/baseline-patch.ts <Type...>  # 按类型增量刷新基线（视觉改动波次收尾用，秒级；整轮 992 项约 11 分钟）
 npm run test:e2e -- --round "第10轮测试" --compare "第9轮测试"   # 黑盒 E2E，产物落 docs/e2e测试产物/；--round 必须显式给，轮次目录已存在且非空时脚本拒绝覆盖，需换轮次名或先删旧目录
 npm run dev -- render --from tests/fixtures/process.json -o out.png   # 本地跑 CLI
 npm run preview:charts     # 渲染全部类型到 /tmp 供视觉核对
@@ -124,6 +125,8 @@ src/
 skills/agent-drawing/SKILL.md   Claude Code Skill
 scripts/e2e.ts                  黑盒 E2E 运行器
 scripts/baseline.ts             像素基线比对
+scripts/baseline-fingerprint.ts  指纹算法单一来源（整轮与增量共用）
+scripts/baseline-patch.ts       按类型增量刷新基线指纹
 tests/                          vitest 单测
 docs/constraint/                本约束体系
 docs/规格/                      交付预期规格（程序必须满足的行为）

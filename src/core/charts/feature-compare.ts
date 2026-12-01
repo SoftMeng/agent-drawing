@@ -3,6 +3,7 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
+import { SURFACE_INK } from '../theme/family.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /**
@@ -73,7 +74,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: color,
+        fill: SURFACE_INK,
         anchor: 'middle',
         weight: 600,
       }),

@@ -3,7 +3,8 @@ import { layoutMindMap } from '../layout/engines/mindmap.js';
 import { densityFactor } from '../layout/resolve.js';
 import { branchIndex, childrenOf, renderTreeCards, rootOf } from './tree-kit.js';
 import { renderPolyline } from '../primitives/connector.js';
-import { readableText, tint } from '../util/color.js';
+import { readableText } from '../util/color.js';
+import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
 
@@ -45,14 +46,15 @@ function render(ctx: ChartContext): string {
     if (!item) return [];
     const isRoot = node.id === rootId;
     const branch = ctx.color(index.get(node.id) ?? 0);
+    const family = familyOf(branch);
     return [
       {
         id: node.id,
         label: item.label,
         box: node.box,
         color: branch,
-        fill: isRoot ? options.theme.primaryColor : tint(branch, 0.93),
-        stroke: isRoot ? options.theme.primaryColor : tint(branch, 0.42),
+        fill: isRoot ? options.theme.primaryColor : family.fill,
+        stroke: isRoot ? options.theme.primaryColor : family.stroke,
         ink: isRoot ? readableText(options.theme.primaryColor, DIAGRAM.cardInk) : DIAGRAM.cardInk,
       },
     ];
