@@ -3,7 +3,9 @@ import { shapePath, type NodeShape } from '../shape/paths.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
 import { metricsFor } from '../text/metrics.js';
+import { radiusFor, SHADOW, TEXT } from '../design/tokens.js';
 import { el } from './attrs.js';
+import { renderSurface } from './surface.js';
 
 export interface CardIcon {
   /** 24×24 视窗的 SVG 片段 */
@@ -60,20 +62,24 @@ export function renderCard(options: CardOptions): string {
     seed,
   } = options;
 
-  const padding = options.padding ?? 10;
-  const radius = options.radius ?? 10;
+  const padding = options.padding ?? TEXT.inset;
   const iconGap = options.iconGap ?? 8;
-  const path = shapePath(options.shape ?? 'rect', width, height, seed, handDrawn);
+  const path = shapePath(
+    options.shape ?? 'rect',
+    width,
+    height,
+    seed,
+    handDrawn,
+    options.radius ?? radiusFor(width, height, 'card'),
+  );
 
   const parts: string[] = [
-    el('path', { d: path, fill, stroke: 'none' }),
-    el('path', {
-      d: path,
-      fill: 'none',
+    renderSurface({
+      path,
+      fill,
       stroke,
-      'stroke-width': handDrawn ? 1.8 : 1.2,
-      'stroke-linecap': 'round',
-      'stroke-linejoin': 'round',
+      strokeWidth: handDrawn ? 1.8 : 1.2,
+      shadow: handDrawn ? undefined : SHADOW,
     }),
   ];
 

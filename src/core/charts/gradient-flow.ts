@@ -2,7 +2,7 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPolygon } from '../primitives/polygon.js';
 import { renderBand } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
-import { linearGradientDef } from '../primitives/connector.js';
+import { linearGradientDef } from '../primitives/gradient.js';
 import { layoutSankey } from '../layout/engines/sankey.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';

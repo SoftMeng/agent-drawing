@@ -144,6 +144,7 @@ export function shapePath(
   height: number,
   seed: number,
   handDrawn: boolean,
+  radius = 12,
 ): string {
   if (handDrawn) {
     if (shape === 'diamond') return roughDiamondPath(width, height, seed);
@@ -154,5 +155,5 @@ export function shapePath(
   if (shape === 'diamond') return cleanDiamondPath(width, height);
   if (shape === 'hex') return cleanHexPath(width, height);
   if (shape === 'pill' || shape === 'circle') return cleanPillPath(width, height);
-  return cleanRectPath(width, height);
+  return cleanRectPath(width, height, radius);
 }

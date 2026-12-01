@@ -1,9 +1,10 @@
 import type { FontPair, TextBehavior, Theme } from '../types.js';
-import { readableText } from '../util/color.js';
 import { fitText } from '../text/layout.js';
 import { metricsFor } from '../text/metrics.js';
 import { renderTextBlock } from '../text/render.js';
 import { shapePath, type NodeShape } from '../shape/paths.js';
+import { familyOf } from '../theme/family.js';
+import { radiusFor } from '../design/tokens.js';
 import { el } from './attrs.js';
 
 export interface NodeOptions {
@@ -78,8 +79,9 @@ export function renderNode(options: NodeOptions): string {
     fontSize = 22,
   } = options;
 
-  const path = shapePath(shape, width, height, seed, handDrawn);
-  const ink = readableText(color, theme.primaryColor);
+  const path = shapePath(shape, width, height, seed, handDrawn, radiusFor(width, height, 'node'));
+  const family = familyOf(color);
+  const ink = family.ink;
 
   const diamond = shape === 'diamond';
   let paddingX = diamond ? width * 0.18 : 12;
@@ -136,13 +138,13 @@ export function renderNode(options: NodeOptions): string {
     );
   }
 
-  parts.push(el('path', { d: path, fill: color, stroke: 'none' }));
+  parts.push(el('path', { d: path, fill: family.fill, stroke: 'none' }));
 
   parts.push(
     el('path', {
       d: path,
       fill: 'none',
-      stroke: ink,
+      stroke: family.stroke,
       'stroke-width': (handDrawn ? theme.strokeWidth : 1.5) * (options.strokeScale ?? 1),
       'stroke-linecap': 'round',
       'stroke-linejoin': 'round',

@@ -1,12 +1,15 @@
 import type { FontPair, Theme } from '../types.js';
 import type { Rect } from '../util/geometry.js';
-import { renderPanel } from '../primitives/band.js';
+import { renderBand } from '../primitives/band.js';
+import { renderSurface } from '../primitives/surface.js';
+import { shapePath } from '../shape/paths.js';
 import { renderDot } from '../primitives/mark.js';
 import { renderLine, renderPolyline } from '../primitives/connector.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { FONT, RADIUS, SPACE } from '../design/tokens.js';
+import { familyOf } from '../theme/family.js';
+import { FONT, RADIUS, SHADOW, SPACE, radiusFor } from '../design/tokens.js';
 
 /**
  * 卡片族的共用件：统计磁贴、勾叉标记、头像、磁贴网格。
@@ -33,27 +36,24 @@ export interface TileSpec {
 export function renderTile(spec: TileSpec): string {
   const { box, label, value, unit, note, accent, theme, font } = spec;
   const padding = SPACE.lg;
+  const radius = radiusFor(box.width, box.height, 'card');
   const parts: string[] = [
-    renderPanel({
+    renderSurface({
+      path: shapePath('rect', box.width, box.height, spec.seed, spec.handDrawn, radius),
       x: box.x,
       y: box.y,
-      width: box.width,
-      height: box.height,
-      radius: RADIUS.panel,
       fill: DIAGRAM.cardFill,
       stroke: DIAGRAM.cardStroke,
       strokeWidth: 1.2,
-      handDrawn: spec.handDrawn,
-      seed: spec.seed,
+      shadow: spec.handDrawn ? undefined : SHADOW,
     }),
-    renderPanel({
+    renderBand({
       x: box.x,
       y: box.y,
       width: box.width,
       height: 5,
-      radius: 2.5,
       fill: accent,
-      stroke: 'none',
+      topRadius: radius,
     }),
   ];
 
@@ -171,9 +171,10 @@ export function renderAvatar(
   color: string,
   font: FontPair,
 ): string {
+  const family = familyOf(color);
   return (
     renderDot({ cx, cy, r: radius, fill: color, opacity: 0.16 }) +
-    renderDot({ cx, cy, r: radius, fill: 'none', stroke: color, strokeWidth: 1.6 }) +
+    renderDot({ cx, cy, r: radius, fill: 'none', stroke: family.stroke, strokeWidth: 1.6 }) +
     renderTextBlock({
       lines: [initialsOf(name)],
       x: cx,
@@ -181,7 +182,7 @@ export function renderAvatar(
       fontSize: FONT.archItem,
       fontFamily: font.latin,
       fontFamilyCjk: font.cjk,
-      fill: color,
+      fill: family.accent,
       anchor: 'middle',
       weight: 700,
     })

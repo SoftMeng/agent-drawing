@@ -5,6 +5,7 @@ import { truncateText } from '../text/layout.js';
 import { fitText } from '../text/layout.js';
 import { metricsFor } from '../text/metrics.js';
 import { DIAGRAM } from '../theme/diagram.js';
+import { familyOf } from '../theme/family.js';
 import { FONT, RADIUS, SPACE } from '../design/tokens.js';
 
 interface QuoteCard {
@@ -114,7 +115,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.archItem,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: color,
+          fill: familyOf(color).accent,
           anchor: 'start',
           weight: 600,
         }),

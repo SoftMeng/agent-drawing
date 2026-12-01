@@ -78,15 +78,33 @@ export interface BandOptions {
   radius?: number;
   /** 顶部两侧内收量（梯形层） */
   topInset?: number;
+  /** 顶部两角跟随容器圆角：色条高度不足圆角时走弧线，不越出容器轮廓 */
+  topRadius?: number;
   opacity?: number;
   handDrawn?: boolean;
   seed?: number;
 }
 
-/** 带：矩形 / 圆角面板 / 条形 / 梯形层。 */
+/** 带：矩形 / 圆角面板 / 条形 / 梯形层 / 容器顶部色条。 */
 export function renderBand(options: BandOptions): string {
   const { x, y, width, height, fill, stroke, strokeWidth, radius, topInset, opacity } = options;
   const handDrawn = options.handDrawn ?? false;
+
+  if (options.topRadius !== undefined) {
+    const r = Math.min(options.topRadius, width / 2);
+    const h = Math.min(height, r);
+    if (h <= 0) return '';
+    // 弧线在色条高度处的水平偏移：圆心在 (x+r, y+r)
+    const k = Math.sqrt(r * r - (r - h) * (r - h));
+    const d = [
+      `M ${x + r - k} ${y + h}`,
+      `A ${r} ${r} 0 0 1 ${x + r} ${y}`,
+      `H ${x + width - r}`,
+      `A ${r} ${r} 0 0 1 ${x + width - r + k} ${y + h}`,
+      'Z',
+    ].join(' ');
+    return el('path', { d, fill, stroke: 'none', opacity });
+  }
 
   if (topInset !== undefined) {
     const j = (value: number) => value + (handDrawn ? jitter(options.seed ?? 0, 1) * 3 : 0);

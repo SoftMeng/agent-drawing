@@ -4,9 +4,10 @@ import { densityFactor } from '../layout/resolve.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { tint } from '../util/color.js';
+import { readableText, tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
+import { SURFACE_INK } from '../theme/family.js';
 
 /** 甘特图：泳道按时间轴排布任务条。 */
 function render(ctx: ChartContext): string {
@@ -94,7 +95,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: inside ? '#ffffff' : DIAGRAM.cardInk,
+        fill: inside ? readableText(color, SURFACE_INK) : DIAGRAM.cardInk,
         anchor: 'start',
         weight: 600,
       }),

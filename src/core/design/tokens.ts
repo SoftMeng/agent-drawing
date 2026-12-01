@@ -37,9 +37,35 @@ export const FONT = {
 } as const;
 
 export const RADIUS = {
+  /** 面板：贴边容器，克制的小圆角 */
   panel: 10,
+  /** 节点：流程图的方块 */
   node: 12,
+  /** 浮起卡片：信息卡、瓦片 */
+  card: 20,
   focus: 14,
+} as const;
+
+/** 圆角相对短边的比例：小尺寸按比例缩放，大尺寸封顶。 */
+export const RADIUS_RATIO = 0.15;
+
+/** 相对圆角：随尺寸缩放，以 RADIUS[kind] 为上限。 */
+export function radiusFor(width: number, height: number, kind: keyof typeof RADIUS = 'card'): number {
+  return Math.min(Math.min(width, height) * RADIUS_RATIO, RADIUS[kind]);
+}
+
+/** 文字内边距：容器文字距边的统一距离。 */
+export const TEXT = {
+  inset: 10,
+} as const;
+
+/** 落影：浮起容器的垫底投影。偏移小、透明度低，不喧宾夺主。 */
+export const SHADOW = {
+  dx: 2,
+  dy: 3,
+  alpha: 0.06,
+  /** 落影色：偏冷的近黑，不用纯黑 */
+  ink: '#0f172a',
 } as const;
 
 export const STROKE = {

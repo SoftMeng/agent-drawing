@@ -300,21 +300,3 @@ export function arrowDefs(color: string, neutralColor = '#a9a9b4'): string {
     ),
   ].join('');
 }
-
-/** 线性渐变定义：缎带渐变流用。 */
-export function linearGradientDef(id: string, from: string, to: string, horizontal = true): string {
-  const stops =
-    el('stop', { offset: '0%', 'stop-color': from }) +
-    el('stop', { offset: '100%', 'stop-color': to });
-  return el(
-    'linearGradient',
-    {
-      id,
-      x1: '0%',
-      y1: '0%',
-      x2: horizontal ? '100%' : '0%',
-      y2: horizontal ? '0%' : '100%',
-    },
-    stops,
-  );
-}
