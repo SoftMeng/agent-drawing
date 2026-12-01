@@ -1,0 +1,7 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/输入数据/err-layout-cycle.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/边界与错误/err-layout-cycle.png
+exit: 1
+--- stdout ---
+
+--- stderr ---
+✗ [排版失败] 桑基图存在环，无法确定流向。
+  → 检查关系是否有回路。

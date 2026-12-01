@@ -1,6 +1,7 @@
 import type { Scenario } from '../types.js';
 import { edgeScenarios, errorScenarios, renderScenarios, reproducibilityScenarios } from './render.js';
 import { exportScenarios } from './export.js';
+import { dataScenarios } from './data.js';
 import { aiScenarios } from './ai.js';
 import { cliScenarios, mcpScenarios } from './interfaces.js';
 import { layoutScenarios } from './layout.js';
@@ -11,6 +12,7 @@ export function buildScenarios(): Scenario[] {
   return [
     ...renderScenarios(),
     ...exportScenarios(),
+    ...dataScenarios(),
     ...layoutScenarios(),
     ...aiScenarios(),
     ...cliScenarios(),

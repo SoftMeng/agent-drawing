@@ -26,6 +26,7 @@
 - 【铁律14】布局外包：引擎只产出几何（节点盒、边折线、分组矩形、扇形），绘制仍归 primitives。不自研排序 / 布线 / 碰撞消解算法。矩阵类布局（分区 × 分组 × 条目）用比例量一次解出卡片尺寸，与画布联立求解，不用事后缩放。
 - 【铁律15】图表有两套视觉语言，不混用：流程图用浅色底 + 同色系描边 + 中性深字（色相由 palette 给出，深浅由 `core/theme/family.ts` 派生）；架构图用信息图语言（中性极浅底 + 近乎不可见的描边 + 深灰文字 + 浅灰连线），彩色只留给图标与分区标题。容器浅底、数据标记饱和，两套语言写在 `core/theme/diagram.ts` 与 `core/theme/family.ts`，不在图表里散落颜色常量。
 - 【铁律16】交付物是程序与预期，不是测试用例。发现问题先改程序、同步预期规格（`docs/规格/`），不许改测试去迁就现状。验收看图，不看测试计数。
+- 【铁律17】**修复与排版分离**。数据准备分两层：`core/repair.ts` 只做字段级修复（补 id、裁文本），`core/derive.ts` 只做结构兜底（字段缺失时从 items 派生）与结构自洽。修复不改合法数据的语义、不删条目；改动必须计数可观测（`repairs`）。错误必须分「数据不可用」与「排版失败」（`AppError.kind`）。可判定条款见 `docs/规格/数据契约.md`。
 - 【铁律10】渐进式开发。每次任务只聚焦一个职责，完成即交付，不做大水漫灌式铺开。
 - 【铁律11】简洁编码。用语言特性，不写防御性冗余；注释只写结论，不写推理过程与原因。重复的逻辑必须收敛到一处。
 - 【铁律12】图表产出即本产品的 UI/UX：现代时尚美学、顺滑克制、零认知负担。留白、对齐、配色、层级关系优先于信息密度。
@@ -59,6 +60,7 @@
 - 改架构图这类复杂类型：先读 `docs/规格/架构图预期.md`，改程序与预期同步走，验收看图
 - 新增图表类型前先查 `docs/规格/图表类型路线图.md`：按家族推进，同家族共享引擎与原语，一次迭代交付一个家族
 - 动排版前先读 `docs/规格/排版预期.md`：文字度量、折行截断、留白的可判定行为在那里
+- 动数据准备（normalize / repair / derive）前先读 `docs/规格/数据契约.md`：修复与结构兜底的边界在那里
 
 ### Commands
 
@@ -110,7 +112,7 @@ npx tsx scripts/generate-font-subset.ts    # 换随包字体后重生成内嵌�
 ```
 src/
 ├── core/
-│   ├── draw.ts render.ts normalize.ts types.ts errors.ts render-options.ts
+│   ├── draw.ts render.ts normalize.ts repair.ts derive.ts types.ts errors.ts render-options.ts
 │   ├── ai/        provider 抽象、提示词、结构化 schema
 │   ├── charts/    图表类型每种一个文件 + registry（清单自动派生）
 │   ├── layout/    布局词表 vocabulary + 意图解析 resolve + 行分配 distribute + 图布局 graph + 环形排版 ring
@@ -136,7 +138,7 @@ scripts/generate-font-subset.ts   内嵌字体的子集生成
 assets/fonts/                随包字体：src/ 源文件 + subset/ 内嵌子集
 tests/                          vitest 单测
 docs/constraint/                本约束体系
-docs/规格/                      交付预期规格（程序必须满足的行为）
+docs/规格/                      交付预期规格（程序必须满足的行为）：排版 / 视觉 / 架构图 / 数据契约 / 类型路线图
 docs/assets/                    README 用图（封面与画廊，真实渲染产出）
 docs/e2e测试产物/                E2E 轮次归档
 ```

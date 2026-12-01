@@ -1,0 +1,28 @@
+{
+  "type": "Universal",
+  "data": {
+    "title": "悬空边",
+    "graphData": {
+      "nodes": [
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "b",
+          "label": "B"
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b"
+        },
+        {
+          "from": "b",
+          "to": "不存在"
+        }
+      ]
+    }
+  }
+}

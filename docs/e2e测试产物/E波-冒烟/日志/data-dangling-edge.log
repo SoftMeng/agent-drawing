@@ -1,0 +1,51 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/输入数据/data-dangling-edge.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/数据契约/data-dangling-edge.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Universal",
+  "title": "悬空边",
+  "data": {
+    "title": "悬空边",
+    "graphData": {
+      "nodes": [
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "b",
+          "label": "B"
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b"
+        },
+        {
+          "from": "b",
+          "to": "不存在"
+        }
+      ]
+    }
+  },
+  "repairs": {
+    "titleDefaulted": false,
+    "idsAssigned": 0,
+    "idsTrimmed": 0,
+    "labelsTruncated": 0,
+    "descriptionsTruncated": 0,
+    "duplicateIds": 0,
+    "danglingEdges": 1
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/数据契约/data-dangling-edge.png",
+      "format": "png",
+      "bytes": 10690
+    }
+  ]
+}
+--- stderr ---
+

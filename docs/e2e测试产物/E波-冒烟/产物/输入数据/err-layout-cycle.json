@@ -1,0 +1,39 @@
+{
+  "type": "Sankey",
+  "data": {
+    "title": "成环的流向",
+    "graphData": {
+      "nodes": [
+        {
+          "id": "a",
+          "label": "A",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "value": 1
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b"
+        },
+        {
+          "from": "b",
+          "to": "c"
+        },
+        {
+          "from": "c",
+          "to": "a"
+        }
+      ]
+    }
+  }
+}

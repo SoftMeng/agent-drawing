@@ -346,6 +346,13 @@ npm run test:e2e -- --round "第N轮测试"        # 黑盒 E2E（259 场景）�
 ## 📌 常见问题 FAQ
 
 <details>
+<summary>报错分「数据不可用」与「排版失败」，怎么区分</summary>
+
+报错带分类前缀：`[数据不可用]` 是数据本身或取数据的准备有问题（凭据、provider、JSON 格式、空数据）；`[排版失败]` 是几何算不出来（关系成环、布局引擎不可用）。前者改描述或补配置，后者改数据里的关系。`--json` 输出里还有 `kind` 字段与 `repairs` 段 —— 后者记录数据被自动修过的地方（补 id、裁文本、丢悬空边）。
+
+</details>
+
+<details>
 <summary>提示「未找到可用的 AI provider」</summary>
 
 没有配置任何 API Key。设置上表任一凭据后重试；或改用 `--from ./data.json` 跳过 AI。

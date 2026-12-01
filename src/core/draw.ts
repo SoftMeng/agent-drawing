@@ -2,7 +2,8 @@ import type { DiagramData, TextBehavior } from './types.js';
 import type { DiagramType } from './charts/registry.js';
 import type { RenderOptions } from './render-options.js';
 import { extractDiagram } from './ai/extract.js';
-import { renderDiagram } from './render.js';
+import { renderDiagramDetailed } from './render.js';
+import type { RepairLog } from './repair.js';
 import { writeOutput, type ExportResult } from './export/output.js';
 import { embedPayload, EMBED_KEY } from './export/embedded.js';
 import { fontFaceCss } from './export/fonts.js';
@@ -31,6 +32,8 @@ export interface DrawResult {
   model?: string;
   svg: string;
   files: ExportResult[];
+  /** 数据被修复的计数：补了几个 id、裁了几处文本、丢了几个悬空边 */
+  repairs: RepairLog;
 }
 
 /** 文本 → AI 结构化抽取 → SVG。 */
@@ -44,7 +47,11 @@ export async function drawFromText(
     type: options.type,
   });
 
-  const svg = renderDiagram(extracted.data, { ...options, type: extracted.type, svgDefs: fontDefs(options) });
+  const { svg, repairs } = renderDiagramDetailed(extracted.data, {
+    ...options,
+    type: extracted.type,
+    svgDefs: fontDefs(options),
+  });
   return {
     type: extracted.type,
     title: extracted.data.title,
@@ -53,13 +60,18 @@ export async function drawFromText(
     model: extracted.model,
     svg,
     files: [],
+    repairs,
   };
 }
 
 /** 已有结构化数据 → SVG。 */
 export function drawFromData(data: DiagramData, options: DrawOptions & { type: DiagramType }): DrawResult {
-  const svg = renderDiagram(data, { ...options, type: options.type, svgDefs: fontDefs(options) });
-  return { type: options.type, title: data.title, data, svg, files: [] };
+  const { svg, repairs } = renderDiagramDetailed(data, {
+    ...options,
+    type: options.type,
+    svgDefs: fontDefs(options),
+  });
+  return { type: options.type, title: data.title, data, svg, files: [], repairs };
 }
 
 /** 渲染并落盘。output 缺省时只返回 SVG 字符串。 */

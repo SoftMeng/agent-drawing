@@ -1,0 +1,44 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/输入数据/data-repairs-visible.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/数据契约/data-repairs-visible.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "Process",
+  "title": "待修复",
+  "data": {
+    "title": "待修复",
+    "items": [
+      {
+        "id": "",
+        "label": "缺 id 的条目",
+        "description": "x"
+      },
+      {
+        "id": "a",
+        "label": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+      },
+      {
+        "id": "a",
+        "label": "重名的条目"
+      }
+    ]
+  },
+  "repairs": {
+    "titleDefaulted": false,
+    "idsAssigned": 1,
+    "idsTrimmed": 0,
+    "labelsTruncated": 1,
+    "descriptionsTruncated": 0,
+    "duplicateIds": 1,
+    "danglingEdges": 0
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/E波-冒烟/产物/数据契约/data-repairs-visible.png",
+      "format": "png",
+      "bytes": 19844
+    }
+  ]
+}
+--- stderr ---
+

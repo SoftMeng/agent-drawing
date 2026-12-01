@@ -1,5 +1,7 @@
 import type { DrawResult } from '../core/draw.js';
 import type { DiagramData } from '../core/types.js';
+import type { RepairLog } from '../core/repair.js';
+import { errorKindLabel, type ErrorKind } from '../core/errors.js';
 
 export interface JsonReport {
   ok: true;
@@ -8,12 +10,16 @@ export interface JsonReport {
   provider?: string;
   model?: string;
   data?: DiagramData;
+  /** 数据被修复的计数：补 id / 裁文本 / 丢悬空边各多少 */
+  repairs?: RepairLog;
   files: { path: string; format: string; bytes: number }[];
 }
 
 export interface JsonErrorReport {
   ok: false;
   code: string;
+  /** 哪一层出的问题：data = 数据不可用，layout = 排版失败 */
+  kind?: ErrorKind;
   message: string;
   hint?: string;
 }
@@ -28,6 +34,7 @@ export function reportResult(result: DrawResult, json: boolean): void {
       provider: result.provider,
       model: result.model,
       data: result.data,
+      repairs: result.repairs,
       files: result.files.map((file) => ({
         path: file.path,
         format: file.format,
@@ -50,14 +57,17 @@ export function reportError(error: unknown, json: boolean): void {
   const code = error instanceof Error && 'code' in error ? String((error as { code: unknown }).code) : 'ERROR';
   const message = error instanceof Error ? error.message : String(error);
   const hint = error instanceof Error && 'hint' in error ? (error as { hint?: string }).hint : undefined;
+  const kind =
+    error instanceof Error && 'kind' in error ? (error as { kind: ErrorKind }).kind : undefined;
+  const label = errorKindLabel(error);
 
   if (json) {
-    const payload: JsonErrorReport = { ok: false, code, message, hint };
+    const payload: JsonErrorReport = { ok: false, code, kind, message, hint };
     process.stdout.write(`${JSON.stringify(payload, null, 2)}\n`);
     return;
   }
 
-  process.stderr.write(`✗ ${message}\n`);
+  process.stderr.write(`✗ ${label ? `[${label}] ` : ''}${message}\n`);
   if (hint) process.stderr.write(`  → ${hint}\n`);
 }
 

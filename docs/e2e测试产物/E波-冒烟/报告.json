@@ -1,0 +1,155 @@
+{
+  "round": "E波-冒烟",
+  "startedAt": "2026-12-01T16:54:20.826Z",
+  "finishedAt": "2026-12-01T16:54:22.213Z",
+  "durationMs": 1387,
+  "cliEntry": "dist/cli/main.js",
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "byCategory": {
+      "数据契约": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      },
+      "边界与错误": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "data-repairs-visible",
+      "category": "数据契约",
+      "name": "修复必须可观测：补 id / 裁文本 / 丢悬空边各报各的数",
+      "status": "pass",
+      "durationMs": 484,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "JSON 报告带 repairs 段",
+          "ok": true
+        },
+        {
+          "name": "补 id 计数为 1",
+          "ok": true,
+          "detail": "1"
+        },
+        {
+          "name": "截断计数为 1",
+          "ok": true,
+          "detail": "1"
+        },
+        {
+          "name": "重名计数为 1",
+          "ok": true,
+          "detail": "1"
+        },
+        {
+          "name": "标题兜底被记录",
+          "ok": true,
+          "detail": "false"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/data-repairs-visible.log"
+      ]
+    },
+    {
+      "id": "data-dangling-edge",
+      "category": "数据契约",
+      "name": "悬空边被丢弃并计数：不为不存在的节点造幽灵",
+      "status": "pass",
+      "durationMs": 404,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "悬空边计数为 1",
+          "ok": true,
+          "detail": "1"
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/data-dangling-edge.log"
+      ]
+    },
+    {
+      "id": "err-empty-data",
+      "category": "边界与错误",
+      "name": "空数据必须报错而非出空白图",
+      "status": "pass",
+      "durationMs": 250,
+      "checks": [
+        {
+          "name": "退出码非 0",
+          "ok": true
+        },
+        {
+          "name": "报错信息指明无内容",
+          "ok": true,
+          "detail": "✗ [数据不可用] 没有可绘制的内容：AI 返回的条目为空。\n  → 换一种描述，或用 --type 指定图表类型后重试。"
+        },
+        {
+          "name": "错误分类为数据不可用",
+          "ok": true,
+          "detail": "✗ [数据不可用] 没有可绘制的内容：AI 返回的条目为空。\n  → 换一种描述，或用 --type 指定图表类型后重试。"
+        },
+        {
+          "name": "未产出空白图片",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/err-empty-data.log"
+      ]
+    },
+    {
+      "id": "err-layout-cycle",
+      "category": "边界与错误",
+      "name": "排版失败必须与数据不可用区分开",
+      "status": "pass",
+      "durationMs": 249,
+      "checks": [
+        {
+          "name": "退出码非 0",
+          "ok": true
+        },
+        {
+          "name": "错误分类为排版失败",
+          "ok": true,
+          "detail": "✗ [排版失败] 桑基图存在环，无法确定流向。\n  → 检查关系是否有回路。"
+        },
+        {
+          "name": "未与数据不可用混淆",
+          "ok": true
+        },
+        {
+          "name": "未产出图片",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/err-layout-cycle.log"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "Process",
+  "data": {
+    "title": "待修复",
+    "items": [
+      {
+        "id": "",
+        "label": "缺 id 的条目",
+        "description": "x"
+      },
+      {
+        "id": "a",
+        "label": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+      },
+      {
+        "id": "a",
+        "label": "重名的条目"
+      }
+    ]
+  }
+}

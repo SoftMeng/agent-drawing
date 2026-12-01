@@ -10,6 +10,7 @@ import { CHART_CATALOG, DIAGRAM_TYPES, type DiagramType } from '../core/charts/r
 import { DENSITIES, DIRECTIONS, HEIGHT_CLASSES, LAYOUT_VOCABULARY, SIZE_CLASSES } from '../core/layout/vocabulary.js';
 import { drawFromData, drawFromText, drawToFile } from '../core/draw.js';
 import { readEmbeddedData } from '../core/export/embedded.js';
+import { errorKindLabel } from '../core/errors.js';
 import { inferDiagramType } from '../core/render-options.js';
 import { THEMES } from '../core/theme/themes.js';
 import { PALETTES } from '../core/theme/palettes.js';
@@ -109,6 +110,7 @@ export function createMcpServer(): McpServer {
           title: result.title,
           provider: result.provider,
           model: result.model,
+          repairs: result.repairs,
           files: result.files.map((file) => ({ path: file.path, format: file.format, bytes: file.bytes })),
         };
         return {
@@ -117,8 +119,9 @@ export function createMcpServer(): McpServer {
         };
       } catch (error) {
         const message = error instanceof Error ? error.message : String(error);
+        const label = errorKindLabel(error);
         return {
-          content: [{ type: 'text' as const, text: `渲染失败：${message}` }],
+          content: [{ type: 'text' as const, text: `渲染失败${label ? `（${label}）` : ''}：${message}` }],
           isError: true,
         };
       }

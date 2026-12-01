@@ -1,7 +1,8 @@
 export * from './core/types.js';
 export * from './core/errors.js';
 export * from './core/draw.js';
-export { renderDiagram } from './core/render.js';
+export { renderDiagram, renderDiagramDetailed } from './core/render.js';
+export { normalizeData } from './core/normalize.js';
 export { resolveRenderOptions, resolveDiagramType } from './core/render-options.js';
 export { rasterize, writeOutput } from './core/export/output.js';
 export { readEmbeddedData } from './core/export/embedded.js';

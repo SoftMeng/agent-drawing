@@ -231,7 +231,47 @@ export function errorScenarios(): Scenario[] {
           checks: [
             check('退出码非 0', run.exitCode !== 0),
             check('报错信息指明无内容', run.stderr.includes('没有可绘制的内容'), run.stderr.trim().slice(0, 160)),
+            check('错误分类为数据不可用', run.stderr.includes('[数据不可用]'), run.stderr.trim().slice(0, 160)),
             check('未产出空白图片', produced === undefined),
+          ],
+          logs: [log],
+        };
+      },
+    },
+    {
+      id: 'err-layout-cycle',
+      category: '边界与错误',
+      name: '排版失败必须与数据不可用区分开',
+      async run(ctx) {
+        const fixturePath = await ctx.writeFixture('err-layout-cycle.json', {
+          type: 'Sankey',
+          data: {
+            title: '成环的流向',
+            graphData: {
+              nodes: [
+                { id: 'a', label: 'A', value: 1 },
+                { id: 'b', label: 'B', value: 1 },
+                { id: 'c', label: 'C', value: 1 },
+              ],
+              edges: [
+                { from: 'a', to: 'b' },
+                { from: 'b', to: 'c' },
+                { from: 'c', to: 'a' },
+              ],
+            },
+          },
+        });
+        const target = join(ctx.roundDir, '产物', '边界与错误', 'err-layout-cycle.png');
+        const args = ['render', '--from', fixturePath, '-o', target];
+        const run = await ctx.runCli(args);
+        const log = await ctx.writeLog('err-layout-cycle', formatLog('err-layout-cycle', run, args));
+        const produced = await readPng(target);
+        return {
+          checks: [
+            check('退出码非 0', run.exitCode !== 0),
+            check('错误分类为排版失败', run.stderr.includes('[排版失败]'), run.stderr.trim().slice(0, 160)),
+            check('未与数据不可用混淆', !run.stderr.includes('[数据不可用]')),
+            check('未产出图片', produced === undefined),
           ],
           logs: [log],
         };
