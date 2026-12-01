@@ -1,0 +1,40 @@
+{
+  "title": "年度产品路线图",
+  "items": [
+    {
+      "id": "a",
+      "label": "需求定义",
+      "group": "Q1 规划",
+      "value": 1,
+      "duration": 4
+    },
+    {
+      "id": "b",
+      "label": "MVP 上线",
+      "group": "Q1 规划",
+      "value": 6,
+      "duration": 2
+    },
+    {
+      "id": "c",
+      "label": "灰度发布",
+      "group": "Q2 交付",
+      "value": 10,
+      "duration": 3
+    },
+    {
+      "id": "d",
+      "label": "全量推广",
+      "group": "Q2 交付",
+      "value": 14,
+      "duration": 2
+    },
+    {
+      "id": "e",
+      "label": "能力开放",
+      "group": "Q3 生态",
+      "value": 18,
+      "duration": 4
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "各渠道订单构成",
+  "items": [
+    {
+      "id": "pa1",
+      "label": "搜索",
+      "value": 320
+    },
+    {
+      "id": "pa2",
+      "label": "社交",
+      "value": 240
+    },
+    {
+      "id": "pa3",
+      "label": "直播",
+      "value": 180
+    },
+    {
+      "id": "pa4",
+      "label": "门店",
+      "value": 120
+    },
+    {
+      "id": "pa5",
+      "label": "邮件",
+      "value": 60
+    }
+  ]
+}

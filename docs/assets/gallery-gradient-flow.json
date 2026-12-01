@@ -1,0 +1,55 @@
+{
+  "title": "能量传递路径",
+  "items": [],
+  "graphData": {
+    "nodes": [
+      {
+        "id": "raw",
+        "label": "原始流量",
+        "value": 100
+      },
+      {
+        "id": "sign",
+        "label": "识别",
+        "value": 62
+      },
+      {
+        "id": "tag",
+        "label": "打标",
+        "value": 48
+      },
+      {
+        "id": "act",
+        "label": "行动",
+        "value": 30
+      }
+    ],
+    "edges": [
+      {
+        "from": "raw",
+        "to": "sign",
+        "value": 62
+      },
+      {
+        "from": "raw",
+        "to": "tag",
+        "value": 38
+      },
+      {
+        "from": "sign",
+        "to": "tag",
+        "value": 48
+      },
+      {
+        "from": "sign",
+        "to": "act",
+        "value": 14
+      },
+      {
+        "from": "tag",
+        "to": "act",
+        "value": 30
+      }
+    ]
+  }
+}

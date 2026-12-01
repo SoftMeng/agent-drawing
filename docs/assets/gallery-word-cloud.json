@@ -1,0 +1,55 @@
+{
+  "title": "讨论热词",
+  "items": [
+    {
+      "id": "w1",
+      "label": "图表",
+      "value": 92
+    },
+    {
+      "id": "w2",
+      "label": "可视化",
+      "value": 78
+    },
+    {
+      "id": "w3",
+      "label": "设计",
+      "value": 66
+    },
+    {
+      "id": "w4",
+      "label": "效率",
+      "value": 58
+    },
+    {
+      "id": "w5",
+      "label": "汇报",
+      "value": 47
+    },
+    {
+      "id": "w6",
+      "label": "美观",
+      "value": 38
+    },
+    {
+      "id": "w7",
+      "label": "生成",
+      "value": 31
+    },
+    {
+      "id": "w8",
+      "label": "模板",
+      "value": 24
+    },
+    {
+      "id": "w9",
+      "label": "配色",
+      "value": 19
+    },
+    {
+      "id": "w10",
+      "label": "导出",
+      "value": 12
+    }
+  ]
+}

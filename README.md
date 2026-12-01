@@ -96,7 +96,11 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 
 ## 🖼️ 效果展示 Demo Gallery
 
-以下图片均由本仓库真实渲染产出（一句话输入 → AI 抽取 → 渲染），源数据同存于 [`docs/assets/`](docs/assets/)。
+以下图片均由本仓库真实渲染产出，源 JSON 与之同存于 [`docs/assets/`](docs/assets/)，可一条命令复现：
+
+```bash
+agent-draw render --from docs/assets/gallery-sankey.json --type Sankey -o sankey.png
+```
 
 | | |
 | --- | --- |
@@ -104,6 +108,9 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | ![](docs/assets/gallery-table.png)<br>*方案对比 · Table* | ![](docs/assets/gallery-cycle.png)<br>*工作循环 · Cycle* |
 | ![](docs/assets/gallery-mindmap.png)<br>*新品上市思路 · MindMap* | ![](docs/assets/gallery-sankey.png)<br>*用户流量去向 · Sankey* |
 | ![](docs/assets/gallery-timeline.png)<br>*事件时间轴 · Timeline* | ![](docs/assets/gallery-radar.png)<br>*平台能力画像 · Radar* |
+| ![](docs/assets/gallery-heat-table.png)<br>*时段热力 · HeatTable* | ![](docs/assets/gallery-pricing-table.png)<br>*定价对照 · PricingTable* |
+| ![](docs/assets/gallery-polar-area.png)<br>*渠道构成 · PolarArea* | ![](docs/assets/gallery-gradient-flow.png)<br>*能量传递 · GradientFlow* |
+| ![](docs/assets/gallery-word-cloud.png)<br>*讨论热词 · WordCloud* | ![](docs/assets/gallery-revenue-bridge.png)<br>*营收桥 · RevenueBridge* |
 
 ---
 
@@ -277,6 +284,8 @@ src/
 
 > [!NOTE]
 > 新增一种图表类型 = 一个新文件。类型清单、AI 提示词、CLI / MCP 枚举全部由它自动派生，不用改任何其他文件。
+>
+> 200 种类型按 14 个家族组织，同家族共享一份族内件（`matrix-kit` / `card-kit` / `polar-kit` / `flow-kit` / `text-kit` / `dist-kit` / `network-kit` / `axis-kit` / `ring-kit` / `board-kit`），因此新增一个类型的代码量只在这个家族的几何语义之内。
 
 ---
 
@@ -291,8 +300,9 @@ npm run typecheck                             # tsc --noEmit（严格模式）
 npm test                                      # vitest 单测
 npm run build                                 # 编译到 dist/
 npm run preview:charts                        # 渲染全部类型到 /tmp 供看图
+npx tsx scripts/preview-types.ts Bar Sankey  # 只渲染指定类型（省 CPU）
 npm run baseline -- --check                   # 像素基线比对，重构后确认渲染未漂移
-npm run test:e2e -- --round "第N轮测试"        # 黑盒 E2E（159 场景），产物归档
+npm run test:e2e -- --round "第N轮测试"        # 黑盒 E2E（259 场景），产物归档
 ```
 
 提交前门禁：`npm run typecheck && npm test && npm run build`。

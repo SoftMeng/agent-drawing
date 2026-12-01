@@ -1,0 +1,25 @@
+{
+  "title": "2026 路线图",
+  "items": [
+    {
+      "id": "a",
+      "label": "Q1",
+      "description": "基础平台上线"
+    },
+    {
+      "id": "b",
+      "label": "Q2",
+      "description": "核心功能交付"
+    },
+    {
+      "id": "c",
+      "label": "Q3",
+      "description": "生态伙伴接入"
+    },
+    {
+      "id": "d",
+      "label": "Q4",
+      "description": "规模化增长"
+    }
+  ]
+}
