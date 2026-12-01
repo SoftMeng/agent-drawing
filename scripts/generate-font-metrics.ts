@@ -18,8 +18,8 @@ export const SOURCES: Record<string, string> = {
   serif: 'source-serif-4-400.ttf',
 };
 
-/** 收录的码位区间：ASCII、Latin-1、通用标点、箭头。 */
-const RANGES: [number, number][] = [
+/** 收录的码位区间：ASCII、Latin-1、通用标点、箭头。字体内嵌的子集用同一组区间。 */
+export const RANGES: [number, number][] = [
   [0x20, 0x7e],
   [0xa0, 0xff],
   [0x2010, 0x203a],

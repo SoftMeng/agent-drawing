@@ -19,6 +19,8 @@ interface Options {
   baseDir: string;
   compare?: string;
   skipAi: boolean;
+  /** 只跑这些场景 id（逗号分隔）；空 = 全跑 */
+  only: string[];
 }
 
 function parseArgs(argv: string[]): Options {
@@ -26,6 +28,7 @@ function parseArgs(argv: string[]): Options {
     round: '',
     baseDir: join(projectRoot, 'docs', 'e2e测试产物'),
     skipAi: false,
+    only: [],
   };
 
   for (let i = 0; i < argv.length; i++) {
@@ -34,6 +37,7 @@ function parseArgs(argv: string[]): Options {
     else if (arg === '--compare') options.compare = argv[++i];
     else if (arg === '--out') options.baseDir = resolve(argv[++i] ?? options.baseDir);
     else if (arg === '--skip-ai') options.skipAi = true;
+    else if (arg === '--only') options.only = (argv[++i] ?? '').split(',').filter(Boolean);
   }
 
   // 轮次名必须显式给：跑错一轮会把已有归档覆盖掉
@@ -89,6 +93,7 @@ async function main(): Promise<void> {
   await prepareRoundDir(roundDir);
 
   const scenarios = buildScenarios().filter((scenario) => {
+    if (options.only.length > 0 && !options.only.includes(scenario.id)) return false;
     if (!options.skipAi) return true;
     return scenario.category !== 'AI 抽取';
   });

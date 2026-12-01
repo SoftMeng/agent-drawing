@@ -1,0 +1,7 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/输入数据/export-transparent.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-transparent.png --transparent
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-transparent.png  (png, 35.8 KB)
+--- stderr ---
+

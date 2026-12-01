@@ -1,4 +1,4 @@
-import { mkdir } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
@@ -9,6 +9,7 @@ import type { LayoutSpec } from '../core/layout/types.js';
 import { CHART_CATALOG, DIAGRAM_TYPES, type DiagramType } from '../core/charts/registry.js';
 import { DENSITIES, DIRECTIONS, HEIGHT_CLASSES, LAYOUT_VOCABULARY, SIZE_CLASSES } from '../core/layout/vocabulary.js';
 import { drawFromData, drawFromText, drawToFile } from '../core/draw.js';
+import { readEmbeddedData } from '../core/export/embedded.js';
 import { inferDiagramType } from '../core/render-options.js';
 import { THEMES } from '../core/theme/themes.js';
 import { PALETTES } from '../core/theme/palettes.js';
@@ -94,6 +95,10 @@ export function createMcpServer(): McpServer {
         height: z.number().int().positive().optional(),
         outputPath: z.string().optional().describe('输出文件路径；缺省时写入系统临时目录'),
         format: z.enum(['png', 'svg']).optional().describe('输出格式，缺省按 outputPath 扩展名判断'),
+        embedData: z.boolean().optional().describe('把结构化图表数据内嵌进 PNG：图片同时是源文件'),
+        transparent: z.boolean().optional().describe('透明底：PNG 与 SVG 都不画背景'),
+        border: z.number().int().nonnegative().optional().describe('内容区额外留白（画布尺寸不变）'),
+        embedFonts: z.boolean().optional().describe('SVG 内嵌拉丁字体：换台机器打开不掉字'),
       },
     },
     async (args) => {
@@ -114,6 +119,36 @@ export function createMcpServer(): McpServer {
         const message = error instanceof Error ? error.message : String(error);
         return {
           content: [{ type: 'text' as const, text: `渲染失败：${message}` }],
+          isError: true,
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'extract_diagram',
+    {
+      title: '取回图表数据',
+      description:
+        '从 PNG 里取回内嵌的结构化图表数据。只有用 embedData 渲染出的图片才带数据。取回后可改数据重渲染。',
+      inputSchema: {
+        path: z.string().describe('PNG 文件路径'),
+      },
+    },
+    async (args) => {
+      try {
+        const payload = readEmbeddedData(await readFile(args.path));
+        if (!payload) {
+          throw new Error('图片里没有内嵌数据（需用 embedData 渲染）。');
+        }
+        return {
+          content: [{ type: 'text' as const, text: JSON.stringify(payload, null, 2) }],
+          structuredContent: payload as unknown as Record<string, unknown>,
+        };
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        return {
+          content: [{ type: 'text' as const, text: `取回失败：${message}` }],
           isError: true,
         };
       }
@@ -215,6 +250,10 @@ async function render(args: {
   height?: number;
   outputPath?: string;
   format?: 'png' | 'svg';
+  embedData?: boolean;
+  transparent?: boolean;
+  border?: number;
+  embedFonts?: boolean;
 }) {
   const options = {
     themeId: args.theme,
@@ -222,6 +261,10 @@ async function render(args: {
     width: args.width,
     height: args.height,
     layout: args.layout,
+    embedData: args.embedData,
+    transparent: args.transparent,
+    border: args.border,
+    embedFonts: args.embedFonts,
   };
 
   const result = args.data

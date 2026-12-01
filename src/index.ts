@@ -4,6 +4,7 @@ export * from './core/draw.js';
 export { renderDiagram } from './core/render.js';
 export { resolveRenderOptions, resolveDiagramType } from './core/render-options.js';
 export { rasterize, writeOutput } from './core/export/output.js';
+export { readEmbeddedData } from './core/export/embedded.js';
 export { extractDiagram, SYSTEM_PROMPT } from './core/ai/extract.js';
 export { PROVIDERS, providerStatus, resolveProvider } from './core/ai/registry.js';
 export { THEMES } from './core/theme/themes.js';

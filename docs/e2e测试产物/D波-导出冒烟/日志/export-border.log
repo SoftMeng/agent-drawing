@@ -1,0 +1,15 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/输入数据/export-border.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-border-plain.png
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-border-plain.png  (png, 34.1 KB)
+--- stderr ---
+
+
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/输入数据/export-border.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-border.png --border 80
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-border.png  (png, 34.1 KB)
+--- stderr ---
+

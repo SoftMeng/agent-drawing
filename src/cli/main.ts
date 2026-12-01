@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { Command } from 'commander';
 import { registerRender } from './commands/render.js';
+import { registerExtract } from './commands/extract.js';
 import { registerLayout, registerProviders, registerThemes, registerTypes } from './commands/info.js';
 import { registerDoctor } from './commands/doctor.js';
 import { startStdioServer } from '../mcp/server.js';
@@ -27,6 +28,7 @@ program
   });
 
 registerRender(program);
+registerExtract(program);
 registerTypes(program);
 registerLayout(program);
 registerThemes(program);

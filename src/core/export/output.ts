@@ -1,13 +1,16 @@
 import { writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { mkdir } from 'node:fs/promises';
-import { bundledFontFiles, DEFAULT_FONT_FAMILY } from './fonts.js';
+import { rasterFontFiles, DEFAULT_FONT_FAMILY } from './fonts.js';
+import { embedTextChunk } from './png.js';
 
 export interface RasterOptions {
   /** 目标宽度（px）。缺省按 SVG 原始尺寸。 */
   width?: number;
   fontDirs?: string[];
   background?: string;
+  /** 内嵌到 PNG 的文本载荷（如结构化图表数据）：图片因此同时是源文件 */
+  embed?: { key: string; text: string };
 }
 
 export interface ExportResult {
@@ -34,7 +37,7 @@ export async function rasterize(svg: string, options: RasterOptions = {}): Promi
     font: {
       loadSystemFonts: true,
       defaultFontFamily: DEFAULT_FONT_FAMILY,
-      fontFiles: bundledFontFiles(),
+      fontFiles: rasterFontFiles(),
       fontDirs: options.fontDirs,
     },
     fitTo: options.width ? { mode: 'width', value: options.width } : { mode: 'original' },
@@ -59,7 +62,10 @@ export async function writeOutput(
   }
 
   if (target.toLowerCase().endsWith('.png')) {
-    const payload = await rasterize(svg, options);
+    let payload = await rasterize(svg, options);
+    if (options.embed) {
+      payload = embedTextChunk(payload, options.embed.key, options.embed.text);
+    }
     await writeFile(target, payload);
     return { path: target, format: 'png', bytes: payload.byteLength };
   }

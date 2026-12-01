@@ -84,13 +84,13 @@ export const SIDE_MARGIN = 72;
 /** 底部边距：内容不贴画布底边。 */
 export const BOTTOM_MARGIN = 56;
 
-/** 内容区：标题带以下、左右边距以外的可绘制区域。 */
-export function contentArea(width: number, height: number): Rect {
+/** 内容区：标题带以下、左右边距以外的可绘制区域。border 是额外留白（画布尺寸不变）。 */
+export function contentArea(width: number, height: number, border = 0): Rect {
   return {
-    x: SIDE_MARGIN,
-    y: TITLE_BAND,
-    width: Math.max(0, width - SIDE_MARGIN * 2),
-    height: Math.max(0, height - TITLE_BAND - BOTTOM_MARGIN),
+    x: SIDE_MARGIN + border,
+    y: TITLE_BAND + border,
+    width: Math.max(0, width - SIDE_MARGIN * 2 - border * 2),
+    height: Math.max(0, height - TITLE_BAND - BOTTOM_MARGIN - border * 2),
   };
 }
 

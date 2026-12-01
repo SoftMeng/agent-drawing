@@ -4,6 +4,9 @@ import type { RenderOptions } from './render-options.js';
 import { extractDiagram } from './ai/extract.js';
 import { renderDiagram } from './render.js';
 import { writeOutput, type ExportResult } from './export/output.js';
+import { embedPayload, EMBED_KEY } from './export/embedded.js';
+import { fontFaceCss } from './export/fonts.js';
+import { resolveFontPair } from './render-options.js';
 import { AppError } from './errors.js';
 
 export interface DrawOptions extends Omit<RenderOptions, 'type'> {
@@ -13,6 +16,10 @@ export interface DrawOptions extends Omit<RenderOptions, 'type'> {
   fontDirs?: string[];
   /** PNG 输出的目标宽度，缺省按 SVG 原始尺寸 */
   pngWidth?: number;
+  /** 把结构化图表数据内嵌进 PNG：图片同时是源文件 */
+  embedData?: boolean;
+  /** SVG 内嵌拉丁字体：换台机器打开不掉字 */
+  embedFonts?: boolean;
 }
 
 export interface DrawResult {
@@ -37,7 +44,7 @@ export async function drawFromText(
     type: options.type,
   });
 
-  const svg = renderDiagram(extracted.data, { ...options, type: extracted.type });
+  const svg = renderDiagram(extracted.data, { ...options, type: extracted.type, svgDefs: fontDefs(options) });
   return {
     type: extracted.type,
     title: extracted.data.title,
@@ -51,7 +58,7 @@ export async function drawFromText(
 
 /** 已有结构化数据 → SVG。 */
 export function drawFromData(data: DiagramData, options: DrawOptions & { type: DiagramType }): DrawResult {
-  const svg = renderDiagram(data, { ...options, type: options.type });
+  const svg = renderDiagram(data, { ...options, type: options.type, svgDefs: fontDefs(options) });
   return { type: options.type, title: data.title, data, svg, files: [] };
 }
 
@@ -65,8 +72,16 @@ export async function drawToFile(
   const file = await writeOutput(result.svg, outputPath, {
     width: options.pngWidth,
     fontDirs: options.fontDirs,
+    embed: options.embedData ? { key: EMBED_KEY, text: embedPayload(result.type, result.data) } : undefined,
   });
   return { ...result, files: [file] };
+}
+
+/** 内嵌字体的 SVG 定义；未开启则为空。 */
+function fontDefs(options: DrawOptions): string | undefined {
+  if (!options.embedFonts) return undefined;
+  const font = resolveFontPair(options);
+  return fontFaceCss(font.id, font.latin) || undefined;
 }
 
 export function assertText(input: string): string {

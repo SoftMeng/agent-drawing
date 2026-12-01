@@ -6,6 +6,7 @@ import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { createMcpServer } from '../../src/mcp/server.js';
 import { DIAGRAM_TYPES } from '../../src/core/charts/registry.js';
+import type { DiagramData } from '../../src/core/types.js';
 
 const server = createMcpServer();
 const client = new Client({ name: 'test-client', version: '1.0.0' });
@@ -20,13 +21,35 @@ afterAll(async () => {
 });
 
 describe('MCP Server', () => {
-  it('暴露三个工具', async () => {
+  it('暴露四个工具', async () => {
     const { tools } = await client.listTools();
     expect(tools.map((tool) => tool.name).sort()).toEqual([
+      'extract_diagram',
       'list_diagram_types',
       'list_themes',
       'render_diagram',
     ]);
+  });
+
+  it('extract_diagram 取回内嵌数据；没有数据时报错', async () => {
+    const data: DiagramData = { title: '测试', items: [{ id: 'a', label: '构思' }] };
+    const dir = await mkdtemp(join(tmpdir(), 'agent-draw-test-'));
+    const target = join(dir, 'embedded.png');
+
+    const { drawFromData } = await import('../../src/core/draw.js');
+    const { writeOutput } = await import('../../src/core/export/output.js');
+    const { embedPayload, EMBED_KEY } = await import('../../src/core/export/embedded.js');
+    const result = drawFromData(data, { type: 'Process' });
+    await writeOutput(result.svg, target, { embed: { key: EMBED_KEY, text: embedPayload('Process', data) } });
+
+    const ok = await client.callTool({ name: 'extract_diagram', arguments: { path: target } });
+    expect(ok.isError).toBeFalsy();
+    const payload = JSON.parse(toolText(ok)) as { type: string; data: DiagramData };
+    expect(payload.type).toBe('Process');
+    expect(payload.data.title).toBe('测试');
+
+    const miss = await client.callTool({ name: 'extract_diagram', arguments: { path: join(dir, 'missing.png') } });
+    expect(miss.isError).toBe(true);
   });
 
   it('list_diagram_types 返回全部类型与布局词表', async () => {

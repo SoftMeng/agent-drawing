@@ -26,7 +26,11 @@ export function addRenderOptions(command: Command): Command {
     .option('--direction <mode>', `主流向：${DIRECTIONS.join('/')}`)
     .option('--emphasis <ids>', '需要突出的条目 id，逗号分隔，可重复', collectList)
     .option('--node-size <spec>', '节点尺寸档位，格式 id=width[,height]，可重复', collectList)
-    .option('--png-width <px>', 'PNG 输出宽度（按比例缩放）', parseIntStrict);
+    .option('--png-width <px>', 'PNG 输出宽度（按比例缩放）', parseIntStrict)
+    .option('--embed-data', '把结构化图表数据内嵌进 PNG：图片同时是源文件')
+    .option('--transparent', '透明底：PNG 与 SVG 都不画背景')
+    .option('--border <px>', '内容区额外留白（画布尺寸不变）', parseIntStrict)
+    .option('--embed-fonts', 'SVG 内嵌拉丁字体：换台机器打开不掉字');
 }
 
 export interface RawRenderOptions {
@@ -46,6 +50,10 @@ export interface RawRenderOptions {
   emphasis?: string[];
   nodeSize?: string[];
   pngWidth?: number;
+  embedData?: boolean;
+  transparent?: boolean;
+  border?: number;
+  embedFonts?: boolean;
 }
 
 export interface ParsedRenderOptions extends DrawOptions {
@@ -77,6 +85,10 @@ export function parseRenderOptions(raw: RawRenderOptions): ParsedRenderOptions {
     fontDirs: raw.fontDir,
     layout: parseLayout(raw),
     pngWidth: raw.pngWidth,
+    embedData: raw.embedData,
+    transparent: raw.transparent,
+    border: raw.border,
+    embedFonts: raw.embedFonts,
   };
 }
 

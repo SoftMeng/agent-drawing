@@ -5,7 +5,7 @@
 无页面 UI。Node 20+ / TypeScript 5.9 严格模式 / ESM，无 UI 框架。一份核心库同时对外提供三种形态：
 
 - **CLI** —— `npm i -g agent-draw`，可 `npx` 直接跑
-- **MCP Server** —— stdio 协议，暴露 `render_diagram` / `list_diagram_types` / `list_themes`
+- **MCP Server** —— stdio 协议，暴露 `render_diagram` / `extract_diagram` / `list_diagram_types` / `list_themes`
 - **Claude Code Skill** —— `skills/agent-drawing/SKILL.md`
 
 真实用户装上其中任一种，就能在 Claude Code 里按自然语言要求拿到一张结构清晰的图表。
@@ -70,10 +70,12 @@ npm test                   # vitest 单测
 npm run baseline -- --check  # 像素基线比对（重构后确认渲染未漂移）
 npx tsx scripts/baseline-patch.ts <Type...>  # 按类型增量刷新基线（视觉改动波次收尾用，秒级；整轮 992 项约 11 分钟）
 npm run test:e2e -- --round "第10轮测试" --compare "第9轮测试"   # 黑盒 E2E，产物落 docs/e2e测试产物/；--round 必须显式给，轮次目录已存在且非空时脚本拒绝覆盖，需换轮次名或先删旧目录
+npm run test:e2e -- --round "冒烟" --only export-embed-data,export-border   # 只跑指定场景（迭代单个场景用，秒级）
 npm run dev -- render --from tests/fixtures/process.json -o out.png   # 本地跑 CLI
 npm run preview:charts     # 渲染全部类型到 /tmp 供视觉核对
 npm run pack:check         # 检查 npm 打包内容
 npx tsx scripts/generate-font-metrics.ts   # 换随包字体后重生成字宽度量表
+npx tsx scripts/generate-font-subset.ts    # 换随包字体后重生成内嵌子集（assets/fonts/subset）
 ```
 
 提交前门禁：`npm run typecheck && npm test && npm run build`。
@@ -99,7 +101,8 @@ npx tsx scripts/generate-font-metrics.ts   # 换随包字体后重生成字宽�
 - AI SDK v7 用 `generateText` + `Output.object({ schema })`；`generateObject` 已弃用
 - `@resvg/resvg-js` 是 optionalDependency：PNG 不可用时降级为 SVG 并明确报错，不崩溃
 - 环形图箭头终点不能按半径估算，要用节点包围盒二分求交点
-- 拉丁文字由随包字体渲染（`assets/fonts/`，见其 `SOURCES.md`），度量与渲染同源；中文走系统字体（全角 1em，度量天然精确）
+- 拉丁文字由随包字体渲染（`assets/fonts/`，见其 `SOURCES.md`），度量与渲染同源；中文走系统字体（全角 1em，度量天然精确）。**随包字体必须进 npm 包**（`package.json` 的 `files` 含 `assets/fonts`），否则安装后度量与渲染不同源
+- 随包字体分两套：`src/` 完整字体供 resvg 光栅化（带 hinting），`subset/` 子集只供 SVG 内嵌。子集丢了 hinting，轮廓与前进宽度不变但光栅化结果会漂移 —— 换字体用途时先想清楚哪套该上
 - 本机无中文手写字体，`napkin` 主题的中文会回退到无衬线体；需要手写效果时用 `--font-dir` 指向中文手写字体目录
 
 ### Directory structure
@@ -118,7 +121,7 @@ src/
 │   ├── theme/     主题、配色、字体栈
 │   ├── export/    SVG 落盘、PNG 光栅化
 │   └── util/      seeded PRNG、几何、数组工具
-├── cli/           commander 命令集（render/types/layout/themes/providers/doctor/mcp）
+├── cli/           commander 命令集（render/extract/types/layout/themes/providers/doctor/mcp）
 ├── mcp/           MCP Server
 └── index.ts       库入口
 
@@ -127,6 +130,10 @@ scripts/e2e.ts                  黑盒 E2E 运行器
 scripts/baseline.ts             像素基线比对
 scripts/baseline-fingerprint.ts  指纹算法单一来源（整轮与增量共用）
 scripts/baseline-patch.ts       按类型增量刷新基线指纹
+scripts/preview-types.ts        按类型渲染到 /tmp 供视觉核对
+scripts/generate-font-metrics.ts  字宽度量表生成
+scripts/generate-font-subset.ts   内嵌字体的子集生成
+assets/fonts/                随包字体：src/ 源文件 + subset/ 内嵌子集
 tests/                          vitest 单测
 docs/constraint/                本约束体系
 docs/规格/                      交付预期规格（程序必须满足的行为）

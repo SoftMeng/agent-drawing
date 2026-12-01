@@ -11,7 +11,7 @@ import type { ResolvedRenderOptions } from '../render-options.js';
 
 export function createChartContext(data: DiagramData, options: ResolvedRenderOptions, rng: Rng): ChartContext {
   const hints = mergeLayout(data.layout, options.layout) ?? {};
-  const area = contentArea(options.width, options.height);
+  const area = contentArea(options.width, options.height, options.border);
 
   return {
     data,

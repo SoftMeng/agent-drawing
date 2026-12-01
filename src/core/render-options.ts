@@ -31,6 +31,12 @@ export interface RenderOptions {
   showTitle?: boolean;
   /** 人工布局意图，优先于数据携带的布局 */
   layout?: LayoutSpec;
+  /** 透明底：PNG 与 SVG 都不画背景 */
+  transparent?: boolean;
+  /** 内容区额外留白（px）：画布尺寸不变 */
+  border?: number;
+  /** 额外注入的 SVG 定义（如内嵌字体的 @font-face）：由导出层算好传进来 */
+  svgDefs?: string;
 }
 
 export interface ResolvedRenderOptions {
@@ -45,16 +51,14 @@ export interface ResolvedRenderOptions {
   seed: number;
   showTitle: boolean;
   layout?: LayoutSpec;
+  transparent: boolean;
+  border: number;
+  svgDefs?: string;
 }
 
 export function resolveRenderOptions(options: RenderOptions): ResolvedRenderOptions {
   const theme = resolveTheme(options.themeId ?? DEFAULT_THEME_ID);
-  const baseFont = resolveFont(options.fontId ?? theme.fontId ?? DEFAULT_FONT_ID);
-  const font = {
-    ...baseFont,
-    latin: options.fontFamily ?? baseFont.latin,
-    cjk: options.fontFamilyCjk ?? baseFont.cjk,
-  };
+  const font = resolveFontPair(options, theme);
 
   return {
     type: options.type,
@@ -68,6 +72,25 @@ export function resolveRenderOptions(options: RenderOptions): ResolvedRenderOpti
     seed: options.seed ?? 0,
     showTitle: options.showTitle ?? true,
     layout: options.layout,
+    transparent: options.transparent ?? false,
+    border: options.border ?? 0,
+    svgDefs: options.svgDefs,
+  };
+}
+
+/**
+ * 字体栈的解析：主题决定默认字体，用户覆盖优先。
+ * 渲染与字体内嵌共用同一份解析，避免两处各算一遍。
+ */
+export function resolveFontPair(
+  options: Pick<RenderOptions, 'themeId' | 'fontId' | 'fontFamily' | 'fontFamilyCjk'>,
+  theme: Theme = resolveTheme(options.themeId ?? DEFAULT_THEME_ID),
+): FontPair {
+  const base = resolveFont(options.fontId ?? theme.fontId ?? DEFAULT_FONT_ID);
+  return {
+    ...base,
+    latin: options.fontFamily ?? base.latin,
+    cjk: options.fontFamilyCjk ?? base.cjk,
   };
 }
 

@@ -1,0 +1,31 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/输入数据/export-embed-data.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data.png --embed-data
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data.png  (png, 34.4 KB)
+--- stderr ---
+
+
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/输入数据/export-embed-data.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data-plain.png
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data-plain.png  (png, 34.1 KB)
+--- stderr ---
+
+
+$ node extract /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data.png -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data.json
+exit: 0
+--- stdout ---
+✓ 已取回 Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data.json
+--- stderr ---
+
+
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data-rerender.png
+exit: 0
+--- stdout ---
+✓ Process · 产品开发生命周期
+  输出  /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/D波-导出冒烟/产物/导出产物/export-embed-data-rerender.png  (png, 34.1 KB)
+--- stderr ---
+

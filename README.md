@@ -169,6 +169,8 @@ agent-draw render "用户增长的四阶段：获客、激活、留存、变现"
 }
 ```
 
+暴露四个工具：`render_diagram`（渲染）、`extract_diagram`（取回内嵌数据）、`list_diagram_types`（类型清单与布局词表）、`list_themes`（主题清单）。
+
 **或安装为 Skill：**
 
 ```bash
@@ -229,12 +231,29 @@ await drawToFile(result, 'growth.png');
 | `--palette <0-4>` | 配色方案索引 |
 | `--width / --height <px>` | 画布尺寸，默认 1280×720 |
 | `--png-width <px>` | PNG 输出宽度，按比例缩放 |
+| `--transparent` | 透明底：PNG 与 SVG 都不画背景 |
+| `--border <px>` | 内容区额外留白（画布尺寸不变） |
+| `--embed-fonts` | SVG 内嵌拉丁字体：换台机器打开不掉字 |
+| `--embed-data` | PNG 内嵌结构化数据：图片同时是源文件 |
 | `--font-family <stack>` / `--font-cjk-family <stack>` | 覆盖拉丁 / 中文字体栈 |
 | `--font-dir <dir>` | 额外字体目录（手写体、特殊字形），可重复 |
 | `--text-behavior <mode>` | `truncate`（默认）/ `shrink` / `wrap` |
 | `--seed <n>` | 手绘抖动的随机种子，同种子同结果 |
 | `--no-title` | 不画标题 |
 | `--json` | 机器可读输出 `{ ok, type, title, files[] }` |
+
+</details>
+
+<details>
+<summary><b>🗂️ 图即源文件（内嵌数据）</b></summary>
+
+`--embed-data` 把结构化图表数据写进 PNG，得到一张「同时是源文件」的图。取回后直接重渲染，输出与原始逐字节相同：
+
+```bash
+agent-draw render --from data.json -o chart.png --embed-data
+agent-draw extract chart.png -o recovered.json
+agent-draw render --from recovered.json -o chart2.png   # 与 chart.png 像素一致
+```
 
 </details>
 

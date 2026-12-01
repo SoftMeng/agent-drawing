@@ -15,13 +15,15 @@ export function renderDiagram(data: DiagramData, options: Parameters<typeof reso
   const ctx = createChartContext(normalized, resolved, new Rng(resolved.seed));
 
   const body = renderChart(ctx);
-  const defs = arrowDefs(resolved.theme.primaryColor, DIAGRAM.connector);
+  const defs = [resolved.svgDefs, arrowDefs(resolved.theme.primaryColor, DIAGRAM.connector)]
+    .filter(Boolean)
+    .join('');
 
   return svgDocument(
     {
       width: resolved.width,
       height: resolved.height,
-      background: resolved.theme.backgroundColor,
+      background: resolved.transparent ? 'none' : resolved.theme.backgroundColor,
       title: normalized.title,
     },
     body,

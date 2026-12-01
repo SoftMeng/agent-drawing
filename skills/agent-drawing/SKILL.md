@@ -136,6 +136,7 @@ agent-draw render --from data.json -o out.png --density compact --emphasis b
 | `--palette <0-4>` | 配色方案索引 |
 | `--width / --height <px>` | 画布尺寸，默认 1280×720 |
 | `--png-width <px>` | PNG 输出宽度，按比例缩放 |
+| `--font-family <stack>` / `--font-cjk-family <stack>` | 覆盖拉丁 / 中文字体栈 |
 | `--font-dir <dir>` | 额外字体目录（手写体 / 特殊字形时使用） |
 | `--text-behavior <mode>` | `truncate`（默认）/ `shrink` / `wrap` |
 | `--seed <n>` | 手绘抖动的随机种子，同种子同结果 |
@@ -143,6 +144,10 @@ agent-draw render --from data.json -o out.png --density compact --emphasis b
 | `--density` | 整体疏密：`compact` / `balanced` / `spacious` |
 | `--direction` | 主流向：`horizontal` / `vertical` |
 | `--emphasis` | 突出的条目 id，逗号分隔，可重复 |
+| `--transparent` | 透明底：PNG 与 SVG 都不画背景 |
+| `--border <px>` | 内容区额外留白（画布尺寸不变） |
+| `--embed-fonts` | SVG 内嵌拉丁字体：换台机器打开不掉字 |
+| `--embed-data` | PNG 内嵌结构化数据：图片同时是源文件 |
 | `--node-size` | 节点尺寸档位 `id=width[,height]`，可重复 |
 | `--provider / --model` | 指定 AI provider 与模型 |
 | `--json` | 机器可读输出 |
@@ -168,6 +173,14 @@ agent-draw render --from ./data.json -o ./diagrams/out.png --json
 ```
 
 字段语义：`label` 是主标题（≤12 字），`description` 是补充说明（≤20 字），`value` 数值（Bar / Treemap / Sunburst 用），`group` 分组（Table 用），`parentId` 上级节点 id（OrgChart / Treemap / Sunburst 用），`tableData` 表格（Table 用），`graphData` 节点与边（Universal 用），`archData` 分区与分组（Architecture 用）。
+
+用户给你一张图并想改内容时，先把内嵌数据取回来（仅 `--embed-data` 生成的 PNG 有）：
+
+```bash
+agent-draw extract ./diagrams/chart.png -o ./recovered.json
+```
+
+取回的 JSON 就是上面的 `{ type, data }` 形态，改完用 `render --from` 重渲染。
 
 `archData` 形态：
 
@@ -211,9 +224,11 @@ agent-draw render --from ./data.json -o ./diagrams/out.png --json
 }
 ```
 
-三个工具：`render_diagram`（渲染）、`list_diagram_types`（类型清单与布局词表）、`list_themes`（主题清单）。
+四个工具：`render_diagram`（渲染）、`extract_diagram`（取回内嵌数据）、`list_diagram_types`（类型清单与布局词表）、`list_themes`（主题清单）。
 
-`render_diagram` 参数：`text` 或 `data`（二选一）、`type`、`layout`、`theme`、`palette`、`width`、`height`、`outputPath`、`format`。返回 `{ type, title, files: [{ path, format, bytes }] }`；未给 `outputPath` 时写入系统临时目录。
+`render_diagram` 参数：`text` 或 `data`（二选一）、`type`、`layout`、`theme`、`palette`、`width`、`height`、`outputPath`、`format`、`embedData`、`embedFonts`、`transparent`、`border`。返回 `{ type, title, files: [{ path, format, bytes }] }`；未给 `outputPath` 时写入系统临时目录。
+
+`extract_diagram` 参数：`path`（PNG 路径）。返回 `{ type, data }` —— 与 `render --from` 接受的 JSON 同形，改完直接重渲染。
 
 ## 错误诊断
 
