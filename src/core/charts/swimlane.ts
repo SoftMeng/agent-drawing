@@ -6,7 +6,7 @@ import { renderArrow } from '../primitives/connector.js';
 import { renderPanel } from '../primitives/band.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { FONT, RADIUS } from '../design/tokens.js';
+import { ARROW_GAP, FONT, RADIUS } from '../design/tokens.js';
 import { spacingFor } from '../layout/spacing.js';
 
 /** 泳道图：每条泳道一行，步骤自左向右推进。 */
@@ -82,7 +82,7 @@ function render(ctx: ChartContext): string {
         renderArrow({
           x1: from.x + from.width,
           y1: from.y + from.height / 2,
-          x2: to.x - 4,
+          x2: to.x - ARROW_GAP,
           y2: to.y + to.height / 2,
           color: DIAGRAM.connector,
           strokeWidth: options.theme.strokeWidth,

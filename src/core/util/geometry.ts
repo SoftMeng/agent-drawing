@@ -27,23 +27,6 @@ export function ellipsePoint(cx: number, cy: number, rx: number, ry: number, ang
   };
 }
 
-/** 从矩形中心朝目标点射出，与矩形边界的交点。 */
-export function boxEdgePoint(box: Rect, toward: Point): Point {
-  const cx = box.x + box.width / 2;
-  const cy = box.y + box.height / 2;
-  const dx = toward.x - cx;
-  const dy = toward.y - cy;
-  if (dx === 0 && dy === 0) return { x: cx, y: cy };
-
-  const halfWidth = box.width / 2;
-  const halfHeight = box.height / 2;
-  const scale = Math.min(
-    dx === 0 ? Infinity : halfWidth / Math.abs(dx),
-    dy === 0 ? Infinity : halfHeight / Math.abs(dy),
-  );
-  return { x: cx + dx * scale, y: cy + dy * scale };
-}
-
 /**
  * 折线上按弧长取点：t 从 0（起点）到 1（终点）。
  * 用于把标签放在连线的中点或某个比例处。

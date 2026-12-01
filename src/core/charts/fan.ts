@@ -1,6 +1,7 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderNode, renderFocusFrame } from '../primitives/node.js';
 import { renderLine } from '../primitives/connector.js';
+import { perimeterPoint } from '../shape/perimeter.js';
 import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText } from '../text/layout.js';
@@ -47,19 +48,19 @@ function render(ctx: ChartContext): string {
     const ux = dx / length;
     const uy = dy / length;
     const emphasized = ctx.emphasized(items[index]!.id);
-    const halfW = widths[index]! / 2;
-    const halfH = CARD_H / 2;
-    const reach = Math.min(
-      Math.abs(ux) > 1e-6 ? halfW / Math.abs(ux) : Infinity,
-      Math.abs(uy) > 1e-6 ? halfH / Math.abs(uy) : Infinity,
+    // 卡片边界：从卡片中心朝枢纽求交，与可见形状一致
+    const edge = perimeterPoint(
+      'rect',
+      { x: center.x - widths[index]! / 2, y: center.y - CARD_H / 2, width: widths[index]!, height: CARD_H },
+      { x: cx, y: cy },
     );
 
     parts.push(
       renderLine({
         x1: cx + ux * hubRadius,
         y1: cy + uy * hubRadius,
-        x2: center.x - ux * reach,
-        y2: center.y - uy * reach,
+        x2: edge.x,
+        y2: edge.y,
         color: theme.primaryColor,
         strokeWidth: emphasized ? 1.5 * EMPHASIS_STROKE : 1.5,
         opacity: emphasized ? 0.8 : 0.4,

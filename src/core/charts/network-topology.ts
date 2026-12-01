@@ -2,6 +2,7 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderNode } from '../primitives/node.js';
 import { renderPolyline } from '../primitives/connector.js';
 import { layoutWithEngine } from '../layout/engines/index.js';
+import { clipEdgeEnds } from '../shape/perimeter.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
 
 import { FONT, SPACE } from '../design/tokens.js';
@@ -37,10 +38,18 @@ function render(ctx: ChartContext): string {
   const offsetY = ctx.area.y + (ctx.area.height - layout.height) / 2;
 
   const body: string[] = [];
+  const boxOf = new Map(layout.nodes.map((node) => [node.id, node.box]));
   for (const [index, edge] of layout.edges.entries()) {
     if (edge.points.length < 2) continue;
+    // 引擎按包围盒裁剪端点，节点画成圆 —— 端点要收到圆周上
+    const source = boxOf.get(edge.from);
+    const target = boxOf.get(edge.to);
+    const points = clipEdgeEnds(edge.points, {
+      source: source ? { shape: 'circle', box: source } : undefined,
+      target: target ? { shape: 'circle', box: target } : undefined,
+    });
     body.push(
-      renderPolyline(edge.points, {
+      renderPolyline(points, {
         color: theme.mutedColor,
         strokeWidth: theme.strokeWidth,
         handDrawn: isHandDrawn,

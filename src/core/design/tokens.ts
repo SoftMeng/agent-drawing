@@ -68,6 +68,9 @@ export const SHADOW = {
   ink: '#0f172a',
 } as const;
 
+/** 箭头尖端与目标形状的间距：尖端不压住目标边缘。 */
+export const ARROW_GAP = 4;
+
 export const STROKE = {
   hairline: 1,
   normal: 1.5,
