@@ -24,6 +24,7 @@ import { IsometricDefinitions } from './catalog/isometric.js';
 import { PictogramDefinitions } from './catalog/pictogram.js';
 import { MeterDefinitions } from './catalog/meter.js';
 import { VersusDefinitions } from './catalog/versus.js';
+import { DesignDefinitions } from './catalog/design.js';
 
 /**
  * 图表类型的事实源。
@@ -56,6 +57,7 @@ export const CHART_DEFINITIONS = [
   ...PictogramDefinitions,
   ...MeterDefinitions,
   ...VersusDefinitions,
+  ...DesignDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
