@@ -16,6 +16,7 @@ import { FinanceDefinitions } from './catalog/finance.js';
 import { GeoDefinitions } from './catalog/geo.js';
 import { VersioningDefinitions } from './catalog/versioning.js';
 import { EngineeringDefinitions } from './catalog/engineering.js';
+import { HealthDefinitions } from './catalog/health.js';
 
 /**
  * 图表类型的事实源。
@@ -40,6 +41,7 @@ export const CHART_DEFINITIONS = [
   ...GeoDefinitions,
   ...EngineeringDefinitions,
   ...VersioningDefinitions,
+  ...HealthDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
