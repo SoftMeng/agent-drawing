@@ -4,6 +4,8 @@ import { umlFixtures } from './families/uml.js';
 import { processFixtures } from './families/process.js';
 import { mvFixtures } from './families/mv.js';
 import { financeFixtures } from './families/finance.js';
+import { geoFixtures } from './families/geo.js';
+import { engineeringFixtures } from './families/engineering.js';
 
 /** 各图表类型的标准样例：预览、单测与像素基线共用同一份数据。 */
 export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
@@ -2803,4 +2805,6 @@ export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
   ...processFixtures,
   ...mvFixtures,
   ...financeFixtures,
+  ...geoFixtures,
+  ...engineeringFixtures,
 };

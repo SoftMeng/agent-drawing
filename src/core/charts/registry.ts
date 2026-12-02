@@ -13,6 +13,8 @@ import { UmlDefinitions } from './catalog/uml.js';
 import { ProcessDefinitions } from './catalog/process.js';
 import { MvDefinitions } from './catalog/mv.js';
 import { FinanceDefinitions } from './catalog/finance.js';
+import { GeoDefinitions } from './catalog/geo.js';
+import { EngineeringDefinitions } from './catalog/engineering.js';
 
 /**
  * 图表类型的事实源。
@@ -34,6 +36,8 @@ export const CHART_DEFINITIONS = [
   ...ProcessDefinitions,
   ...MvDefinitions,
   ...FinanceDefinitions,
+  ...GeoDefinitions,
+  ...EngineeringDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
