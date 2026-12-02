@@ -1,0 +1,44 @@
+{
+  "type": "TeamRoster",
+  "data": {
+    "title": "项目团队名册",
+    "items": [
+      {
+        "id": "m1",
+        "label": "林知远",
+        "group": "产品",
+        "description": "需求与验收"
+      },
+      {
+        "id": "m2",
+        "label": "沈望舒",
+        "group": "产品",
+        "description": "数据与增长"
+      },
+      {
+        "id": "m3",
+        "label": "陆嘉行",
+        "group": "研发",
+        "description": "核心引擎"
+      },
+      {
+        "id": "m4",
+        "label": "苏若冰",
+        "group": "研发",
+        "description": "渲染与导出"
+      },
+      {
+        "id": "m5",
+        "label": "何清晏",
+        "group": "运营",
+        "description": "内容与渠道"
+      },
+      {
+        "id": "m6",
+        "label": "郑思齐",
+        "group": "运营",
+        "description": "客户支持"
+      }
+    ]
+  }
+}

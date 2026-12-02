@@ -4,6 +4,8 @@
  * 架构图（信息图语言）与统计图的数据标记共用这里的墨色与衬底；
  * 流程图那套「主题色填充 + 主题色描边 + 主题色文字」在 core/theme/family.ts，两套语言不混用。
  */
+import { INK } from './ink.js';
+
 export const DIAGRAM = {
   /** 分区底色 */
   panelFill: '#fbfbfc',
@@ -17,8 +19,8 @@ export const DIAGRAM = {
   cardFill: '#ffffff',
   /** 卡片描边：浅灰 */
   cardStroke: '#e3e3e9',
-  /** 卡片文字：深灰，不用主题色 */
-  cardInk: '#3f3f46',
+  /** 卡片文字：中性深字，与流程族同一个值（见 theme/ink.ts） */
+  cardInk: INK,
   /** 卡片副文：实色浅灰，小字也要读得清 */
   cardDescInk: '#6b7280',
   /** 分区标题：近黑 */

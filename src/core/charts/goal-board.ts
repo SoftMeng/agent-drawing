@@ -7,7 +7,7 @@ import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { tint } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { SURFACE_INK } from '../theme/family.js';
+import { INK } from '../theme/ink.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 import { spacingFor } from '../layout/spacing.js';
 
@@ -85,7 +85,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archGroup,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: SURFACE_INK,
+        fill: INK,
         anchor: 'start',
         weight: 700,
       }),
@@ -157,7 +157,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.archItem,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: SURFACE_INK,
+          fill: INK,
           anchor: 'end',
           weight: 700,
         }),

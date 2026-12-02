@@ -1,4 +1,5 @@
 import { normalize } from '../util/color.js';
+import { INK } from './ink.js';
 
 /**
  * 色族：同一色相的三个角色。
@@ -15,9 +16,6 @@ export interface ColorFamily {
   ink: string;
 }
 
-/** 浅底容器上的文字色：中性深灰，任何色底上都可读。 */
-export const SURFACE_INK = '#1f2937';
-
 /** 由色相派生色族。浅底恒为极浅，深字恒可读，色相负责区分。 */
 export function familyOf(hue: string): ColorFamily {
   return {
@@ -25,6 +23,6 @@ export function familyOf(hue: string): ColorFamily {
     stroke: normalize(hue, 0.72, 0.72),
     // 饱和端压到 L0.45：小面积点缀与白底文字共用一档，黄系也能读清
     accent: normalize(hue, 0.45),
-    ink: SURFACE_INK,
+    ink: INK,
   };
 }

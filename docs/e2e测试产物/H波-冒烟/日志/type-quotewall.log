@@ -1,0 +1,51 @@
+$ node render --from /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/H波-冒烟/产物/输入数据/quote-wall.json -o /Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/H波-冒烟/产物/图表类型/type-quotewall.png --json
+exit: 0
+--- stdout ---
+{
+  "ok": true,
+  "type": "QuoteWall",
+  "title": "用户之声",
+  "data": {
+    "title": "用户之声",
+    "items": [
+      {
+        "id": "q1",
+        "label": "把想法变成图这件事，终于不用再对着表格较劲了。",
+        "description": "产品设计师 · 陈"
+      },
+      {
+        "id": "q2",
+        "label": "一周的汇报材料，现在半小时就能搞定。",
+        "description": "增长负责人 · 李"
+      },
+      {
+        "id": "q3",
+        "label": "导出 PNG 这件事做得比我预期的还稳。",
+        "description": "前端工程师 · 王"
+      },
+      {
+        "id": "q4",
+        "label": "客户第一次主动问我们是怎么做出来的。",
+        "description": "市场经理 · 张"
+      }
+    ]
+  },
+  "repairs": {
+    "titleDefaulted": false,
+    "idsAssigned": 0,
+    "idsTrimmed": 0,
+    "labelsTruncated": 0,
+    "descriptionsTruncated": 0,
+    "duplicateIds": 0,
+    "danglingEdges": 0
+  },
+  "files": [
+    {
+      "path": "/Users/xiangyuanmeng/Documents/Qoder/ai-projects/agent-drawing/docs/e2e测试产物/H波-冒烟/产物/图表类型/type-quotewall.png",
+      "format": "png",
+      "bytes": 39539
+    }
+  ]
+}
+--- stderr ---
+

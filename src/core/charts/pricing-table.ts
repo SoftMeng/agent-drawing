@@ -4,7 +4,7 @@ import { renderTextBlock } from '../text/render.js';
 import { parseTick, renderTick } from './card-kit.js';
 import { truncateText } from '../text/layout.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { SURFACE_INK } from '../theme/family.js';
+import { INK } from '../theme/ink.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
 /**
@@ -64,7 +64,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.nodeLabel,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: SURFACE_INK,
+          fill: INK,
           anchor: 'middle',
           weight: 700,
         }),

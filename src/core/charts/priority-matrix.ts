@@ -12,7 +12,8 @@ import {
   renderRowAxis,
   type AxisStyle,
 } from './axis-kit.js';
-import { familyOf, SURFACE_INK } from '../theme/family.js';
+import { familyOf } from '../theme/family.js';
+import { INK } from '../theme/ink.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
 import { valueGutter } from './plot-kit.js';
@@ -88,7 +89,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: SURFACE_INK,
+        fill: INK,
         anchor: right ? 'end' : 'start',
         weight: 700,
       }),

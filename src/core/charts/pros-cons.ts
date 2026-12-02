@@ -4,7 +4,8 @@ import { layoutBoard } from '../layout/engines/board.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { SURFACE_INK, familyOf } from '../theme/family.js';
+import { familyOf } from '../theme/family.js';
+import { INK } from '../theme/ink.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, RADIUS } from '../design/tokens.js';
 import { spacingFor } from '../layout/spacing.js';
@@ -113,7 +114,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: SURFACE_INK,
+        fill: INK,
         anchor: 'start',
         weight: 700,
       }),

@@ -11,6 +11,7 @@ export { PROVIDERS, providerStatus, resolveProvider } from './core/ai/registry.j
 export { THEMES } from './core/theme/themes.js';
 export { PALETTES } from './core/theme/palettes.js';
 export { FONT_PAIRS } from './core/theme/fonts.js';
+export { INK } from './core/theme/ink.js';
 export {
   CHARTS,
   CHART_CATALOG,

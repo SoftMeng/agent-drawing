@@ -1,0 +1,221 @@
+{
+  "round": "H波-冒烟",
+  "startedAt": "2026-12-02T04:06:25.860Z",
+  "finishedAt": "2026-12-02T04:06:29.586Z",
+  "durationMs": 3726,
+  "cliEntry": "dist/cli/main.js",
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "byCategory": {
+      "图表类型": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "type-process",
+      "category": "图表类型",
+      "name": "Process 渲染",
+      "status": "pass",
+      "durationMs": 1001,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Process",
+          "ok": true,
+          "detail": "实际 Process"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-process.png",
+        "产物/图表类型/type-process.svg"
+      ],
+      "logs": [
+        "日志/type-process.log"
+      ]
+    },
+    {
+      "id": "type-teamroster",
+      "category": "图表类型",
+      "name": "TeamRoster 渲染",
+      "status": "pass",
+      "durationMs": 1301,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 TeamRoster",
+          "ok": true,
+          "detail": "实际 TeamRoster"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-teamroster.png",
+        "产物/图表类型/type-teamroster.svg"
+      ],
+      "logs": [
+        "日志/type-teamroster.log"
+      ]
+    },
+    {
+      "id": "type-quotewall",
+      "category": "图表类型",
+      "name": "QuoteWall 渲染",
+      "status": "pass",
+      "durationMs": 1424,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 QuoteWall",
+          "ok": true,
+          "detail": "实际 QuoteWall"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-quotewall.png",
+        "产物/图表类型/type-quotewall.svg"
+      ],
+      "logs": [
+        "日志/type-quotewall.log"
+      ]
+    }
+  ]
+}

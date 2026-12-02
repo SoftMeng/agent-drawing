@@ -39,6 +39,14 @@ describe('视觉纪律', () => {
     expect(offenders).toEqual([]);
   });
 
+  it('中性深字只有一份', async () => {
+    const { INK } = await import('../../src/core/theme/ink.js');
+    const { DIAGRAM } = await import('../../src/core/theme/diagram.js');
+    const { familyOf } = await import('../../src/core/theme/family.js');
+    expect(DIAGRAM.cardInk).toBe(INK);
+    expect(familyOf('#FEF08A').ink).toBe(INK);
+  });
+
   it('单图数据色不超过色板长度', async () => {
     const { PALETTES } = await import('../../src/core/theme/palettes.js');
     for (const palette of PALETTES) {
