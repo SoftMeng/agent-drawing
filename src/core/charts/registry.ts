@@ -18,6 +18,7 @@ import { VersioningDefinitions } from './catalog/versioning.js';
 import { EngineeringDefinitions } from './catalog/engineering.js';
 import { HealthDefinitions } from './catalog/health.js';
 import { EducationDefinitions } from './catalog/education.js';
+import { SupplyChainDefinitions } from './catalog/supply-chain.js';
 
 /**
  * 图表类型的事实源。
@@ -44,6 +45,7 @@ export const CHART_DEFINITIONS = [
   ...VersioningDefinitions,
   ...HealthDefinitions,
   ...EducationDefinitions,
+  ...SupplyChainDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];

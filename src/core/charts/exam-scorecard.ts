@@ -1,5 +1,5 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
-import { renderScoreRow } from './edu-kit.js';
+import { renderScoreRow } from './plot-kit.js';
 import { renderTextBlock } from '../text/render.js';
 import { familyOf } from '../theme/family.js';
 import { INK } from '../theme/ink.js';

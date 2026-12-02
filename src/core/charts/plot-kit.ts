@@ -1,7 +1,10 @@
+import type { FontPair } from '../types.js';
 import type { TextMetrics } from '../text/metrics.js';
 import type { Rect } from '../util/geometry.js';
 import { FONT, SPACE } from '../design/tokens.js';
 import { renderSurface } from '../primitives/surface.js';
+import { renderTextBlock } from '../text/render.js';
+import { DIAGRAM } from '../theme/diagram.js';
 import { shapePath } from '../shape/paths.js';
 
 /**
@@ -79,4 +82,73 @@ export function renderProportionBar(
       fill: color,
     }),
   ].join('');
+}
+
+export interface ScoreRowSpec {
+  box: Rect;
+  label: string;
+  /** 数值文案（已格式化） */
+  score: string;
+  /** 占比 0~1 */
+  ratio: number;
+  /** 目标刻度位置 0~1，缺省不画 */
+  target?: number;
+  color: string;
+  font: FontPair;
+  seed: number;
+  handDrawn: boolean;
+}
+
+/** 得分行：左侧标签，中间比例条（可带目标刻度），右侧数值。 */
+export function renderScoreRow(spec: ScoreRowSpec): string {
+  const { box } = spec;
+  const labelW = Math.min(150, box.width * 0.24);
+  const scoreW = 92;
+  const barX = box.x + labelW;
+  const barWidth = box.width - labelW - scoreW;
+  const centerY = box.y + box.height / 2;
+
+  const parts: string[] = [
+    renderTextBlock({
+      lines: [spec.label],
+      x: box.x,
+      y: centerY + FONT.archItem * 0.35,
+      fontSize: FONT.archItem,
+      fontFamily: spec.font.latin,
+      fontFamilyCjk: spec.font.cjk,
+      fill: DIAGRAM.cardInk,
+      anchor: 'start',
+      weight: 600,
+    }),
+    renderProportionBar(
+      { x: barX, y: centerY - 7, width: barWidth, height: 14 },
+      spec.ratio,
+      spec.color,
+      { track: DIAGRAM.emptyCell, seed: spec.seed, handDrawn: spec.handDrawn },
+    ),
+    renderTextBlock({
+      lines: [spec.score],
+      x: box.x + box.width,
+      y: centerY + FONT.archItem * 0.35,
+      fontSize: FONT.archItem,
+      fontFamily: spec.font.latin,
+      fontFamilyCjk: spec.font.cjk,
+      fill: DIAGRAM.cardInk,
+      anchor: 'end',
+      weight: 600,
+    }),
+  ];
+
+  if (spec.target !== undefined) {
+    const x = barX + barWidth * Math.max(0, Math.min(1, spec.target));
+    parts.push(
+      renderSurface({
+        path: shapePath('rect', 2.5, 24, spec.seed + 1, spec.handDrawn, 1.2),
+        x: x - 1.25,
+        y: centerY - 12,
+        fill: DIAGRAM.connectorInk,
+      }),
+    );
+  }
+  return parts.join('');
 }
