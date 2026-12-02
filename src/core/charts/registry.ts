@@ -22,6 +22,7 @@ import { SupplyChainDefinitions } from './catalog/supply-chain.js';
 import { SocialDefinitions } from './catalog/social.js';
 import { IsometricDefinitions } from './catalog/isometric.js';
 import { PictogramDefinitions } from './catalog/pictogram.js';
+import { MeterDefinitions } from './catalog/meter.js';
 
 /**
  * 图表类型的事实源。
@@ -52,6 +53,7 @@ export const CHART_DEFINITIONS = [
   ...SocialDefinitions,
   ...IsometricDefinitions,
   ...PictogramDefinitions,
+  ...MeterDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
