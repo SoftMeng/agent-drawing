@@ -1,6 +1,8 @@
 import type { TextMetrics } from '../text/metrics.js';
 import type { Rect } from '../util/geometry.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { renderSurface } from '../primitives/surface.js';
+import { shapePath } from '../shape/paths.js';
 
 /**
  * 绘图区留白的共用解法。
@@ -52,4 +54,29 @@ export function centerBlock(area: Rect, width: number, height: number): { x: num
 export function gridArea(area: Rect, rows: number, maxRowHeight: number): Rect {
   const slots = rowSlots(area, rows, maxRowHeight);
   return { x: area.x, y: slots.top, width: area.width, height: slots.height };
+}
+
+
+/** 比例条：整条轨道 + 按占比填充的部分。 */
+export function renderProportionBar(
+  box: Rect,
+  ratio: number,
+  color: string,
+  options: { track: string; seed: number; handDrawn: boolean },
+): string {
+  const width = Math.max(2, box.width * Math.max(0, Math.min(1, ratio)));
+  return [
+    renderSurface({
+      path: shapePath('rect', box.width, box.height, options.seed, options.handDrawn, box.height / 2),
+      x: box.x,
+      y: box.y,
+      fill: options.track,
+    }),
+    renderSurface({
+      path: shapePath('rect', width, box.height, options.seed + 1, options.handDrawn, box.height / 2),
+      x: box.x,
+      y: box.y,
+      fill: color,
+    }),
+  ].join('');
 }

@@ -194,29 +194,12 @@ export interface Segment {
   color: string;
 }
 
-/** 比例条：整条轨道 + 按占比填充的部分。 */
-export function renderProportionBar(
-  box: Rect,
-  ratio: number,
-  color: string,
-  options: { track: string; seed: number; handDrawn: boolean },
-): string {
-  const width = Math.max(2, box.width * Math.max(0, Math.min(1, ratio)));
-  return [
-    renderSurface({
-      path: shapePath('rect', box.width, box.height, options.seed, options.handDrawn, box.height / 2),
-      x: box.x,
-      y: box.y,
-      fill: options.track,
-    }),
-    renderSurface({
-      path: shapePath('rect', width, box.height, options.seed + 1, options.handDrawn, box.height / 2),
-      x: box.x,
-      y: box.y,
-      fill: color,
-    }),
-  ].join('');
+export interface Segment {
+  label: string;
+  value: number;
+  color: string;
 }
+
 
 /** 分段条：按比例横向排布的连续色段，睡眠分期与用药时段共用。 */
 export function renderSegmentBar(

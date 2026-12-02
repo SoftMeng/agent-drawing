@@ -1,7 +1,7 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderCellCard } from './process-kit.js';
 import { renderTextBlock } from '../text/render.js';
-import { renderProportionBar } from './vital-kit.js';
+import { renderProportionBar } from './plot-kit.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';

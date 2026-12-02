@@ -1,6 +1,7 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderTextBlock } from '../text/render.js';
-import { renderProportionBar, renderSegmentBar } from './vital-kit.js';
+import { renderSegmentBar } from './vital-kit.js';
+import { renderProportionBar } from './plot-kit.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
