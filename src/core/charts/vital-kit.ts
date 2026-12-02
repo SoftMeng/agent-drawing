@@ -194,12 +194,6 @@ export interface Segment {
   color: string;
 }
 
-export interface Segment {
-  label: string;
-  value: number;
-  color: string;
-}
-
 
 /** 分段条：按比例横向排布的连续色段，睡眠分期与用药时段共用。 */
 export function renderSegmentBar(
