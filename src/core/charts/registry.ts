@@ -10,6 +10,7 @@ import { NetworkDefinitions } from './catalog/network.js';
 import { PolarDefinitions } from './catalog/polar.js';
 import { CardsDefinitions } from './catalog/cards.js';
 import { UmlDefinitions } from './catalog/uml.js';
+import { ProcessDefinitions } from './catalog/process.js';
 
 /**
  * 图表类型的事实源。
@@ -28,6 +29,7 @@ export const CHART_DEFINITIONS = [
   ...PolarDefinitions,
   ...CardsDefinitions,
   ...UmlDefinitions,
+  ...ProcessDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
