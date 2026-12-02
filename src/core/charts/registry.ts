@@ -28,6 +28,7 @@ import { DesignDefinitions } from './catalog/design.js';
 import { ScienceDefinitions } from './catalog/science.js';
 import { GameDefinitions } from './catalog/game.js';
 import { StatementDefinitions } from './catalog/statement.js';
+import { PlanningDefinitions } from './catalog/planning.js';
 
 /**
  * 图表类型的事实源。
@@ -64,6 +65,7 @@ export const CHART_DEFINITIONS = [
   ...ScienceDefinitions,
   ...GameDefinitions,
   ...StatementDefinitions,
+  ...PlanningDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
