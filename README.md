@@ -11,7 +11,7 @@
 ![](https://img.shields.io/npm/l/agent-draw?style=flat-square)
 ![](https://img.shields.io/github/stars/SoftMeng/agent-drawing?style=flat-square&color=F9C842)
 
-🗣️ 一句话 · 🎨 310 种图表 · ⚡ PNG / SVG · 🔌 CLI / MCP / Skill
+🗣️ 一句话 · 🎨 320 种图表 · ⚡ PNG / SVG · 🔌 CLI / MCP / Skill
 
 <br/>
 
@@ -56,7 +56,7 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | | |
 | --- | --- |
 | 🗣️ **自然语言驱动** | 一句话描述，AI 抽取为结构化数据，图表类型自动判断 |
-| 📊 **310 种图表类型** | 流程、层次、矩阵、统计、环形、关系、卡片、时间线、分布、网络、极坐标、流向、文本、商业、UML、方法论、多维、金融、地理、工程、版本三十一大家族 |
+| 📊 **320 种图表类型** | 流程、层次、矩阵、统计、环形、关系、卡片、时间线、分布、网络、极坐标、流向、文本、商业、UML、方法论、多维、金融、地理、工程、版本三十二大家族 |
 | 🎨 **4 套主题 × 5 组配色** | `clean` 极简 / `napkin` 手绘 / `marker` 马克笔 / `editorial` 衬线 |
 | 🔌 **三种接入形态** | CLI · MCP Server · Claude Code Skill，共用同一份核心 |
 | 📐 **文字感知排版** | 随包 OFL 字体真实字宽度量 + 原生 SVG 文本，中英混排不溢出、不截断 |
@@ -65,7 +65,7 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | 🏗️ **成熟生态底座** | Graphviz · d3-hierarchy · resvg · Vercel AI SDK，不造轮子 |
 
 <details>
-<summary><b>📋 完整图表类型清单（310 种）</b></summary>
+<summary><b>📋 完整图表类型清单（320 种）</b></summary>
 
 | 家族 | 类型 |
 | --- | --- |
@@ -100,6 +100,7 @@ agent-draw render "产品开发生命周期：构思 → 设计 → 开发 → �
 | 教育与能力 | `SkillTree` `LearningPath` `GradeDistribution` `CompetencyMatrix` `CurriculumMap` `StudyPlan` `ExamScorecard` `ConceptLadder` `ProgressReport` `PeerCompare` |
 | 供应链与物流 | `SupplyNetwork` `InventoryHeatmap` `ShippingMatrix` `LeadTimeWaterfall` `CapacityBalance` `WarehouseLayout` `RouteSchedule` `FillRateChart` `BullwhipChart` `ColdChain` |
 | 社交与传播 | `CommunityGraph` `CentralityRank` `CascadeTree` `InfluencePath` `SentimentNetwork` `FollowerGrowth` `EngagementFunnel` `ViralLoop` `MentionStream` `NetworkDensity` |
+| 伪三维与等距 | `IsometricBar` `Bar3D` `IsoCube` `StaircaseChart` `StepPyramid` `LayerStack` `IsoMap` `CubeGrid` `TerraceChart` `PrismChart` |
 </details>
 
 ---
@@ -190,7 +191,7 @@ cp skills/agent-drawing/SKILL.md ~/.claude/skills/agent-drawing/
 
 之后在 Claude Code 里说「把这几步画成流程图」「帮我画个示意图」即可触发。
 
-Skill 是一份**决策与恢复手册**：怎么选型、怎么调排版、图不对怎么取回数据重画、出错怎么诊断。类型目录不在手册里 —— 内层 AI 与 `agent-draw types` 都带全量 310 种，手册只教怎么查、怎么纠。
+Skill 是一份**决策与恢复手册**：怎么选型、怎么调排版、图不对怎么取回数据重画、出错怎么诊断。类型目录不在手册里 —— 内层 AI 与 `agent-draw types` 都带全量 320 种，手册只教怎么查、怎么纠。
 
 <details>
 <summary><b>📦 作为 Node 库使用</b></summary>
@@ -316,7 +317,7 @@ src/
 > [!NOTE]
 > 新增一种图表类型 = 一个新文件。类型清单、AI 提示词、CLI / MCP 枚举全部由它自动派生，不用改任何其他文件。
 >
-> 310 种类型按 31 个家族组织，同家族共享一份族内件（`matrix-kit` / `card-kit` / `polar-kit` / `flow-kit` / `text-kit` / `dist-kit` / `network-kit` / `axis-kit` / `ring-kit` / `board-kit`），因此新增一个类型的代码量只在这个家族的几何语义之内。
+> 320 种类型按 32 个家族组织，同家族共享一份族内件（`matrix-kit` / `card-kit` / `polar-kit` / `flow-kit` / `text-kit` / `dist-kit` / `network-kit` / `axis-kit` / `ring-kit` / `board-kit`），因此新增一个类型的代码量只在这个家族的几何语义之内。
 
 ---
 
