@@ -1,5 +1,6 @@
 import type { DiagramData } from '../../src/core/types.js';
 import type { DiagramType } from '../../src/core/charts/registry.js';
+import { umlFixtures } from './families/uml.js';
 
 /** 各图表类型的标准样例：预览、单测与像素基线共用同一份数据。 */
 export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
@@ -2795,4 +2796,5 @@ export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
     ],
   },
 
+  ...umlFixtures,
 };

@@ -13,6 +13,8 @@ export interface ConnectorOptions {
   opacity?: number;
   /** 直角折线：不平滑，拐角保持 90° */
   sharp?: boolean;
+  /** 虚线样式（SVG stroke-dasharray），依赖关系等弱连接用 */
+  dash?: string;
 }
 
 export const markerId = (marker: ArrowMarker): string => `arrowhead-${marker}`;
@@ -153,7 +155,7 @@ function roundedPath(points: { x: number; y: number }[], radius: number): string
 
 /** 折线：沿路径点列生成路径。默认平滑；sharp 时逐段直线并给内角加圆角。 */
 export function renderPolyline(points: { x: number; y: number }[], options: ConnectorOptions): string {
-  const { color, strokeWidth, handDrawn, seed, marker, opacity } = options;
+  const { color, strokeWidth, handDrawn, seed, marker, opacity, dash } = options;
   if (points.length < 2) return '';
 
   let d = `M ${points[0]!.x} ${points[0]!.y}`;
@@ -188,6 +190,7 @@ export function renderPolyline(points: { x: number; y: number }[], options: Conn
     'stroke-width': strokeWidth,
     'stroke-linecap': 'round',
     'stroke-linejoin': 'round',
+    'stroke-dasharray': dash,
     'marker-end': marker ? `url(#${markerId(marker)})` : undefined,
     opacity,
   });

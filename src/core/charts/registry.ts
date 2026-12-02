@@ -9,6 +9,7 @@ import { TimeDefinitions } from './catalog/time.js';
 import { NetworkDefinitions } from './catalog/network.js';
 import { PolarDefinitions } from './catalog/polar.js';
 import { CardsDefinitions } from './catalog/cards.js';
+import { UmlDefinitions } from './catalog/uml.js';
 
 /**
  * 图表类型的事实源。
@@ -26,6 +27,7 @@ export const CHART_DEFINITIONS = [
   ...NetworkDefinitions,
   ...PolarDefinitions,
   ...CardsDefinitions,
+  ...UmlDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
