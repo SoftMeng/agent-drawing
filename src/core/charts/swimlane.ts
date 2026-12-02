@@ -1,12 +1,10 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutBoard } from '../layout/engines/board.js';
 
-import { lanesFromItems, renderBoardCards, renderLaneTitle } from './board-kit.js';
+import { lanesFromItems, renderBoardCards, renderLane } from './board-kit.js';
 import { renderArrow } from '../primitives/connector.js';
-import { renderPanel } from '../primitives/band.js';
-import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { ARROW_GAP, FONT, RADIUS } from '../design/tokens.js';
+import { ARROW_GAP, FONT } from '../design/tokens.js';
 import { spacingFor } from '../layout/spacing.js';
 
 /** 泳道图：每条泳道一行，步骤自左向右推进。 */
@@ -37,31 +35,13 @@ function render(ctx: ChartContext): string {
   const parts: string[] = [];
 
   for (const group of layout.groups) {
-    const color = colorOf.get(group.id) ?? ctx.color(0);
-    const family = familyOf(color);
     parts.push(
-      renderPanel({
-        x: group.box.x,
-        y: group.box.y,
-        width: group.box.width,
-        height: group.box.height,
-        radius: RADIUS.panel,
-        fill: family.fill,
-        stroke: family.stroke,
-        strokeWidth: 1,
-        handDrawn: options.isHandDrawn,
-        seed: options.seed + group.id.length,
-      }),
-    );
-    if (!group.labelPoint) continue;
-    parts.push(
-      renderLaneTitle(group.label ?? '', group.childIds.length, {
-        x: group.labelPoint.x,
-        y: group.labelPoint.y,
-        anchor: 'middle',
-        color: DIAGRAM.groupInk,
+      renderLane(group, {
         font: options.font,
-        fontSize: FONT.archGroup,
+        handDrawn: options.isHandDrawn,
+        seed: options.seed,
+        color: colorOf.get(group.id) ?? ctx.color(0),
+        orientation: 'row',
       }),
     );
   }

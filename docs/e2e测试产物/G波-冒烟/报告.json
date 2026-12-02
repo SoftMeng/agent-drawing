@@ -1,0 +1,155 @@
+{
+  "round": "G波-冒烟",
+  "startedAt": "2026-12-02T02:55:31.338Z",
+  "finishedAt": "2026-12-02T02:55:33.468Z",
+  "durationMs": 2130,
+  "cliEntry": "dist/cli/main.js",
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "byCategory": {
+      "图表类型": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "type-kanban",
+      "category": "图表类型",
+      "name": "Kanban 渲染",
+      "status": "pass",
+      "durationMs": 1108,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Kanban",
+          "ok": true,
+          "detail": "实际 Kanban"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-kanban.png",
+        "产物/图表类型/type-kanban.svg"
+      ],
+      "logs": [
+        "日志/type-kanban.log"
+      ]
+    },
+    {
+      "id": "type-swimlane",
+      "category": "图表类型",
+      "name": "Swimlane 渲染",
+      "status": "pass",
+      "durationMs": 1022,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告可解析",
+          "ok": true
+        },
+        {
+          "name": "JSON 报告 ok=true",
+          "ok": true
+        },
+        {
+          "name": "图表类型为 Swimlane",
+          "ok": true,
+          "detail": "实际 Swimlane"
+        },
+        {
+          "name": "PNG 产出存在",
+          "ok": true
+        },
+        {
+          "name": "PNG 文件头合法",
+          "ok": true
+        },
+        {
+          "name": "PNG 尺寸为 1280×720",
+          "ok": true,
+          "detail": "1280×720"
+        },
+        {
+          "name": "SVG 结构完整",
+          "ok": true
+        },
+        {
+          "name": "无 undefined 数值",
+          "ok": true
+        },
+        {
+          "name": "无 NaN 数值",
+          "ok": true
+        },
+        {
+          "name": "文本横坐标在画布内",
+          "ok": true
+        },
+        {
+          "name": "含文本内容",
+          "ok": true
+        }
+      ],
+      "artifacts": [
+        "产物/图表类型/type-swimlane.png",
+        "产物/图表类型/type-swimlane.svg"
+      ],
+      "logs": [
+        "日志/type-swimlane.log"
+      ]
+    }
+  ]
+}

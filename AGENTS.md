@@ -107,6 +107,7 @@ npx tsx scripts/generate-font-subset.ts    # 换随包字体后重生成内嵌�
 - 拉丁文字由随包字体渲染（`assets/fonts/`，见其 `SOURCES.md`），度量与渲染同源；中文走系统字体（全角 1em，度量天然精确）。**随包字体必须进 npm 包**（`package.json` 的 `files` 含 `assets/fonts`），否则安装后度量与渲染不同源
 - 随包字体分两套：`src/` 完整字体供 resvg 光栅化（带 hinting），`subset/` 子集只供 SVG 内嵌。子集丢了 hinting，轮廓与前进宽度不变但光栅化结果会漂移 —— 换字体用途时先想清楚哪套该上
 - 本机无中文手写字体，`napkin` 主题的中文会回退到无衬线体；需要手写效果时用 `--font-dir` 指向中文手写字体目录
+- 泳道 / 看板的车道有**标题带**（accent 底 + 白字，带子贴标题那一侧：横向泳道在左、看板列在上）；手绘主题不带带子，只留浮层标题。带子高度用布局引擎预留的 headerHeight，不挤占卡片区
 - `ctx.ink(fill)` 是「文字放在这个底上该用什么色」的唯一入口（`readableText(fill, DIAGRAM.cardInk, DIAGRAM.markInk)`）；`readableText` 的 light 参数必填，util 层不留颜色默认值
 
 ### Directory structure

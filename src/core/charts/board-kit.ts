@@ -1,9 +1,11 @@
 import type { DiagramItem, FontPair, Theme } from '../types.js';
 import type { Rect } from '../util/geometry.js';
 import { renderCard } from '../primitives/card.js';
+import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { DIAGRAM } from '../theme/diagram.js';
-import { FONT } from '../design/tokens.js';
+import { familyOf } from '../theme/family.js';
+import { FONT, RADIUS } from '../design/tokens.js';
 
 /**
  * 看板 / 泳道的共用件：按 group 归车道、卡片、车道标题。
@@ -65,6 +67,83 @@ export function renderBoardCards(
       }),
     )
     .join('');
+}
+
+/** 车道：一块浅底同色描边的面板，顶部标题带用同色系中调 + 白字。 */
+export interface LaneGroup {
+  id: string;
+  label?: string;
+  box: Rect;
+  labelPoint?: { x: number; y: number };
+  headerHeight?: number;
+  childIds: string[];
+}
+
+export interface LaneStyle {
+  font: FontPair;
+  handDrawn: boolean;
+  seed: number;
+  /** 车道色相：面板与标题带同源 */
+  color: string;
+  /** 车道走向：row = 横向泳道（标题带在左），column = 看板列（标题带在上） */
+  orientation: 'row' | 'column';
+}
+
+/** 车道：面板 + 标题带 + 标题。手绘主题没有色块标题，只留浮层标题。 */
+export function renderLane(group: LaneGroup, style: LaneStyle): string {
+  const family = familyOf(style.color);
+  const parts = [
+    renderPanel({
+      x: group.box.x,
+      y: group.box.y,
+      width: group.box.width,
+      height: group.box.height,
+      radius: RADIUS.panel,
+      fill: family.fill,
+      stroke: family.stroke,
+      strokeWidth: 1,
+      handDrawn: style.handDrawn,
+      seed: style.seed + group.id.length,
+    }),
+  ];
+  if (!group.label || !group.labelPoint) return parts.join('');
+
+  const count = group.childIds.length;
+  if (style.handDrawn) {
+    parts.push(
+      renderLaneTitle(group.label, count, {
+        x: group.labelPoint.x,
+        y: group.labelPoint.y,
+        color: DIAGRAM.groupInk,
+        font: style.font,
+      }),
+    );
+    return parts.join('');
+  }
+
+  const header = group.headerHeight ?? FONT.archGroup * 2;
+  const inset = 1;
+  const isRow = style.orientation === 'row';
+  parts.push(
+    renderPanel({
+      x: group.box.x + inset,
+      y: group.box.y + inset,
+      width: isRow ? header - inset : group.box.width - inset * 2,
+      height: isRow ? group.box.height - inset * 2 : header - inset,
+      radius: isRow
+        ? { tl: RADIUS.panel - inset, tr: 0, br: 0, bl: RADIUS.panel - inset }
+        : { tl: RADIUS.panel - inset, tr: RADIUS.panel - inset, br: 0, bl: 0 },
+      fill: family.accent,
+    }),
+    renderLaneTitle(group.label, count, {
+      x: group.labelPoint.x,
+      y: (isRow ? group.box.y + group.box.height / 2 : group.box.y + header / 2) + FONT.archGroup * 0.35,
+      anchor: isRow ? 'middle' : 'start',
+      color: DIAGRAM.markInk,
+      font: style.font,
+    }),
+  );
+  return parts.join('');
 }
 
 /** 车道标题：左上对齐，末尾带条目数。 */
