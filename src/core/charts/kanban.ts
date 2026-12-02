@@ -4,6 +4,7 @@ import { layoutBoard } from '../layout/engines/board.js';
 import { lanesFromItems, renderBoardCards, renderLane } from './board-kit.js';
 import { FONT } from '../design/tokens.js';
 import { spacingFor } from '../layout/spacing.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 看板：每条车道是一列，条目自上而下堆叠。 */
 function render(ctx: ChartContext): string {
@@ -40,6 +41,7 @@ function render(ctx: ChartContext): string {
         seed: options.seed,
         color: colorOf.get(group.id) ?? ctx.color(0),
         orientation: 'column',
+        variant: 'neutral',
       }),
     );
   }
@@ -63,9 +65,9 @@ function render(ctx: ChartContext): string {
     renderBoardCards(cards, {
       font: options.font,
       fontSize: FONT.archItem,
-      theme: options.theme,
       handDrawn: options.isHandDrawn,
       seed: options.seed + 11,
+      descInk: DIAGRAM.cardDescInk,
     }),
   );
 

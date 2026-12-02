@@ -1,11 +1,14 @@
-import type { DiagramItem, FontPair, Theme } from '../types.js';
+import type { DiagramItem, FontPair } from '../types.js';
 import type { Rect } from '../util/geometry.js';
 import { renderCard } from '../primitives/card.js';
 import { renderPanel } from '../primitives/band.js';
+import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
+import { truncateText } from '../text/layout.js';
+import { metricsFor } from '../text/metrics.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { familyOf } from '../theme/family.js';
-import { FONT, RADIUS } from '../design/tokens.js';
+import { FONT, RADIUS, SPACE } from '../design/tokens.js';
 
 /**
  * 看板 / 泳道的共用件：按 group 归车道、卡片、车道标题。
@@ -35,9 +38,10 @@ export function lanesFromItems(items: DiagramItem[], fallback = '未分类'): Bo
 export interface BoardCardStyle {
   font: FontPair;
   fontSize: number;
-  theme: Theme;
   handDrawn: boolean;
   seed: number;
+  /** 副文颜色：中性变体传 cardDescInk，缺省沿用主文色 */
+  descInk?: string;
 }
 
 /** 卡片：白底浅描边，左侧色条标出所属车道。 */
@@ -59,6 +63,7 @@ export function renderBoardCards(
         fill: DIAGRAM.cardFill,
         stroke: DIAGRAM.cardStroke,
         ink: DIAGRAM.cardInk,
+        descInk: style.descInk,
         accent: card.color,
         handDrawn: style.handDrawn,
         seed: style.seed + index,
@@ -83,14 +88,64 @@ export interface LaneStyle {
   font: FontPair;
   handDrawn: boolean;
   seed: number;
-  /** 车道色相：面板与标题带同源 */
+  /** 车道色相：tint 变体染面板与标题带，neutral 变体只标列头色点 */
   color: string;
   /** 车道走向：row = 横向泳道（标题带在左），column = 看板列（标题带在上） */
   orientation: 'row' | 'column';
+  /** 视觉语言：tint = 流程族彩色（缺省），neutral = 信息图中性 */
+  variant?: 'tint' | 'neutral';
 }
 
-/** 车道：面板 + 标题带 + 标题。手绘主题没有色块标题，只留浮层标题。 */
+/** 车道：中性面板 + 色点 + 中性标题 + 计数徽标（信息图语言）。 */
+function renderNeutralHeader(
+  group: LaneGroup,
+  style: LaneStyle,
+  header: number,
+): string[] {
+  const family = familyOf(style.color);
+  const fontSize = FONT.archGroup;
+  const dotR = 4;
+  const cy = group.box.y + header / 2;
+  const titleX = group.labelPoint!.x + dotR * 2 + SPACE.sm;
+  const countSize = FONT.archItemMin;
+  const pillH = 18;
+  const pillW = metricsFor(style.font.id).width(String(group.childIds.length), countSize) + SPACE.sm * 1.5;
+  const pillX = group.box.x + group.box.width - SPACE.sm - pillW;
+  const maxTitleW = pillX - SPACE.sm - titleX;
+
+  return [
+    renderDot({ cx: group.labelPoint!.x + dotR, cy, r: dotR, fill: family.accent }),
+    renderLaneTitle(truncateText(group.label!, maxTitleW, fontSize), undefined, {
+      x: titleX,
+      y: cy + fontSize * 0.35,
+      color: DIAGRAM.groupInk,
+      font: style.font,
+    }),
+    renderPanel({
+      x: pillX,
+      y: cy - pillH / 2,
+      width: pillW,
+      height: pillH,
+      radius: pillH / 2,
+      fill: DIAGRAM.emptyCell,
+    }),
+    renderTextBlock({
+      lines: [String(group.childIds.length)],
+      x: pillX + pillW / 2,
+      y: cy + countSize * 0.35,
+      fontSize: countSize,
+      fontFamily: style.font.latin,
+      fontFamilyCjk: style.font.cjk,
+      fill: DIAGRAM.cardDescInk,
+      anchor: 'middle',
+      weight: 700,
+    }),
+  ];
+}
+
+/** 车道：tint = 面板浅底 + 标题带白字（流程族）；neutral = 中性面板 + 色点列头（信息图）。手绘主题没有色块标题，只留浮层标题。 */
 export function renderLane(group: LaneGroup, style: LaneStyle): string {
+  const neutral = style.variant === 'neutral';
   const family = familyOf(style.color);
   const parts = [
     renderPanel({
@@ -99,8 +154,8 @@ export function renderLane(group: LaneGroup, style: LaneStyle): string {
       width: group.box.width,
       height: group.box.height,
       radius: RADIUS.panel,
-      fill: family.fill,
-      stroke: family.stroke,
+      fill: neutral ? DIAGRAM.groupFill : family.fill,
+      stroke: neutral ? DIAGRAM.groupStroke : family.stroke,
       strokeWidth: 1,
       handDrawn: style.handDrawn,
       seed: style.seed + group.id.length,
@@ -122,6 +177,11 @@ export function renderLane(group: LaneGroup, style: LaneStyle): string {
   }
 
   const header = group.headerHeight ?? FONT.archGroup * 2;
+  if (neutral) {
+    parts.push(...renderNeutralHeader(group, style, header));
+    return parts.join('');
+  }
+
   const inset = 1;
   const isRow = style.orientation === 'row';
   parts.push(
@@ -146,10 +206,10 @@ export function renderLane(group: LaneGroup, style: LaneStyle): string {
   return parts.join('');
 }
 
-/** 车道标题：左上对齐，末尾带条目数。 */
+/** 车道标题：左上对齐，计数缺省时只写字面。 */
 export function renderLaneTitle(
   label: string,
-  count: number,
+  count: number | undefined,
   options: {
     x: number;
     y: number;
@@ -161,7 +221,7 @@ export function renderLaneTitle(
 ): string {
   const fontSize = options.fontSize ?? FONT.archGroup;
   return renderTextBlock({
-    lines: [`${label} · ${count}`],
+    lines: [count === undefined ? label : `${label} · ${count}`],
     x: options.x,
     y: options.y,
     fontSize,

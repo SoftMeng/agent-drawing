@@ -114,7 +114,6 @@ function render(ctx: ChartContext): string {
     renderBoardCards(cards, {
       font: options.font,
       fontSize: FONT.archItem,
-      theme: options.theme,
       handDrawn: options.isHandDrawn,
       seed: options.seed + 11,
     }),
