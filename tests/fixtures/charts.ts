@@ -15,6 +15,7 @@ import { pictogramFixtures } from './families/pictogram.js';
 import { meterFixtures } from './families/meter.js';
 import { versusFixtures } from './families/versus.js';
 import { designFixtures } from './families/design.js';
+import { scienceFixtures } from './families/science.js';
 import { engineeringFixtures } from './families/engineering.js';
 
 /** 各图表类型的标准样例：预览、单测与像素基线共用同一份数据。 */
@@ -2827,4 +2828,5 @@ export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
   ...meterFixtures,
   ...versusFixtures,
   ...designFixtures,
+  ...scienceFixtures,
 };
