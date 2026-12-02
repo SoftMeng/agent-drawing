@@ -107,7 +107,7 @@ function render(ctx: ChartContext): string {
         fill: DIAGRAM.cardInk,
         anchor: 'middle',
         weight: 600,
-        halo: '#ffffff',
+        halo: DIAGRAM.markHalo,
       }),
     );
   });

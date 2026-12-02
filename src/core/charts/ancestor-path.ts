@@ -82,7 +82,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.axisLabel,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: isLeaf ? '#ffffff' : DIAGRAM.cardInk,
+          fill: isLeaf ? DIAGRAM.markInk : DIAGRAM.cardInk,
           anchor: 'middle',
           weight: 500,
         }),

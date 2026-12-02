@@ -63,7 +63,7 @@ function render(ctx: ChartContext): string {
         fill: DIAGRAM.groupInk,
         anchor: 'start',
         weight: 600,
-        halo: '#ffffff',
+        halo: DIAGRAM.markHalo,
       });
       return dot + label;
     })
@@ -85,7 +85,7 @@ function render(ctx: ChartContext): string {
         fill: DIAGRAM.cardInk,
         anchor: 'start',
         weight: 600,
-        halo: '#ffffff',
+        halo: DIAGRAM.markHalo,
       });
     })
     .join('');

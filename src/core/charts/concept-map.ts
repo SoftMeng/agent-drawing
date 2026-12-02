@@ -89,7 +89,7 @@ function render(ctx: ChartContext): string {
         fontSize: isCore ? FONT.archGroup : FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: isCore ? '#ffffff' : DIAGRAM.cardInk,
+        fill: isCore ? DIAGRAM.markInk : DIAGRAM.cardInk,
         anchor: 'middle',
         weight: 700,
         halo: isCore ? undefined : theme.backgroundColor,

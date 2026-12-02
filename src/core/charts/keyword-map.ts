@@ -2,7 +2,7 @@ import type { ChartContext, ChartDefinition } from './definition.js';
 import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { packWords, wordSizes, type WordEntry } from './text-kit.js';
-import { readableText, shade } from '../util/color.js';
+import { shade } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -76,7 +76,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.archGroup,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: readableText(block.color, DIAGRAM.cardInk, '#ffffff'),
+          fill: ctx.ink(block.color),
           anchor: 'start',
           weight: 700,
         }),

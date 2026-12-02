@@ -56,7 +56,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: '#ffffff',
+        fill: DIAGRAM.markInk,
         anchor: 'middle',
         weight: 700,
       }),

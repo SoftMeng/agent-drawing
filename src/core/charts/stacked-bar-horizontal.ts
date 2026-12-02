@@ -75,7 +75,7 @@ function render(ctx: ChartContext): string {
             fontSize: FONT.axisLabel,
             fontFamily: font.latin,
             fontFamilyCjk: font.cjk,
-            fill: '#ffffff',
+            fill: DIAGRAM.markInk,
             anchor: 'start',
             weight: 600,
           }),

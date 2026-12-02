@@ -118,7 +118,7 @@ export function renderEdgeLayer(input: EdgeLayerInput): {
       renderPanel({
         ...box,
         radius: 6,
-        fill: '#ffffff',
+        fill: DIAGRAM.markHalo,
         stroke: DIAGRAM.cardStroke,
         strokeWidth: 1,
         handDrawn,
@@ -135,7 +135,7 @@ export function renderEdgeLayer(input: EdgeLayerInput): {
         fontFamilyCjk: font.cjk,
         fill: DIAGRAM.connectorInk,
         weight: 500,
-        halo: '#ffffff',
+        halo: DIAGRAM.markHalo,
       }),
     );
   }

@@ -106,7 +106,7 @@ function render(ctx: ChartContext): string {
           value: count,
           size: 11,
           fill: theme.primaryColor,
-          textColor: '#ffffff',
+          textColor: DIAGRAM.markInk,
           ringColor: theme.backgroundColor,
           fontFamily: font.latin,
         }),

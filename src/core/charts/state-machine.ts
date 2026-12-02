@@ -8,6 +8,7 @@ import type { EngineNodeSpec } from '../layout/engines/types.js';
 
 import { FONT, SPACE } from '../design/tokens.js';
 import { spacingFor } from '../layout/spacing.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 状态机：状态与迁移条件，流转方向恒为从左到右。 */
 function render(ctx: ChartContext): string {
@@ -65,7 +66,7 @@ function render(ctx: ChartContext): string {
         fontFamilyCjk: font.cjk,
         fill: theme.mutedColor,
         anchor: 'middle',
-        halo: '#ffffff',
+        halo: DIAGRAM.markHalo,
       }),
     );
   }

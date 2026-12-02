@@ -26,6 +26,7 @@
 - 【铁律14】布局外包：引擎只产出几何（节点盒、边折线、分组矩形、扇形），绘制仍归 primitives。不自研排序 / 布线 / 碰撞消解算法。矩阵类布局（分区 × 分组 × 条目）用比例量一次解出卡片尺寸，与画布联立求解，不用事后缩放。
 - 【铁律15】图表有两套视觉语言，不混用：流程图用浅色底 + 同色系描边 + 中性深字（色相由 palette 给出，深浅由 `core/theme/family.ts` 派生）；架构图用信息图语言（中性极浅底 + 近乎不可见的描边 + 深灰文字 + 浅灰连线），彩色只留给图标与分区标题。容器浅底、数据标记饱和，两套语言写在 `core/theme/diagram.ts` 与 `core/theme/family.ts`，不在图表里散落颜色常量。
 - 【铁律16】交付物是程序与预期，不是测试用例。发现问题先改程序、同步预期规格（`docs/规格/`），不许改测试去迁就现状。验收看图，不看测试计数。
+- 【铁律18】**视觉纪律：色值只能来自 token**。`src/core/charts/` 里不得出现裸色值字面量 —— 颜色只能引用 `core/theme/diagram.ts` 的 token，或经 `ctx.color` / `familyOf` / `tint` 派生。可读文字只有一个入口 `ctx.ink(fill)`。门禁：`tests/charts/visual-discipline.test.ts`。条款见 `docs/规格/视觉预期.md`。
 - 【铁律17】**修复与排版分离**。数据准备分两层：`core/repair.ts` 只做字段级修复（补 id、裁文本），`core/derive.ts` 只做结构兜底（字段缺失时从 items 派生）与结构自洽。修复不改合法数据的语义、不删条目；改动必须计数可观测（`repairs`）。错误必须分「数据不可用」与「排版失败」（`AppError.kind`）。可判定条款见 `docs/规格/数据契约.md`。
 - 【铁律10】渐进式开发。每次任务只聚焦一个职责，完成即交付，不做大水漫灌式铺开。
 - 【铁律11】简洁编码。用语言特性，不写防御性冗余；注释只写结论，不写推理过程与原因。重复的逻辑必须收敛到一处。
@@ -106,6 +107,7 @@ npx tsx scripts/generate-font-subset.ts    # 换随包字体后重生成内嵌�
 - 拉丁文字由随包字体渲染（`assets/fonts/`，见其 `SOURCES.md`），度量与渲染同源；中文走系统字体（全角 1em，度量天然精确）。**随包字体必须进 npm 包**（`package.json` 的 `files` 含 `assets/fonts`），否则安装后度量与渲染不同源
 - 随包字体分两套：`src/` 完整字体供 resvg 光栅化（带 hinting），`subset/` 子集只供 SVG 内嵌。子集丢了 hinting，轮廓与前进宽度不变但光栅化结果会漂移 —— 换字体用途时先想清楚哪套该上
 - 本机无中文手写字体，`napkin` 主题的中文会回退到无衬线体；需要手写效果时用 `--font-dir` 指向中文手写字体目录
+- `ctx.ink(fill)` 是「文字放在这个底上该用什么色」的唯一入口（`readableText(fill, DIAGRAM.cardInk, DIAGRAM.markInk)`）；`readableText` 的 light 参数必填，util 层不留颜色默认值
 
 ### Directory structure
 

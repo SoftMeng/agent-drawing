@@ -3,7 +3,6 @@ import { layoutMindMap } from '../layout/engines/mindmap.js';
 
 import { branchIndex, childrenOf, renderTreeCards, rootOf } from './tree-kit.js';
 import { renderPolyline } from '../primitives/connector.js';
-import { readableText } from '../util/color.js';
 import { familyOf } from '../theme/family.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
@@ -56,7 +55,7 @@ function render(ctx: ChartContext): string {
         color: branch,
         fill: isRoot ? options.theme.primaryColor : family.fill,
         stroke: isRoot ? options.theme.primaryColor : family.stroke,
-        ink: isRoot ? readableText(options.theme.primaryColor, DIAGRAM.cardInk) : DIAGRAM.cardInk,
+        ink: isRoot ? ctx.ink(options.theme.primaryColor) : DIAGRAM.cardInk,
       },
     ];
   });

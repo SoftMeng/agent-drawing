@@ -3,7 +3,6 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { divergingFill } from './matrix-kit.js';
 import { truncateText } from '../text/layout.js';
-import { readableText } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 import { rowSlots } from './plot-kit.js';
@@ -79,7 +78,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.axisLabel,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: labelFits ? DIAGRAM.cardInk : readableText(fill, DIAGRAM.cardInk, '#ffffff'),
+        fill: labelFits ? DIAGRAM.cardInk : ctx.ink(fill),
         anchor: labelFits ? 'start' : 'end',
         opacity: 0.85,
       }),

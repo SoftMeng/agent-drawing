@@ -62,7 +62,7 @@ function render(ctx: ChartContext): string {
         value: index + 1,
         size: 26,
         fill: color,
-        textColor: '#ffffff',
+        textColor: DIAGRAM.markInk,
         fontFamily: font.latin,
       }),
       renderTextBlock({

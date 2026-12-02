@@ -4,6 +4,7 @@ import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { niceScale, plotFrame, renderBottomAxis, type AxisStyle } from './axis-kit.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 人口金字塔：左右两侧的人口分布对照。 */
 function render(ctx: ChartContext): string {
@@ -78,7 +79,7 @@ function render(ctx: ChartContext): string {
         fill: style.ink,
         anchor: 'middle',
         opacity: 0.85,
-        halo: '#ffffff',
+        halo: DIAGRAM.markHalo,
       }),
     );
   });

@@ -5,6 +5,7 @@ import { fitText } from '../text/layout.js';
 import { FONT, RADIUS, clamp } from '../design/tokens.js';
 import { isEmphasized } from '../layout/resolve.js';
 import { spacingFor } from '../layout/spacing.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 const HEADER_H = 60;
 const ROW_H = 64;
@@ -59,7 +60,7 @@ function render(ctx: ChartContext): string {
         fontSize: fit.fontSize,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: '#ffffff',
+        fill: DIAGRAM.markInk,
         anchor: 'start',
         weight: 700,
       }),

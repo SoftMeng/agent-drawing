@@ -5,6 +5,7 @@ import { hexPoints } from '../shape/paths.js';
 import { formatTick, niceScale, renderBottomAxis, type AxisStyle } from './axis-kit.js';
 import { tint } from '../util/color.js';
 import { FONT } from '../design/tokens.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 单位半径下六边形的宽高比：宽 = √3r，高 = 2r。 */
 const HEX_W = Math.sqrt(3);
@@ -90,7 +91,7 @@ function render(ctx: ChartContext): string {
           fontSize: FONT.axisLabel,
           fontFamily: font.latin,
           fontFamilyCjk: font.cjk,
-          fill: strength > 0.5 ? '#ffffff' : theme.mutedColor,
+          fill: strength > 0.5 ? DIAGRAM.markInk : theme.mutedColor,
           anchor: 'middle',
           weight: 600,
         }),

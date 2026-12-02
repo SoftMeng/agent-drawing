@@ -4,6 +4,7 @@ import { renderTextBlock } from '../text/render.js';
 import { formatTick } from './axis-kit.js';
 import { tint } from '../util/color.js';
 import { FONT } from '../design/tokens.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 const CELL = 34;
 const GAP = 5;
@@ -48,7 +49,7 @@ function render(ctx: ChartContext): string {
         width: cell,
         height: cell,
         radius: 7,
-        fill: strength > 0.02 ? tint(theme.primaryColor, 0.88 - strength * 0.78) : '#f4f4f6',
+        fill: strength > 0.02 ? tint(theme.primaryColor, 0.88 - strength * 0.78) : DIAGRAM.emptyCell,
         stroke: 'none',
         handDrawn: options.isHandDrawn,
         seed: options.seed + index,

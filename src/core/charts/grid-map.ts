@@ -3,7 +3,6 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { sequentialFill, type LabelStyle } from './matrix-kit.js';
 import { truncateText } from '../text/layout.js';
-import { readableText } from '../util/color.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -109,7 +108,7 @@ function render(ctx: ChartContext): string {
             fontSize: style.fontSize,
             fontFamily: font.latin,
             fontFamilyCjk: font.cjk,
-            fill: readableText(fill, DIAGRAM.cardInk, '#ffffff'),
+            fill: ctx.ink(fill),
             anchor: 'middle',
             weight: 500,
           }),

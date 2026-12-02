@@ -23,7 +23,7 @@ export interface ChartContext {
   /** 当前主题的真实字体度量：排版按它算，渲染按随包字体走 */
   metrics: TextMetrics;
   color(index: number): string;
-  /** 依填充亮度返回可读的前景/描边色 */
+  /** 依填充亮度返回可读的文字色：深底给白字，浅底给中性深字 */
   ink(fill: string): string;
   emphasized(id: string): boolean;
   /** 标题带（尊重 showTitle） */

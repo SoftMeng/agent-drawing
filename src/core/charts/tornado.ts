@@ -10,6 +10,7 @@ import {
   type AxisStyle,
 } from './axis-kit.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 龙卷风图：正负两侧并排，比较影响的大小。 */
 function render(ctx: ChartContext): string {
@@ -79,7 +80,7 @@ function render(ctx: ChartContext): string {
             fontSize: FONT.archItem,
             fontFamily: font.latin,
             fontFamilyCjk: font.cjk,
-            fill: inside ? '#ffffff' : theme.mutedColor,
+            fill: inside ? DIAGRAM.markInk : theme.mutedColor,
             anchor: inside ? (left ? 'start' : 'end') : left ? 'end' : 'start',
             weight: 600,
           }),

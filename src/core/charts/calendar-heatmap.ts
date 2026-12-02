@@ -81,7 +81,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.axisLabel,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: ratio > 0.5 ? '#ffffff' : DIAGRAM.groupInk,
+        fill: ratio > 0.5 ? DIAGRAM.markInk : DIAGRAM.groupInk,
         anchor: 'middle',
         weight: 600,
       }),

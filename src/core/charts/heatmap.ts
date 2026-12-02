@@ -3,6 +3,7 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { tint } from '../util/color.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 热力图：行 × 列的强度矩阵。 */
 function render(ctx: ChartContext): string {
@@ -63,7 +64,7 @@ function render(ctx: ChartContext): string {
             fontSize: FONT.axisLabel,
             fontFamily: font.latin,
             fontFamilyCjk: font.cjk,
-            fill: '#ffffff',
+            fill: DIAGRAM.markInk,
             anchor: 'middle',
             weight: 600,
           }),

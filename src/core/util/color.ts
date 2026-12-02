@@ -29,7 +29,7 @@ export function relativeLuminance(hex: string): number {
 }
 
 /** 亮度低于阈值视为深填充，返回 light；否则返回 dark。解析失败按浅色处理。 */
-export function readableText(fill: string, dark: string, light = '#ffffff', threshold = 0.4): string {
+export function readableText(fill: string, dark: string, light: string, threshold = 0.4): string {
   return relativeLuminance(fill) < threshold ? light : dark;
 }
 

@@ -281,7 +281,7 @@ export function renderChevron(options: {
 }
 
 /** 箭头 marker 定义，供 <defs> 使用。 */
-export function arrowDefs(color: string, neutralColor = '#a9a9b4'): string {
+export function arrowDefs(color: string, neutralColor: string): string {
   return [
     el(
       'marker',

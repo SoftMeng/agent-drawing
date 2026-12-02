@@ -89,7 +89,7 @@ function render(ctx: ChartContext): string {
     );
     if (finished) {
       parts.push(
-        renderTick('yes', markX, markY, boxSize * 0.62, '#ffffff'),
+        renderTick('yes', markX, markY, boxSize * 0.62, DIAGRAM.markInk),
       );
     }
     parts.push(

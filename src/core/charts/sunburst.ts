@@ -6,7 +6,7 @@ import { tint } from '../util/color.js';
 import { FONT } from '../design/tokens.js';
 import { layoutSunburst } from '../layout/engines/index.js';
 import { spacingFor } from '../layout/spacing.js';
-
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 旭日图：中心是根，每一圈是一层子级。 */
 function render(ctx: ChartContext): string {
@@ -44,7 +44,7 @@ function render(ctx: ChartContext): string {
           width: node.arc.r1 * 2,
           height: node.arc.r1 * 2,
           radius: node.arc.r1,
-          fill: '#ffffff',
+          fill: DIAGRAM.markHalo,
           stroke: tint(color, 0.3),
           strokeWidth: 1.5,
         }),

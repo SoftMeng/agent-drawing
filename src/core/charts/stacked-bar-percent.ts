@@ -3,6 +3,7 @@ import { renderPanel } from '../primitives/band.js';
 import { renderTextBlock } from '../text/render.js';
 import { centeredRowTop, plotFrame, renderRowAxis, type AxisStyle } from './axis-kit.js';
 import { FONT, SPACE } from '../design/tokens.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 /** 百分比堆叠条：每行归一到 100%，看构成比例。 */
 function render(ctx: ChartContext): string {
@@ -66,7 +67,7 @@ function render(ctx: ChartContext): string {
             fontSize: FONT.axisLabel,
             fontFamily: font.latin,
             fontFamilyCjk: font.cjk,
-            fill: '#ffffff',
+            fill: DIAGRAM.markInk,
             anchor: 'start',
             weight: 600,
           }),

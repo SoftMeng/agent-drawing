@@ -6,6 +6,7 @@ import { distributeRows, distributeWidths } from '../layout/distribute.js';
 import { FONT, SPACE } from '../design/tokens.js';
 import { widthWeight, heightFor, EMPHASIS_STROKE } from '../layout/resolve.js';
 import { spacingFor } from '../layout/spacing.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 const MIN_NODE_W = 210;
 const MAX_NODE_W = 320;
@@ -178,7 +179,7 @@ function render(ctx: ChartContext): string {
         value: node.index + 1,
         size: 18,
         fill: theme.primaryColor,
-        textColor: '#ffffff',
+        textColor: DIAGRAM.markInk,
         ringColor: theme.backgroundColor,
         fontFamily: font.latin,
       }),

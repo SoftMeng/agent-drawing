@@ -10,6 +10,7 @@ import { layoutWithEngine } from '../layout/engines/index.js';
 import type { EngineNodeSpec } from '../layout/engines/types.js';
 import { widthFor, heightFor, EMPHASIS_STROKE } from '../layout/resolve.js';
 import { spacingFor } from '../layout/spacing.js';
+import { DIAGRAM } from '../theme/diagram.js';
 
 const MIN_NODE_W = 168;
 const MAX_NODE_W = 280;
@@ -104,7 +105,7 @@ function render(ctx: ChartContext): string {
         width: labelWidth,
         height: EDGE_LABEL_H,
         radius: RADIUS.panel,
-        fill: '#fef9c3',
+        fill: DIAGRAM.edgeHighlight,
         stroke: theme.primaryColor,
         strokeWidth: 1,
       }),

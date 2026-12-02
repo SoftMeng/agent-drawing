@@ -132,7 +132,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,
-        fill: isRoot ? '#ffffff' : DIAGRAM.cardInk,
+        fill: isRoot ? DIAGRAM.markInk : DIAGRAM.cardInk,
         anchor: 'middle',
         weight: isRoot ? 700 : 500,
       }),

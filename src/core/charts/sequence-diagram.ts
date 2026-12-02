@@ -66,7 +66,7 @@ function render(ctx: ChartContext): string {
         fill: DIAGRAM.groupInk,
         anchor: 'middle',
         weight: 500,
-        halo: '#ffffff',
+        halo: DIAGRAM.markHalo,
       }),
     );
   }
