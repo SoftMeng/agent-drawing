@@ -26,6 +26,7 @@ import { MeterDefinitions } from './catalog/meter.js';
 import { VersusDefinitions } from './catalog/versus.js';
 import { DesignDefinitions } from './catalog/design.js';
 import { ScienceDefinitions } from './catalog/science.js';
+import { GameDefinitions } from './catalog/game.js';
 
 /**
  * 图表类型的事实源。
@@ -60,6 +61,7 @@ export const CHART_DEFINITIONS = [
   ...VersusDefinitions,
   ...DesignDefinitions,
   ...ScienceDefinitions,
+  ...GameDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
