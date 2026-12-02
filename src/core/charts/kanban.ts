@@ -1,7 +1,7 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { layoutBoard } from '../layout/engines/board.js';
 
-import { lanesFromItems, renderBoardCards, renderLane } from './board-kit.js';
+import { lanesFromItems, renderBoardCards, renderLane, BOARD_CARD_HEIGHT } from './board-kit.js';
 import { FONT } from '../design/tokens.js';
 import { spacingFor } from '../layout/spacing.js';
 import { DIAGRAM } from '../theme/diagram.js';
@@ -28,6 +28,7 @@ function render(ctx: ChartContext): string {
     area: ctx.area,
     spacing: spacingFor(hints),
     cardsAlong: 'column',
+    maxCardHeight: BOARD_CARD_HEIGHT,
   });
 
   const colorOf = new Map(lanes.map((lane, index) => [lane.id, ctx.color(index)]));
@@ -56,7 +57,6 @@ function render(ctx: ChartContext): string {
         label: item.label,
         description: item.description,
         box: node.box,
-        color: colorOf.get(node.groupId ?? '') ?? ctx.color(0),
       },
     ];
   });
@@ -68,6 +68,8 @@ function render(ctx: ChartContext): string {
       handDrawn: options.isHandDrawn,
       seed: options.seed + 11,
       descInk: DIAGRAM.cardDescInk,
+      align: 'top',
+      labelWeight: 600,
     }),
   );
 

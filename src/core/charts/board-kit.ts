@@ -42,11 +42,21 @@ export interface BoardCardStyle {
   seed: number;
   /** 副文颜色：中性变体传 cardDescInk，缺省沿用主文色 */
   descInk?: string;
+  /** 文字块纵向对齐：缺省居中 */
+  align?: 'top' | 'center';
+  /** 主文字重：缺省 500 */
+  labelWeight?: number;
 }
 
-/** 卡片：白底浅描边，左侧色条标出所属车道。 */
+/** 卡片内边距：列头文字与卡片文字共用这一条对齐基准。 */
+const CARD_PAD = 10;
+
+/** 看板卡体量：标题一行 + 副文一行的紧凑任务条。 */
+export const BOARD_CARD_HEIGHT = 56;
+
+/** 卡片：白底浅描边；给了 color 才画左侧色条（标出卡片所属车道）。 */
 export function renderBoardCards(
-  cards: { id: string; label: string; description?: string; box: Rect; color: string }[],
+  cards: { id: string; label: string; description?: string; box: Rect; color?: string }[],
   style: BoardCardStyle,
 ): string {
   return cards
@@ -65,9 +75,11 @@ export function renderBoardCards(
         ink: DIAGRAM.cardInk,
         descInk: style.descInk,
         accent: card.color,
+        align: style.align,
+        labelWeight: style.labelWeight,
         handDrawn: style.handDrawn,
         seed: style.seed + index,
-        padding: 10,
+        padding: CARD_PAD,
         radius: 8,
       }),
     )
@@ -104,13 +116,15 @@ function renderNeutralHeader(
 ): string[] {
   const family = familyOf(style.color);
   const fontSize = FONT.archGroup;
-  const dotR = 4;
+  const dotR = 3;
   const cy = group.box.y + header / 2;
-  const titleX = group.labelPoint!.x + dotR * 2 + SPACE.sm;
+  // 列名与卡片文字同左缘，色点挂在它前面的留白里
+  const titleX = group.labelPoint!.x + CARD_PAD;
   const countSize = FONT.archItemMin;
   const pillH = 18;
   const pillW = metricsFor(style.font.id).width(String(group.childIds.length), countSize) + SPACE.sm * 1.5;
-  const pillX = group.box.x + group.box.width - SPACE.sm - pillW;
+  // 计数与卡片右缘对齐
+  const pillX = group.box.x + group.box.width - SPACE.md - pillW;
   const maxTitleW = pillX - SPACE.sm - titleX;
 
   return [
@@ -120,6 +134,7 @@ function renderNeutralHeader(
       y: cy + fontSize * 0.35,
       color: DIAGRAM.groupInk,
       font: style.font,
+      weight: 600,
     }),
     renderPanel({
       x: pillX,
@@ -138,7 +153,7 @@ function renderNeutralHeader(
       fontFamilyCjk: style.font.cjk,
       fill: DIAGRAM.cardDescInk,
       anchor: 'middle',
-      weight: 700,
+      weight: 600,
     }),
   ];
 }
@@ -217,6 +232,7 @@ export function renderLaneTitle(
     color: string;
     font: FontPair;
     fontSize?: number;
+    weight?: number;
   },
 ): string {
   const fontSize = options.fontSize ?? FONT.archGroup;
@@ -229,6 +245,6 @@ export function renderLaneTitle(
     fontFamilyCjk: options.font.cjk,
     fill: options.color,
     anchor: options.anchor ?? 'start',
-    weight: 700,
+    weight: options.weight ?? 700,
   });
 }

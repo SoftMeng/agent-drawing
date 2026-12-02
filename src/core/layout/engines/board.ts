@@ -65,13 +65,18 @@ export function layoutBoard(request: BoardRequest): EngineLayout {
       40,
       request.maxCardHeight ?? 96,
     );
+    // 列高贴合内容：看板列不是无限容器，空列不占地方
+    const laneHeight = Math.min(
+      area.height,
+      HEADER_H + maxItems * cardHeight + (maxItems - 1) * cardGap + LANE_PAD,
+    );
 
     lanes.forEach((lane, laneIndex) => {
       const laneX = area.x + laneIndex * (laneWidth + gap);
       groups.push({
         id: lane.id,
         label: lane.label,
-        box: { x: laneX, y: area.y, width: laneWidth, height: area.height },
+        box: { x: laneX, y: area.y, width: laneWidth, height: laneHeight },
         labelPoint: { x: laneX + LANE_PAD, y: area.y + HEADER_H * 0.62 },
         headerHeight: HEADER_H,
         childIds: lane.items.map((item) => item.id),

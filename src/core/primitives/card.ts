@@ -3,7 +3,7 @@ import { shapePath, type NodeShape } from '../shape/paths.js';
 import { renderTextBlock } from '../text/render.js';
 import { fitText, truncateText } from '../text/layout.js';
 import { metricsFor } from '../text/metrics.js';
-import { radiusFor, SHADOW, TEXT } from '../design/tokens.js';
+import { radiusFor, SHADOW, TEXT, FONT } from '../design/tokens.js';
 import { el } from './attrs.js';
 import { renderSurface } from './surface.js';
 
@@ -28,6 +28,10 @@ export interface CardOptions {
   ink: string;
   /** 副文颜色：缺省沿用主文色 */
   descInk?: string;
+  /** 文字块纵向对齐：缺省居中，任务卡用 top */
+  align?: 'top' | 'center';
+  /** 主文字重：缺省 500 */
+  labelWeight?: number;
   icon?: CardIcon;
   /** 左侧色条：标出卡片所属分支 */
   accent?: string;
@@ -119,12 +123,14 @@ export function renderCard(options: CardOptions): string {
 
   // 文字永远不越出卡片：先折行（两行为限），末行放不下再截断
   const textWidth = Math.max(0, width - textX - padding);
-  const descSize = description ? fontSize * 0.72 : 0;
+  // 副文不得低于读得清下限
+  const descSize = description ? Math.max(fontSize * 0.72, FONT.archItemMin) : 0;
   const maxLines = description ? 1 : Math.max(1, Math.floor((height - padding * 2) / (fontSize * 1.2)));
   const metrics = metricsFor(options.font.id);
   const lines = fitText(label, { maxWidth: textWidth, fontSize, maxLines, behavior: 'wrap', metrics }).lines;
-  const blockH = lines.length * fontSize * 1.2 + (description ? descSize * 1.25 : 0);
-  const top = (height - blockH) / 2;
+  const titleH = lines.length * fontSize * 1.2;
+  const blockH = titleH + (description ? descSize * 1.25 : 0);
+  const top = (options.align ?? 'center') === 'top' ? padding : (height - blockH) / 2;
 
   parts.push(
     renderTextBlock({
@@ -136,7 +142,7 @@ export function renderCard(options: CardOptions): string {
       fontFamilyCjk: font.cjk,
       fill: ink,
       anchor: 'start',
-      weight: 500,
+      weight: options.labelWeight ?? 500,
       lineHeight: 1.2,
     }),
   );
@@ -146,7 +152,7 @@ export function renderCard(options: CardOptions): string {
       renderTextBlock({
         lines: [truncateText(description, textWidth, descSize)],
         x: textX,
-        y: top + fontSize * 1.05 + descSize * 0.82,
+        y: top + titleH + descSize * 0.82,
         fontSize: descSize,
         fontFamily: font.latin,
         fontFamilyCjk: font.cjk,

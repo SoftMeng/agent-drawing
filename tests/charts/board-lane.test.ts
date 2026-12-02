@@ -55,4 +55,11 @@ describe('车道渲染', () => {
     );
     expect(svg).toContain(DIAGRAM.cardDescInk);
   });
+
+  it('卡片色条是可选的：不给 color 就不画色条', () => {
+    const box = { x: 0, y: 40, width: 120, height: 60 };
+    const base = { font, fontSize: 14, handDrawn: false, seed: 1 };
+    expect(renderBoardCards([{ id: 'a', label: '卡片', box, color: style.color }], base)).toContain(style.color);
+    expect(renderBoardCards([{ id: 'a', label: '卡片', box }], base)).not.toContain(style.color);
+  });
 });
