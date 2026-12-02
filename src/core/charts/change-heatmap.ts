@@ -31,12 +31,13 @@ function render(ctx: ChartContext): string {
     days.forEach((day, column) => {
       const count = countOf.get(`${service}|${day}`) ?? 0;
       const cell = cellRect(grid, row, column);
+      const fill = count > 0 ? sequentialFill(ctx.color(0), count, max) : DIAGRAM.cardFill;
       parts.push(
         renderSurface({
           path: shapePath('rect', cell.width - 4, cell.height - 4, options.seed + row + column, options.isHandDrawn, 4),
           x: cell.x + 2,
           y: cell.y + 2,
-          fill: count > 0 ? sequentialFill(ctx.color(0), count, max) : DIAGRAM.cardFill,
+          fill,
           stroke: DIAGRAM.cardStroke,
           strokeWidth: 0.8,
         }),
@@ -50,7 +51,7 @@ function render(ctx: ChartContext): string {
             fontSize: FONT.archItemMin,
             fontFamily: options.font.latin,
             fontFamilyCjk: options.font.cjk,
-            fill: DIAGRAM.cardInk,
+            fill: ctx.ink(fill),
             anchor: 'middle',
             weight: 600,
           }),

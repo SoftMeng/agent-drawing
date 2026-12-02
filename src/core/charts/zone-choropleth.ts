@@ -28,12 +28,13 @@ function render(ctx: ChartContext): string {
     const members = items.filter((item) => (item.group?.trim() || '分区') === zone);
     const value = Math.max(...members.map((member) => member.value ?? 0), 0);
     const inset = 5;
+    const fill = sequentialFill(ctx.color(zoneIndex % 6), value, max);
     parts.push(
       renderSurface({
         path: shapePath('rect', cell.width - inset * 2, cell.height - inset * 2, options.seed + zoneIndex, options.isHandDrawn, 8),
         x: cell.x + inset,
         y: cell.y + inset,
-        fill: sequentialFill(ctx.color(zoneIndex % 6), value, max),
+        fill,
         stroke: DIAGRAM.cardStroke,
         strokeWidth: 1,
       }),
@@ -44,7 +45,7 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItem,
         fontFamily: options.font.latin,
         fontFamilyCjk: options.font.cjk,
-        fill: DIAGRAM.cardInk,
+        fill: ctx.ink(fill),
         anchor: 'middle',
         weight: 600,
       }),
@@ -55,7 +56,8 @@ function render(ctx: ChartContext): string {
         fontSize: FONT.archItemMin,
         fontFamily: options.font.latin,
         fontFamilyCjk: options.font.cjk,
-        fill: DIAGRAM.cardDescInk,
+        fill: ctx.ink(fill),
+        opacity: 0.8,
         anchor: 'middle',
       }),
     );

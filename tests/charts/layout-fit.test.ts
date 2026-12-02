@@ -130,9 +130,14 @@ function collectPoints(svg: string): { x: number; y: number }[] {
       continue;
     }
 
+    // 元素级位移：原语（renderSurface 等）把 x/y 写在自身 transform 上
+    const own = attrs.match(/translate\((-?[\d.]+),\s*(-?[\d.]+)\)/);
+    const ox = dx + (own ? Number(own[1]) : 0);
+    const oy = dy + (own ? Number(own[2]) : 0);
+
     if (tag === 'path') {
       const d = attrs.match(/\sd="([^"]*)"/)?.[1];
-      if (d) points.push(...pathPoints(d).map((point) => ({ x: point.x + dx, y: point.y + dy })));
+      if (d) points.push(...pathPoints(d).map((point) => ({ x: point.x + ox, y: point.y + oy })));
       continue;
     }
 
@@ -156,7 +161,7 @@ function collectPoints(svg: string): { x: number; y: number }[] {
       const height = attrs.match(/\sheight="(-?[\d.]+)"/)?.[1];
       if (x !== undefined && y !== undefined && width !== undefined && height !== undefined) {
         points.push(
-          { x: Number(x) + dx, y: Number(y) + dy },
+          { x: Number(x) + ox, y: Number(y) + oy },
           { x: Number(x) + dx + Number(width), y: Number(y) + dy + Number(height) },
         );
       }
@@ -167,7 +172,7 @@ function collectPoints(svg: string): { x: number; y: number }[] {
       const x = attrs.match(/\sx="(-?[\d.]+)"/)?.[1];
       const y = attrs.match(/\sy="(-?[\d.]+)"/)?.[1];
       if (x !== undefined && y !== undefined) {
-        points.push({ x: Number(x) + dx, y: Number(y) + dy });
+        points.push({ x: Number(x) + ox, y: Number(y) + oy });
       }
     }
   }

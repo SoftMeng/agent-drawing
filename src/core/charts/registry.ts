@@ -14,6 +14,7 @@ import { ProcessDefinitions } from './catalog/process.js';
 import { MvDefinitions } from './catalog/mv.js';
 import { FinanceDefinitions } from './catalog/finance.js';
 import { GeoDefinitions } from './catalog/geo.js';
+import { VersioningDefinitions } from './catalog/versioning.js';
 import { EngineeringDefinitions } from './catalog/engineering.js';
 
 /**
@@ -38,6 +39,7 @@ export const CHART_DEFINITIONS = [
   ...FinanceDefinitions,
   ...GeoDefinitions,
   ...EngineeringDefinitions,
+  ...VersioningDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
