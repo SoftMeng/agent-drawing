@@ -18,6 +18,7 @@
 | [视觉系统.md](视觉系统.md) | 颜色、圆角、阴影、文字、形状是怎么定义的 —— 「好看」的主要来源 |
 | [布局与连线.md](布局与连线.md) | 图怎么摆开、边怎么走、为什么每次结果都一样 |
 | [导出管线.md](导出管线.md) | 图怎么变成 PNG / SVG，以及「图 + 可编辑数据」是怎么合体的 |
+| [组合论.md](组合论.md) | 复杂且好看的图是怎么由简单的东西组合出来的（第二轮） |
 | [可迁移结论.md](可迁移结论.md) | 对 agent-draw 的具体改动清单，以及明确不该学的部分 |
 
 ## 结论摘要
@@ -30,3 +31,12 @@
 6. **布局外包给 ELK，且只暴露四个间距旋钮。** `elk.spacing.nodeNode`（层内 30）、`elk.layered.spacing.nodeNodeBetweenLayers`（层间 100）、`elk.spacing.componentComponent`（层级间 60）、`elk.spacing.edgeEdge`（10）（`js/grapheditor/Graph.js:2250-2262`）。agent-draw 也有 `density` 词表，但密度是乘性系数，不是四个可独立调节的物理间距。
 7. **确定性是显式声明的。** `elk.layered.considerModelOrder.strategy = 'NODES_AND_EDGES'`（`Graph.js:2325`）——模型顺序即绘制顺序，插入不会打乱分支。
 8. **导出是可配置的旋钮集合，且图片里可以带着可编辑数据。** 桌面 CLI 提供 format / scale / border / crop / transparent / zoom / page-range / embed-svg-fonts 等（`src/main/args.js`）；PNG 里以 `tEXt`/`zTXt` 块内嵌 `mxGraphModel` XML，图片因此同时是可编辑源（`src/main/png-xml.js:40-71`）。
+
+## 第二轮：组合
+
+第一轮读的是**桌面外壳**（`drawio-desktop`）。第二轮把 submodule（`jgraph/drawio`，SHA `f411a11`）拉下来，读**绘图内核**，只问一个问题：复杂且好看的图是怎么组合出来的。
+
+9. **复杂 = 少量原语 × 大量重复 × 显式层级。** 139 张内置模板的视觉词汇量中位 **11**、颜色数中位 **4**；`work_breakdown_structure.xml` 用 3 种几何变体排出 159 个单元，`network/internet.xml` 用 9 种排出 299 个单元、154 条边。数字由 `docs/drawio/measure-templates.mjs` 产出，可复跑。
+10. **形状是画在盒子里的参数化程序**，自带类型化参数（`customProperties`）与自带连接锚点（`mxConnectionConstraint`）；图标是「底板 + 渐变 + 前景符号」的复合形状，可整体选取移动。
+11. **组合的骨架是容器**：泳道把标题色（`fillColor`）与体色（`swimlaneFillColor`）分成两个键，标题带高度是 `startSize`；子元素坐标相对父容器；组是**看不见**的纯逻辑容器。
+12. **好看不是靠约束强制出来的，是靠样本具体化的** —— 139 张模板都是人挑过的；其中 17 张一个色值都不写，全靠主题给外观。

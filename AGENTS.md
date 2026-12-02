@@ -139,6 +139,7 @@ assets/fonts/                随包字体：src/ 源文件 + subset/ 内嵌子�
 tests/                          vitest 单测
 docs/constraint/                本约束体系
 docs/规格/                      交付预期规格（程序必须满足的行为）：排版 / 视觉 / 架构图 / 数据契约 / 类型路线图
+docs/drawio/                   draw.io 源码研读笔记（视觉系统 / 布局连线 / 导出管线 / 组合论）+ 模板库测量脚本
 docs/assets/                    README 用图（封面与画廊，真实渲染产出）
 docs/e2e测试产物/                E2E 轮次归档
 ```
