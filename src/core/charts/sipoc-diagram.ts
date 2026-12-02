@@ -1,6 +1,7 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { gridGeometry, cellRect, renderColumnLabels } from './matrix-kit.js';
-import { renderCellCard, insetCell, boundedArea } from './process-kit.js';
+import { renderCellCard, insetCell } from './process-kit.js';
+import { gridArea } from './plot-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
 
@@ -19,7 +20,7 @@ function render(ctx: ChartContext): string {
     1,
     ...roles.map((role) => items.filter((item) => item.group?.trim() === role).length),
   );
-  const grid = gridGeometry(boundedArea(ctx.area, rows * 88), rows, columns, 20, 40);
+  const grid = gridGeometry(gridArea(ctx.area, rows, 88), rows, columns, 20, 40);
 
   const parts: string[] = [
     renderColumnLabels(

@@ -5,7 +5,7 @@ import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
 import { shapePath } from '../shape/paths.js';
 import { familyOf } from '../theme/family.js';
-import { boundedArea } from './process-kit.js';
+import { gridArea } from './plot-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -16,7 +16,7 @@ function render(ctx: ChartContext): string {
   if (!table || table.headers.length === 0 || table.rows.length === 0) return '';
 
   const columns = table.headers.length;
-  const grid = gridGeometry(boundedArea(ctx.area, table.rows.length * 68), table.rows.length, columns, 0, 40);
+  const grid = gridGeometry(gridArea(ctx.area, table.rows.length, 68), table.rows.length, columns, 0, 40);
   const family = familyOf(ctx.color(0));
   const parts: string[] = [];
 

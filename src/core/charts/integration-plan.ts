@@ -3,7 +3,7 @@ import { gridGeometry, cellRect, renderColumnLabels, renderRowLabels } from './m
 import { renderDot } from '../primitives/mark.js';
 import { renderTextBlock } from '../text/render.js';
 import { truncateText } from '../text/layout.js';
-import { boundedArea } from './process-kit.js';
+import { gridArea } from './plot-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -15,7 +15,7 @@ function render(ctx: ChartContext): string {
 
   const systems = [...new Set(items.map((item) => item.group?.trim() || '系统'))];
   const stages = [...new Set(items.map((item) => item.value ?? 1))].sort((a, b) => a - b);
-  const grid = gridGeometry(boundedArea(ctx.area, systems.length * 76), systems.length, stages.length, 130, 40);
+  const grid = gridGeometry(gridArea(ctx.area, systems.length, 76), systems.length, stages.length, 130, 40);
 
   const cellOf = new Map<string, string[]>();
   for (const item of items) {

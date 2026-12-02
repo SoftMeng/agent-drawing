@@ -72,9 +72,3 @@ export function insetCell(box: Rect, gap = 4): Rect {
     height: Math.max(0, box.height - gap * 2),
   };
 }
-
-/** 内容高度封顶并在内容区里居中：网格类版式不留空旷的巨格。 */
-export function boundedArea(area: Rect, maxHeight: number): Rect {
-  const height = Math.min(area.height, maxHeight);
-  return { x: area.x, y: area.y + (area.height - height) / 2, width: area.width, height };
-}

@@ -196,6 +196,28 @@ export function renderPolyline(points: { x: number; y: number }[], options: Conn
   });
 }
 
+/** 锥形缎带：两端带宽度，中间收拢 —— 平行集 / 流向连接用。 */
+export function renderRibbon(options: {
+  x1: number;
+  y1: number;
+  w1: number;
+  x2: number;
+  y2: number;
+  w2: number;
+  color: string;
+  opacity?: number;
+}): string {
+  const { x1, y1, w1, x2, y2, w2, color, opacity } = options;
+  const h1 = w1 / 2;
+  const h2 = w2 / 2;
+  const d =
+    `M ${x1} ${y1 - h1} ` +
+    `C ${(x1 + x2) / 2} ${y1 - h1}, ${(x1 + x2) / 2} ${y2 - h2}, ${x2} ${y2 - h2} ` +
+    `L ${x2} ${y2 + h2} ` +
+    `C ${(x1 + x2) / 2} ${y2 + h2}, ${(x1 + x2) / 2} ${y1 + h1}, ${x1} ${y1 + h1} Z`;
+  return el('path', { d, fill: color, stroke: 'none', opacity });
+}
+
 /** 椭圆弧连接：起始角到终止角（顺时针），角度需已归一化。 */
 export function renderArc(
   options: {

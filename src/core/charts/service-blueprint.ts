@@ -1,6 +1,7 @@
 import type { ChartContext, ChartDefinition } from './definition.js';
 import { gridGeometry, cellRect, renderColumnLabels, renderRowLabels } from './matrix-kit.js';
-import { renderCellCard, insetCell, boundedArea } from './process-kit.js';
+import { renderCellCard, insetCell } from './process-kit.js';
+import { gridArea } from './plot-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT } from '../design/tokens.js';
 
@@ -12,7 +13,7 @@ function render(ctx: ChartContext): string {
 
   const layers = [...new Set(items.map((item) => item.group?.trim() || '触点'))];
   const stages = [...new Set(items.map((item) => item.value ?? 1))].sort((a, b) => a - b);
-  const grid = gridGeometry(boundedArea(ctx.area, layers.length * 88), layers.length, stages.length, 116, 34);
+  const grid = gridGeometry(gridArea(ctx.area, layers.length, 88), layers.length, stages.length, 116, 34);
 
   const cellOf = new Map<string, string>();
   for (const item of items) {

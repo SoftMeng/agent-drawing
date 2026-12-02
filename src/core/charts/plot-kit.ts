@@ -47,3 +47,9 @@ export function centerBlock(area: Rect, width: number, height: number): { x: num
     y: area.y + (area.height - height) / 2,
   };
 }
+
+/** 行槽封顶后的网格区域：行高不摊满画布，整块在内容区里居中。 */
+export function gridArea(area: Rect, rows: number, maxRowHeight: number): Rect {
+  const slots = rowSlots(area, rows, maxRowHeight);
+  return { x: area.x, y: slots.top, width: area.width, height: slots.height };
+}

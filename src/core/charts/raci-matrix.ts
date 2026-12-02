@@ -4,7 +4,7 @@ import { renderSurface } from '../primitives/surface.js';
 import { renderTextBlock } from '../text/render.js';
 import { shapePath } from '../shape/paths.js';
 import { familyOf } from '../theme/family.js';
-import { boundedArea } from './process-kit.js';
+import { gridArea } from './plot-kit.js';
 import { DIAGRAM } from '../theme/diagram.js';
 import { FONT, SPACE } from '../design/tokens.js';
 
@@ -19,7 +19,7 @@ function render(ctx: ChartContext): string {
 
   const tasks = [...new Set(items.map((item) => item.label.trim()))];
   const roles = [...new Set(items.map((item) => item.group?.trim() || '未指定'))];
-  const grid = gridGeometry(boundedArea(ctx.area, tasks.length * 76), tasks.length, roles.length, 150, 40);
+  const grid = gridGeometry(gridArea(ctx.area, tasks.length, 76), tasks.length, roles.length, 150, 40);
 
   const letterOf = new Map<string, string>();
   for (const item of items) {
