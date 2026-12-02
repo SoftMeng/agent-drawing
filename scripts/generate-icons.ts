@@ -39,6 +39,12 @@ const ICON_NAMES = [
   'life-buoy', 'lightbulb-off', 'ghost', 'palette', 'brush', 'paintbrush', 'image', 'video', 'music',
   'mic', 'volume-2', 'camera', 'aperture', 'focus', 'crosshair', 'locate', 'map-pinned',
   'footprints', 'milestone', 'circle-gauge',
+  'smile', 'meh', 'frown', 'laugh', 'angry', 'smile-plus', 'heart', 'heart-crack',
+  'thumbs-up', 'thumbs-down', 'coffee', 'pizza', 'utensils', 'shopping-cart',
+  'shopping-bag', 'gift', 'graduation-cap', 'baby', 'dog', 'cat', 'flower',
+  'flower-2', 'tree-pine', 'droplets', 'flame', 'snowflake', 'sun', 'moon',
+  'circle-check', 'circle-x', 'circle-minus', 'percent', 'handshake',
+  'bike', 'bus', 'train-front', 'ship', 'sailboat', 'footprints', 'wheelchair',
 ];
 
 type IconNode = [string, Record<string, string | number>][];

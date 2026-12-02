@@ -11,6 +11,7 @@ import { educationFixtures } from './families/education.js';
 import { supplyChainFixtures } from './families/supply-chain.js';
 import { socialFixtures } from './families/social.js';
 import { isometricFixtures } from './families/isometric.js';
+import { pictogramFixtures } from './families/pictogram.js';
 import { engineeringFixtures } from './families/engineering.js';
 
 /** 各图表类型的标准样例：预览、单测与像素基线共用同一份数据。 */
@@ -2819,4 +2820,5 @@ export const CHART_FIXTURES: Record<DiagramType, DiagramData> = {
   ...supplyChainFixtures,
   ...socialFixtures,
   ...isometricFixtures,
+  ...pictogramFixtures,
 };

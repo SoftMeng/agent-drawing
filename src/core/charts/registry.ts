@@ -21,6 +21,7 @@ import { EducationDefinitions } from './catalog/education.js';
 import { SupplyChainDefinitions } from './catalog/supply-chain.js';
 import { SocialDefinitions } from './catalog/social.js';
 import { IsometricDefinitions } from './catalog/isometric.js';
+import { PictogramDefinitions } from './catalog/pictogram.js';
 
 /**
  * 图表类型的事实源。
@@ -50,6 +51,7 @@ export const CHART_DEFINITIONS = [
   ...SupplyChainDefinitions,
   ...SocialDefinitions,
   ...IsometricDefinitions,
+  ...PictogramDefinitions,
 ];
 
 export type DiagramType = (typeof CHART_DEFINITIONS)[number]['type'];
