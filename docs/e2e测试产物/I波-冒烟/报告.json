@@ -1,0 +1,98 @@
+{
+  "round": "I波-冒烟",
+  "startedAt": "2026-12-02T05:35:37.736Z",
+  "finishedAt": "2026-12-02T05:35:38.534Z",
+  "durationMs": 798,
+  "cliEntry": "dist/cli/main.js",
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "byCategory": {
+      "接口": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "cli-types",
+      "category": "接口",
+      "name": "CLI types 列出全部图表类型",
+      "status": "pass",
+      "durationMs": 262,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-types.log"
+      ]
+    },
+    {
+      "id": "cli-help",
+      "category": "接口",
+      "name": "CLI --help 列出全部子命令",
+      "status": "pass",
+      "durationMs": 267,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-help.log"
+      ]
+    },
+    {
+      "id": "cli-render-help",
+      "category": "接口",
+      "name": "CLI render --help 列出关键参数",
+      "status": "pass",
+      "durationMs": 268,
+      "checks": [
+        {
+          "name": "退出码为 0",
+          "ok": true
+        },
+        {
+          "name": "输出包含预期内容",
+          "ok": true
+        },
+        {
+          "name": "输出非空",
+          "ok": true
+        }
+      ],
+      "artifacts": [],
+      "logs": [
+        "日志/cli-render-help.log"
+      ]
+    }
+  ]
+}

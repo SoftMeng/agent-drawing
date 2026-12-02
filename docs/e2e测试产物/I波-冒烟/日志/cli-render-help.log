@@ -1,0 +1,95 @@
+$ node render --help
+exit: 0
+--- stdout ---
+Usage: agent-draw render [options] [text]
+
+把一段描述渲染成图表图片
+
+Arguments:
+  text                       要可视化的内容描述
+
+Options:
+  -o, --output <path>        输出文件路径（.png 或 .svg）；缺省时把 SVG 写到标准输出
+  --from <file>              从 JSON 文件读取结构化数据，跳过 AI 抽取
+  --provider <id>            AI provider：anthropic/google/openai-compatible
+  --model <id>               模型 ID
+  --json                     以 JSON 输出结果，便于脚本消费
+  -t, --type <type>          强制图表类型：Process / Cycle / Pyramid / Timeline / Table
+                             / Bar / Line / Area / Scatter / Bubble / Lollipop /
+                             GroupedBar / Waterfall / Histogram / BoxPlot /
+                             Radar / Funnel / Heatmap / Pareto / StepLine /
+                             Gauge / SlopeChart / Pie / Donut / Rose / Wheel /
+                             Flower / Fan / Universal / Architecture / OrgChart
+                             / Treemap / Sunburst / TreeHorizontal / MindMap /
+                             Dendrogram / Icicle / BubbleHierarchy / Kanban /
+                             Swimlane / Swot / ArcDiagram / SequenceDiagram /
+                             Sankey / Violin / Dumbbell / Tornado / Waffle /
+                             KpiCard / ProgressRing / ProsCons / Pest /
+                             StateMachine / ErDiagram / NetworkTopology /
+                             QuoteCard / DecisionTree / FeatureGrid /
+                             BusinessModelCanvas / RadialBar / Chord / StripPlot
+                             / PopulationPyramid / Gantt / Roadmap /
+                             NetworkMatrix / StackArea / TimelineVertical /
+                             MultiLine / MultiRadar / ProgressList / Sparkline /
+                             Quadrant / BubbleScatter / StackedBar /
+                             StackedBarHorizontal / CalendarHeatmap / DualAxis /
+                             Benchmark / Fishbone / Venn / BumpChart /
+                             StackedBarPercent / Alluvial / CumulativeArea /
+                             ConfusionMatrix / Burndown / Kline / RangeBar /
+                             CompareCards / PriorityMatrix / DependencyGraph /
+                             Milestone / Honeycomb / CorrelationMatrix /
+                             DivergingBar / GoalBoard / BulletChart / DotPlot /
+                             Marimekko / Beeswarm / ECDF / Ridgeline / Raincloud
+                             / BoxPlotHorizontal / ViolinHorizontal / HexBin /
+                             RugPlot / ConfidenceInterval / AreaRange /
+                             ForceGraph / BipartiteGraph / MetroMap / RadialTree
+                             / ClusterGraph / InfluenceMap / TopicMap /
+                             ValueNetwork / LinkStrength / NeighborhoodGraph /
+                             Burnup / CumulativeFlow / ThroughputChart /
+                             CycleTimeScatter / DurationChart / ActivityStrip /
+                             SeasonalityHeatmap / ReleaseTimeline / TimeBudget /
+                             WaitTimeChart / CirclePacking / IndentedTree /
+                             TreeTable / TreeCompare / TreemapCompare /
+                             NestedOutline / DepthHistogram / BranchBalance /
+                             HierarchicalFlow / AncestorPath / MosaicPlot /
+                             CohortMatrix / HeatTable / ContingencyTable /
+                             MatrixDiff / BubbleMatrix / PairMatrix /
+                             CalendarCompare / DensityMatrix / GridMap /
+                             StatTiles / Checklist / StepCards / TeamRoster /
+                             ContactCard / QuoteWall / PricingTable /
+                             FeatureCompare / SpecSheet / VersionMatrix /
+                             PolarArea / RadialStackedBar / RadialLine /
+                             Windmill / Pinwheel / SpiralChart / ClockChart /
+                             RadialProgress / GaugeMulti / SemiGauge /
+                             SankeyCircular / FlowStream / StageFlow / RiverFlow
+                             / GradientFlow / SankeyCompare / FlowRibbon /
+                             ArcFlow / StreamGraph / TransitFlow / WordCloud /
+                             TagCloud / KeywordMap / SentimentStrip /
+                             TermCompare / ConceptMap / AffinityMap /
+                             HighlightCard / NarrativeArc / TopicDrift /
+                             RetentionCurve / CohortCurve / RevenueBridge /
+                             FunnelCompare / UnitEconomics / PricingLadder /
+                             ChurnWaterfall / GrowthStage / MarketShare /
+                             KpiScorecard
+  --theme <id>               主题：clean/napkin/marker/editorial
+  --palette <index>          配色索引 0-4
+  --width <px>               画布宽度
+  --height <px>              画布高度
+  --font-family <stack>      覆盖拉丁字体栈
+  --font-cjk-family <stack>  覆盖 CJK 字体栈
+  --font-dir <dir>           额外字体目录，可重复
+  --text-behavior <mode>     文本溢出策略：truncate/shrink/wrap
+  --seed <n>                 随机种子，决定手绘抖动的可复现性
+  --no-title                 不绘制标题
+  --density <mode>           整体疏密：compact/balanced/spacious
+  --direction <mode>         主流向：horizontal/vertical
+  --emphasis <ids>           需要突出的条目 id，逗号分隔，可重复
+  --node-size <spec>         节点尺寸档位，格式 id=width[,height]，可重复
+  --png-width <px>           PNG 输出宽度（按比例缩放）
+  --embed-data               把结构化图表数据内嵌进 PNG：图片同时是源文件
+  --transparent              透明底：PNG 与 SVG 都不画背景
+  --border <px>              内容区额外留白（画布尺寸不变）
+  --embed-fonts              SVG 内嵌拉丁字体：换台机器打开不掉字
+  -h, --help                 display help for command
+--- stderr ---
+

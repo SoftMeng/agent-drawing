@@ -1,6 +1,6 @@
 ---
 name: agent-drawing
-description: 把一段文字描述转成结构化图表并输出 PNG / SVG 图片。当用户说“画个图 / 做张图 / 生成图表 / 流程图 / 架构图 / 时间轴 / 对比表 / 条形图 / 金字塔 / 思维导图 / 可视化这段内容 / 帮我画个示意图”时使用。Use when the user wants to draw, diagram, chart, or visualize text content into an image.
+description: 把一段文字描述转成结构化图表并输出 PNG / SVG 图片，支持 200 种图表类型（流程图 / 架构图 / 时间轴 / 甘特图 / 看板 / 泳道图 / 桑基图 / 鱼骨图 / 对比表 / 条形图 / 折线图 / 散点图 / 雷达图 / 漏斗图 / 树图 / 思维导图 / 组织架构图 / 状态机 / 时序图 / 热力图 / 词云 等）。当用户说“画个图 / 做张图 / 生成图表 / 可视化这段内容 / 帮我画个示意图 / 把这个流程画出来”时使用。Use when the user wants to draw, diagram, chart, or visualize text content into an image.
 ---
 
 # agent-drawing
@@ -28,68 +28,22 @@ agent-draw doctor
 
 ## 主流程
 
-### 第 1 步：判断图表类型
+### 第 1 步：选型 —— 默认交给 AI，你只负责纠偏
 
-```bash
-agent-draw types
-```
+- **默认不指定类型**：内层 AI 带着全部 200 种类型的目录（适用场景 + 所需字段）做判断。
+- **用户点名了类型** → 渲染时加 `--type Gantt`（大小写不敏感，也认中文名与常见别名）。
+- **拿不准** → `agent-draw types`（200 种，含名称 / 数据形态 / 适用场景；`--json` 另含所需字段）。
 
-按用户意图选类型；用户没明说就交给 AI 自动判断，**不要**强行指定：
+按**数据形态**缩小范围 —— 形态决定数据契约，是不会随版本漂移的一根轴：
 
-| 用户表达 | 类型 |
-| --- | --- |
-| 步骤、流程、阶段、按顺序 | `Process` |
-| 循环、闭环、迭代 | `Cycle` |
-| 层级、价值分层、顶层到底层 | `Pyramid` |
-| 时间点、季度、路线图、里程碑 | `Timeline` |
-| 对比、方案 A vs B、逐项比较 | `Table` |
-| 数值大小、排名、占比排行 | `Bar` |
-| 一个概念拆成若干并列维度 | `Fan` |
-| 有分支/判断/回路的流程、关系图 | `Universal` |
-| 系统架构、分区分层、模块划分 | `Architecture` |
-| 组织结构、汇报关系、层级树 | `OrgChart` |
-| 构成占比、模块权重、预算分配 | `Treemap` |
-| 辐射式分类、环形层级构成 | `Sunburst` |
-| 横向层级、分类拆解 | `TreeHorizontal` |
-| 发散思考、知识拆解 | `MindMap` |
-| 逐层拆解、目录结构 | `Icicle` |
-| 任务流转、看板、状态分布 | `Kanban` |
-| 跨角色流程、审批链路 | `Swimlane` |
-| 优势劣势、机会威胁 | `Swot` |
-| 宏观环境、政策经济 | `Pest` |
-| 折线趋势、时间序列 | `Line` |
-| 面积趋势、构成随时间 | `Area` |
-| 分布、相关性 | `Scatter` |
-| 分组对比 | `GroupedBar` |
-| 累计贡献、帕累托 | `Pareto` |
-| 多维评分、能力雷达 | `Radar` |
-| 转化漏斗、流失 | `Funnel` |
-| 流量去向、转化路径 | `Sankey` |
-| 群体迁移、关联强度 | `Chord` |
-| 时序交互、调用顺序 | `SequenceDiagram` |
-| 状态流转、订单状态 | `StateMachine` |
-| 数据模型、表关系 | `ErDiagram` |
-| 系统拓扑、服务依赖 | `NetworkTopology` |
-| 项目排期、任务进度 | `Gantt` |
-| 关键节点、里程碑节点 | `Milestone` |
-| 版本规划、季度路线 | `Roadmap` |
-| 模块依赖、调用链依赖 | `DependencyGraph` |
-| 分类拼图、六边形构成 | `Honeycomb` |
-| 变量相关性、指标联动 | `CorrelationMatrix` |
-| 满意度、正负倾向分布 | `DivergingBar` |
-| 实际值对目标值、达成度 | `BulletChart` |
-| 多组数值微对比 | `DotPlot` |
-| 交叉构成、渠道结构 | `Marimekko` |
-| 投入产出排序、四象限取舍 | `PriorityMatrix` |
-| 行情、开高低收 | `Kline` |
-| 区间、误差范围 | `RangeBar` |
-| 方案对比卡 | `CompareCards` |
-| OKR、目标达成看板 | `GoalBoard` |
-| 跨阶段流转、构成迁移 | `Alluvial` |
-| 集合交集、包含关系 | `Venn` |
-| 核心指标、成果汇报 | `KpiCard` |
-| 完成度、达成率 | `ProgressRing` |
-| 结论强调、观点引用 | `QuoteCard` |
+| 数据形态 | 用户手上的数据 | 典型类型 |
+| --- | --- | --- |
+| 条目列表 | 一组并列条目（绝大多数场景） | Process · Timeline · Bar · OrgChart · Kanban |
+| 表格 | 表头 + 行 | Table · CohortMatrix · PricingTable |
+| 图结构 | 节点 + 关系 | Universal · Sankey · SequenceDiagram |
+| 分区架构 | 分区 + 分组 + 跨区关系 | Architecture |
+
+**不要背类型清单** —— 目录由程序派生，随版本更新；`agent-draw types` 永远是准的。
 
 ### 第 2 步：渲染
 
@@ -125,6 +79,19 @@ agent-draw render --from data.json -o out.png --density compact --emphasis b
 2. 告知文件绝对路径、使用的图表类型。
 3. 若 AI 选的类型与用户意图不符，在回复中说明并给出 `--type` 重渲染的命令。
 
+### 第 3.5 步：图不对时 —— 取回数据再改
+
+图与数据可以合体：`--embed-data` 渲染出的 PNG 里带着结构化数据，取回后改完重渲染，不必从头再描述一遍。
+
+```bash
+agent-draw render --from data.json -o chart.png --embed-data
+agent-draw extract chart.png -o recovered.json
+# 改 recovered.json 里的条目、措辞或数值
+agent-draw render --from recovered.json -o chart2.png
+```
+
+什么时候走这条路：整体方向对、但某几条不对或想换措辞；或者想保留同一份数据改成另一种呈现。
+
 ## 参数速查
 
 | 参数 | 说明 |
@@ -152,6 +119,19 @@ agent-draw render --from data.json -o out.png --density compact --emphasis b
 | `--provider / --model` | 指定 AI provider 与模型 |
 | `--json` | 机器可读输出 |
 
+## 命令速查
+
+| 命令 | 用途 |
+| --- | --- |
+| `agent-draw render` | 渲染（主命令） |
+| `agent-draw extract` | 从 PNG 取回内嵌的结构化数据 |
+| `agent-draw types` | 列出全部图表类型 |
+| `agent-draw layout` | 列出布局意图词表 |
+| `agent-draw themes` | 列出主题、配色与字体 |
+| `agent-draw providers` | 列出 AI provider 与凭据状态 |
+| `agent-draw doctor` | 检查运行环境（Node / 凭据 / PNG 光栅化 / 系统字体） |
+| `agent-draw mcp` | 以 stdio 协议启动 MCP Server，供 Claude Code 等客户端调用 |
+
 ## 直接传结构化数据
 
 已经整理好结构时，跳过 AI：
@@ -174,13 +154,7 @@ agent-draw render --from ./data.json -o ./diagrams/out.png --json
 
 字段语义：`label` 是主标题（≤12 字），`description` 是补充说明（≤20 字），`value` 数值（Bar / Treemap / Sunburst 用），`group` 分组（Table 用），`parentId` 上级节点 id（OrgChart / Treemap / Sunburst 用），`tableData` 表格（Table 用），`graphData` 节点与边（Universal 用），`archData` 分区与分组（Architecture 用）。
 
-用户给你一张图并想改内容时，先把内嵌数据取回来（仅 `--embed-data` 生成的 PNG 有）：
-
-```bash
-agent-draw extract ./diagrams/chart.png -o ./recovered.json
-```
-
-取回的 JSON 就是上面的 `{ type, data }` 形态，改完用 `render --from` 重渲染。
+取回内嵌数据改图走「第 3.5 步」的回路；取回的 JSON 就是上面的 `{ type, data }` 形态。
 
 `archData` 形态：
 
@@ -211,7 +185,12 @@ agent-draw extract ./diagrams/chart.png -o ./recovered.json
 
 ## MCP 方式
 
-配置 MCP Server 后，直接调用工具，无需 Bash：
+MCP 与 CLI 是同一套内核：能用 CLI 做的事，MCP 工具都能做。客户端已配好 MCP 时，直接调用工具，无需 Bash：
+
+```bash
+agent-draw mcp        # 以 stdio 协议启动，供客户端拉起
+```
+
 
 ```json
 {

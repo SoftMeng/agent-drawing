@@ -178,7 +178,9 @@ mkdir -p ~/.claude/skills/agent-drawing
 cp skills/agent-drawing/SKILL.md ~/.claude/skills/agent-drawing/
 ```
 
-之后在 Claude Code 里说「把这几步画成流程图」即可触发。
+之后在 Claude Code 里说「把这几步画成流程图」「帮我画个示意图」即可触发。
+
+Skill 是一份**决策与恢复手册**：怎么选型、怎么调排版、图不对怎么取回数据重画、出错怎么诊断。类型目录不在手册里 —— 内层 AI 与 `agent-draw types` 都带全量 200 种，手册只教怎么查、怎么纠。
 
 <details>
 <summary><b>📦 作为 Node 库使用</b></summary>

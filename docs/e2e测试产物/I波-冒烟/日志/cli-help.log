@@ -1,0 +1,24 @@
+$ node --help
+exit: 0
+--- stdout ---
+Usage: agent-draw [options] [command]
+
+把自然语言变成结构化图表图片：CLI / MCP Server / Claude Code Skill
+
+Options:
+  -V, --version              output the version number
+  -h, --help                 display help for command
+
+Commands:
+  mcp                        以 stdio 协议启动 MCP Server，供 Claude Code 等客户端调用
+  render [options] [text]    把一段描述渲染成图表图片
+  extract [options] <image>  从 PNG 里取回内嵌的结构化图表数据（图即源文件）
+  types [options]            列出支持的图表类型
+  layout [options]           列出布局意图词表（--density / --direction / --emphasis /
+                             --node-size）
+  themes [options]           列出主题、配色与字体
+  providers [options]        列出 AI provider 与凭据状态
+  doctor [options]           检查运行环境是否就绪
+  help [command]             display help for command
+--- stderr ---
+

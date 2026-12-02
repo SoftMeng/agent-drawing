@@ -1,5 +1,6 @@
 import type { Command } from 'commander';
 import { CHART_CATALOG } from '../../core/charts/registry.js';
+import { DATA_SHAPE_LABEL } from '../../core/charts/definition.js';
 import { LAYOUT_VOCABULARY } from '../../core/layout/vocabulary.js';
 import { THEMES } from '../../core/theme/themes.js';
 import { PALETTES } from '../../core/theme/palettes.js';
@@ -18,7 +19,8 @@ export function registerTypes(program: Command): void {
         return;
       }
       const lines = CHART_CATALOG.map(
-        (entry) => `  ${padEnd(entry.type, 10)} ${padEnd(entry.name, 12)} ${entry.use}`,
+        (entry) =>
+          `  ${padEnd(entry.type, 10)} ${padEnd(entry.name, 12)} ${padEnd(DATA_SHAPE_LABEL[entry.dataShape], 10)} ${entry.use}`,
       );
       process.stdout.write(`图表类型：\n${lines.join('\n')}\n`);
     });
